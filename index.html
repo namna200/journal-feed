@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal Feed</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root { --ink:#1F2328; --sub:#5F6670; --accent:#8B1E2F; --tint:#F6EBED; --card:#F7F7F5; --line:#E3E5E8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Pretendard, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow { font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--accent); }
+  h1 { font-size:30px; margin:4px 0 4px; font-weight:800; }
+  .updated { font-size:13px; color:var(--sub); }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:24px 0 8px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; flex:1; }
+  .tab { border:1px solid var(--line); background:#fff; color:var(--ink); padding:7px 14px; border-radius:999px; font:inherit; font-size:14px; cursor:pointer; }
+  .tab:hover { background:var(--card); }
+  .tab[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  .tab .n { opacity:.7; font-size:12px; margin-left:4px; }
+  .lang { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+  .lang button { border:0; background:#fff; padding:7px 14px; font:inherit; font-size:14px; cursor:pointer; color:var(--sub); }
+  .lang button[aria-pressed="true"] { background:var(--ink); color:#fff; }
+  .search { width:100%; padding:11px 14px; border:1px solid var(--line); border-radius:10px; font:inherit; font-size:15px; margin:8px 0 20px; background:var(--card); }
+  .search:focus { outline:2px solid var(--accent); background:#fff; }
+  .card { background:var(--card); border-radius:14px; padding:20px 22px; margin-bottom:14px; }
+  .meta { display:flex; gap:10px; align-items:center; font-size:12.5px; color:var(--sub); }
+  .chip { background:var(--tint); color:var(--accent); font-weight:700; padding:2px 9px; border-radius:999px; font-size:12px; }
+  .new { background:var(--accent); color:#fff; font-weight:700; padding:2px 8px; border-radius:999px; font-size:11px; }
+  .title { font-size:18px; font-weight:700; margin:8px 0 2px; line-height:1.4; }
+  .orig { font-size:13.5px; color:var(--sub); margin:0 0 4px; }
+  .authors { font-size:13.5px; color:var(--sub); }
+  .actions { display:flex; gap:8px; margin-top:12px; flex-wrap:wrap; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); padding:6px 13px; border-radius:8px; font:inherit; font-size:13.5px; cursor:pointer; text-decoration:none; display:inline-block; }
+  .btn:hover { border-color:var(--accent); color:var(--accent); }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn.primary:hover { color:#fff; opacity:.9; }
+  .abs { margin-top:12px; padding:14px 16px; background:#fff; border-radius:10px; font-size:14.5px; white-space:pre-wrap; }
+  .note { font-size:12.5px; color:var(--sub); margin-top:6px; }
+  .empty { text-align:center; color:var(--sub); padding:60px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">JOURNAL FEED</div>
+  <h1>관심 저널 새 논문</h1>
+  <div class="updated" id="updated"></div>
+
+  <div class="bar">
+    <div class="tabs" id="tabs"></div>
+    <div class="lang" role="group" aria-label="language">
+      <button id="lang-en" aria-pressed="false">English</button>
+      <button id="lang-ko" aria-pressed="true">한국어</button>
+    </div>
+  </div>
+  <input class="search" id="q" type="search" placeholder="제목, 저자, 초록에서 검색 (영어·한글)">
+  <div id="list"></div>
+</div>
+
+<script>
+(function () {
+  var state = { data: null, journal: 'all', lang: 'ko', q: '' };
+  var $ = function (id) { return document.getElementById(id); };
+
+  try { var saved = localStorage.getItem('jf-lang'); if (saved) state.lang = saved; } catch (e) {}
+  if (location.hash.length > 1) state.journal = decodeURIComponent(location.hash.slice(1));
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  function isNew(p) {
+    var d = p.first_seen || p.date;
+    return d && (Date.now() - new Date(d).getTime()) < 14 * 864e5;
+  }
+
+  function renderTabs() {
+    var tabs = $('tabs'); tabs.textContent = '';
+    var counts = {};
+    state.data.papers.forEach(function (p) { counts[p.journal] = (counts[p.journal] || 0) + 1; });
+    var items = [{ key: 'all', short: '전체' }].concat(state.data.journals);
+    items.forEach(function (j) {
+      var b = el('button', 'tab', j.short);
+      b.title = j.name || '';
+      var n = el('span', 'n', String(j.key === 'all' ? state.data.papers.length : (counts[j.key] || 0)));
+      b.appendChild(n);
+      b.setAttribute('aria-pressed', String(state.journal === j.key));
+      b.onclick = function () { state.journal = j.key; location.hash = j.key; render(); };
+      tabs.appendChild(b);
+    });
+  }
+
+  function matches(p) {
+    if (state.journal !== 'all' && p.journal !== state.journal) return false;
+    if (!state.q) return true;
+    var hay = [p.title, p.ko_title, p.abstract, p.ko_abstract, (p.authors || []).join(' ')].join(' ').toLowerCase();
+    return hay.indexOf(state.q) !== -1;
+  }
+
+  function card(p, jmap) {
+    var c = el('article', 'card');
+    var m = el('div', 'meta');
+    m.appendChild(el('span', 'chip', (jmap[p.journal] || {}).short || p.journal));
+    m.appendChild(el('span', '', p.date || ''));
+    if (isNew(p)) m.appendChild(el('span', 'new', 'NEW'));
+    c.appendChild(m);
+
+    var ko = state.lang === 'ko';
+    var showKo = ko && p.ko_title;
+    c.appendChild(el('div', 'title', showKo ? p.ko_title : p.title));
+    if (showKo) c.appendChild(el('p', 'orig', p.title));
+    var au = p.authors || [];
+    c.appendChild(el('div', 'authors', au.slice(0, 6).join(', ') + (au.length > 6 ? ' 외 ' + (au.length - 6) + '명' : '')));
+
+    var actions = el('div', 'actions');
+    var absBox = null;
+    if (p.abstract) {
+      var tb = el('button', 'btn', '초록 보기');
+      tb.onclick = function () {
+        if (absBox) { absBox.remove(); absBox = null; tb.textContent = '초록 보기'; return; }
+        var useKo = state.lang === 'ko' && p.ko_abstract;
+        absBox = el('div', 'abs', useKo ? p.ko_abstract : p.abstract);
+        if (state.lang === 'ko' && !p.ko_abstract) absBox.appendChild(el('div', 'note', '※ 한글 번역이 아직 없어 원문(영어)을 보여드립니다.'));
+        else if (useKo) absBox.appendChild(el('div', 'note', '※ 자동 번역입니다. 중요한 내용은 원문을 확인하세요.'));
+        c.insertBefore(absBox, actions.nextSibling);
+        tb.textContent = '초록 닫기';
+      };
+      actions.appendChild(tb);
+    } else {
+      actions.appendChild(el('span', 'note', '초록이 제공되지 않는 논문입니다'));
+    }
+    var a = el('a', 'btn primary', '원문 보기 ↗');
+    a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+    actions.appendChild(a);
+    c.appendChild(actions);
+    return c;
+  }
+
+  function render() {
+    if (!state.data) return;
+    renderTabs();
+    $('lang-en').setAttribute('aria-pressed', String(state.lang === 'en'));
+    $('lang-ko').setAttribute('aria-pressed', String(state.lang === 'ko'));
+    var jmap = {}; state.data.journals.forEach(function (j) { jmap[j.key] = j; });
+    var list = $('list'); list.textContent = '';
+    var rows = state.data.papers.filter(matches).sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+    if (!rows.length) { list.appendChild(el('div', 'empty', state.data.papers.length ? '조건에 맞는 논문이 없습니다.' : '아직 수집된 논문이 없습니다. 첫 자동 수집이 끝나면 여기에 표시됩니다.')); return; }
+    rows.forEach(function (p) { list.appendChild(card(p, jmap)); });
+  }
+
+  $('lang-en').onclick = function () { state.lang = 'en'; try { localStorage.setItem('jf-lang', 'en'); } catch (e) {} render(); };
+  $('lang-ko').onclick = function () { state.lang = 'ko'; try { localStorage.setItem('jf-lang', 'ko'); } catch (e) {} render(); };
+  $('q').oninput = function (e) { state.q = e.target.value.trim().toLowerCase(); render(); };
+  window.addEventListener('hashchange', function () { state.journal = decodeURIComponent(location.hash.slice(1)) || 'all'; render(); });
+
+  fetch('data/papers.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+    state.data = d;
+    if (state.journal !== 'all' && !d.journals.some(function (j) { return j.key === state.journal; })) state.journal = 'all';
+    $('updated').textContent = d.updated ? '마지막 업데이트: ' + new Date(d.updated).toLocaleString('ko-KR') : '';
+    render();
+  }).catch(function () { $('list').appendChild(el('div', 'empty', '데이터를 불러오지 못했습니다. GitHub Pages 주소로 열었는지 확인해 주세요.')); });
+})();
+</script>
+</body>
+</html>
