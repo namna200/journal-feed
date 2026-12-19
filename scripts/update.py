@@ -97,28 +97,68 @@ def chunks(text, limit=4000):
 
 
 class Translator:
+    """무료 번역 엔진을 순서대로 시도합니다. 한 엔진이 막히면(요청 과다 등) 다음 엔진으로 넘어갑니다."""
+
     def __init__(self, budget):
-        self.budget, self.fails = budget, 0
-        try:
-            from deep_translator import GoogleTranslator
-            self.t = GoogleTranslator(source="en", target="ko")
-        except Exception as e:  # noqa: BLE001
-            print("translator unavailable:", e)
-            self.t = None
+        self.budget = budget
+        self.engines = [("gtx", self._gtx), ("google", self._google), ("mymemory", self._mymemory)]
+        self.fails = {name: 0 for name, _ in self.engines}
+        self._dt = None
 
     def ok(self):
-        return self.t is not None and self.budget > 0 and self.fails < 5
+        return self.budget > 0 and any(f < 3 for f in self.fails.values())
+
+    def _gtx(self, c):
+        r = requests.get(
+            "https://translate.googleapis.com/translate_a/single",
+            params={"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": c},
+            headers={"User-Agent": "Mozilla/5.0"}, timeout=30,
+        )
+        r.raise_for_status()
+        return "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
+
+    def _google(self, c):
+        if self._dt is None:
+            from deep_translator import GoogleTranslator
+            self._dt = GoogleTranslator(source="en", target="ko")
+        return self._dt.translate(c)
+
+    def _mymemory(self, c):
+        r = requests.get(
+            "https://api.mymemory.translated.net/get",
+            params={"q": c[:480], "langpair": "en|ko", "de": os.environ.get("CONTACT_EMAIL", "")},
+            timeout=30,
+        )
+        r.raise_for_status()
+        out = r.json()["responseData"]["translatedText"]
+        if not out or "MYMEMORY WARNING" in out:
+            raise RuntimeError("mymemory limit")
+        return out
+
+    def _one(self, c):
+        for name, fn in self.engines:
+            if self.fails[name] >= 3:
+                continue
+            for attempt in range(2):
+                try:
+                    out = fn(c)
+                    self.fails[name] = 0
+                    return out
+                except Exception as e:  # noqa: BLE001
+                    print(f"  [{name}] failed: {str(e)[:90]}")
+                    time.sleep(3 * (attempt + 1))
+            self.fails[name] += 1
+        raise RuntimeError("all engines failed")
 
     def tr(self, text):
         if not text or not self.ok():
             return None
         try:
-            out = " ".join(self.t.translate(c) for c in chunks(text))
-            self.fails = 0
-            time.sleep(0.4)
+            parts = chunks(text, 450 if self.fails["gtx"] >= 3 and self.fails["google"] >= 3 else 3500)
+            out = " ".join(self._one(c) for c in parts)
+            time.sleep(0.5)
             return out
         except Exception as e:  # noqa: BLE001
-            self.fails += 1
             print("  translate failed:", e)
             return None
 
