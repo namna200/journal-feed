@@ -1,0 +1,11 @@
+{
+  "journals": [
+    {"key": "demography", "short": "Demography", "name": "Demography", "issn": ["0070-3370", "1533-7790"]},
+    {"key": "jmf", "short": "JMF", "name": "Journal of Marriage and Family", "issn": ["0022-2445", "1741-3737"]},
+    {"key": "asr", "short": "ASR", "name": "American Sociological Review", "issn": ["0003-1224", "1939-8271"]},
+    {"key": "jhsb", "short": "JHSB", "name": "Journal of Health and Social Behavior", "issn": ["0022-1465", "2150-6000"]}
+  ],
+  "initial_days": 120,
+  "keep_per_journal": 150,
+  "max_new_translations_per_run": 120
+}
