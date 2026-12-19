@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:11:49+00:00",
+ "updated": "2026-12-19T14:19:06+00:00",
  "journals": [
   {
    "key": "demography",
@@ -37,8 +37,8 @@
    "doi": "10.1215/00703370-12879669",
    "url": "https://doi.org/10.1215/00703370-12879669",
    "abstract": "New evidence is provided on the robust links between social relationships and mortality. Analysis uses 19 waves of Australian longitudinal data for individuals aged 50+. Functional and structural social relationships each independently predict mortality. Loneliness is most strongly associated with a higher mortality risk. Investing in social relationships would help protect against mortality risks.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "사회적 관계와 사망 사이의 연관성이 견고하다는 증거",
+   "ko_abstract": "사회적 관계와 사망률 사이의 강력한 연관성에 대한 새로운 증거가 제공됩니다. 분석에서는 50세 이상의 개인을 대상으로 19개의 호주 종단 데이터를 사용합니다. 기능적, 구조적 사회적 관계는 각각 독립적으로 사망률을 예측합니다. 외로움은 높은 사망 위험과 가장 밀접한 관련이 있습니다. 사회적 관계에 투자하면 사망 위험으로부터 보호하는 데 도움이 됩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -54,8 +54,8 @@
    "doi": "10.1215/00703370-12901523",
    "url": "https://doi.org/10.1215/00703370-12901523",
    "abstract": "We present the flow-difference method to disaggregate total net migration by age. It models the age-specific flows of in-migration and out-migration to derive age-specific net migration, even in the absence of data on such flows. We show that the resulting net migration predictions are greatly improved over existing methods that model only the net migration totals.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "연령별 순 마이그레이션: 추정 및 예측을 위한 흐름 차이 접근 방식",
+   "ko_abstract": "우리는 전체 순 이주를 연령별로 분류하기 위한 흐름 차이 방법을 제시합니다. 이는 유입 및 유출의 연령별 흐름을 모델링하여 이러한 흐름에 대한 데이터가 없는 경우에도 연령별 순 이주를 유도합니다. 우리는 결과적인 순 마이그레이션 예측이 순 마이그레이션 합계만 모델링하는 기존 방법에 비해 크게 향상되었음을 보여줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -71,8 +71,8 @@
    "doi": "10.1215/00703370-12871113",
    "url": "https://doi.org/10.1215/00703370-12871113",
    "abstract": "Register data enable researchers to study support availability in country-wide family networks. Survey data can be linked to the register networks to study actual support. Network structure is associated with self-reported availability of family support. Family networks extensively overlap because relatives are present in multiple families.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "가족, 가구, 네트워크: 대규모 네트워크 데이터를 통해 가족의 관계 구조를 다시 생각하다",
+   "ko_abstract": "등록 데이터를 통해 연구원은 전국적인 가족 네트워크에서 지원 가용성을 연구할 수 있습니다. 설문조사 데이터를 등록 네트워크에 연결하여 실제 지원을 연구할 수 있습니다. 네트워크 구조는 가족 지원의 자체 보고 가용성과 관련이 있습니다. 친척이 여러 가족에 존재하기 때문에 가족 네트워크는 광범위하게 겹칩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -87,8 +87,8 @@
    "doi": "10.1215/00703370-12912843",
    "url": "https://doi.org/10.1215/00703370-12912843",
    "abstract": "All humans share one vast family tree, and our place in it leaves a partial imprint on our DNA. Genetic similarity proportions estimate how closely one's DNA resembles that of various reference groups. Our framework estimates genetic similarity while limiting bias from researchers' cultural schemas. Within ancestry groups, genetic similarity varies widely and indexes racialized physical traits. Genetic data offer researchers a lens for studying, not disputing, the social construction of race.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "DNA, 자가 보고된 혈통 및 사회과학적 조사",
+   "ko_abstract": "모든 인간은 하나의 거대한 가계도를 공유하며, 그 안에 있는 우리의 위치는 우리 DNA에 부분적인 각인을 남깁니다. 유전적 유사성 비율은 개인의 DNA가 다양한 참조 그룹의 DNA와 얼마나 유사한지 추정합니다. 우리의 프레임워크는 연구자의 문화적 도식에서 편견을 제한하면서 유전적 유사성을 추정합니다. 조상 그룹 내에서 유전적 유사성은 매우 다양하며 인종화된 신체적 특성을 지표로 삼습니다. 유전 데이터는 연구자들에게 인종의 사회적 구성에 대해 논쟁이 아닌 연구를 위한 렌즈를 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -104,8 +104,8 @@
    "doi": "10.1215/00703370-12877885",
    "url": "https://doi.org/10.1215/00703370-12877885",
    "abstract": "Demographic change plays an important role in shaping wealth inequality in Germany. Aggregate measures of inequality can hide offsetting effects of demographic change. These offsetting effects are especially pronounced for households with children.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "변화하는 인구통계 환경에서 가족 간의 부 불평등: 독일의 증거, 1988~2017",
+   "ko_abstract": "인구통계학적 변화는 독일의 부의 불평등을 형성하는 데 중요한 역할을 합니다. 불평등에 대한 종합적인 측정은 인구통계학적 변화의 상쇄 효과를 숨길 수 있습니다. 이러한 상쇄 효과는 특히 자녀가 있는 가구에서 두드러집니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -120,8 +120,8 @@
    "doi": "10.1215/00703370-12908775",
    "url": "https://doi.org/10.1215/00703370-12908775",
    "abstract": "We analyze how rainfall anomalies affect child survival in semiarid rural Senegal. The study uses 50,000 child records over four decades from the Niakhar HDSS, the oldest in Africa. Past rain shortfalls raise child mortality while current rainfall shocks matter less. Rainfall seasonality shapes children's vulnerability to rainfall anomalies. Food scarcity and disease exposure jointly drive these mortality effects.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "비가 올 때: 세네갈 시골 지역의 어린이 생존에 대한 강우의 이중 영향",
+   "ko_abstract": "우리는 강수량 이상이 세네갈 반건조 시골 지역의 아동 생존에 어떤 영향을 미치는지 분석합니다. 이 연구는 아프리카에서 가장 오래된 Niakhar HDSS에서 40년 동안 수집한 50,000개의 아동 기록을 사용합니다. 과거의 강수량 부족은 어린이 사망률을 증가시키는 반면, 현재의 강수량 충격은 덜 중요합니다. 강우의 계절성은 강우 이상 현상에 대한 어린이의 취약성을 형성합니다. 식량 부족과 질병 노출은 함께 이러한 사망 영향을 유발합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -136,8 +136,8 @@
    "doi": "10.1215/00703370-12868797",
    "url": "https://doi.org/10.1215/00703370-12868797",
    "abstract": "Parental separation involves reorganization at all levels of the family system. Young adults who experienced parental separation have weaker ties to extended kin. These ties are especially weaker on the paternal side. The gaps are smaller in cases of joint physical custody after parental separation.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "부모의 별거와 친척과의 유대 관계의 질",
+   "ko_abstract": "부모의 별거에는 가족 체계의 모든 수준에서의 재조직이 포함됩니다. 부모의 별거를 경험한 청년들은 확대된 친족과의 유대가 약합니다. 이러한 유대는 특히 아버지 쪽에서 더 약합니다. 부모 별거 후 공동 신체적 양육권의 경우 격차가 더 작아집니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -155,8 +155,8 @@
    "doi": "10.1215/00703370-12863652",
    "url": "https://doi.org/10.1215/00703370-12863652",
    "abstract": "Jointly modeling state and county contexts reveals synergistic, not independent, mortality associations. Lowest mortality is observed in economically secure counties within liberal-policy states. For males, extreme county economic insecurity yields high mortality regardless of state policy. For males, high labor force participation raises mortality in conservative state contexts. For females, liberal state policies buffer both county economic and labor disadvantages.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "미국 주 정책 상황, 카운티 경제 상황 및 근로 연령 사망률",
+   "ko_abstract": "주 및 카운티 상황을 공동으로 모델링하면 독립적이 아닌 시너지 효과가 있는 사망률 연관성이 드러납니다. 자유주의 정책을 펼치는 국가 내 경제적으로 안전한 카운티에서 사망률이 가장 낮습니다. 남성의 경우 극심한 카운티 경제적 불안정으로 인해 국가 정책에 관계없이 높은 사망률이 발생합니다. 남성의 경우, 높은 노동력 참여는 보수적인 국가 상황에서 사망률을 높입니다. 여성의 경우 자유주의 국가 정책은 카운티의 경제적, 노동적 불이익을 모두 완화합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -170,8 +170,8 @@
    "doi": "10.1215/00703370-12901668",
    "url": "https://doi.org/10.1215/00703370-12901668",
    "abstract": "This investigation of the predictors of testosterone in American men focuses on the integration of women in the labor market. Men's exposure to women in the workplace is inversely associated with testosterone levels. Other variables significantly predict testosterone, for example, age, race and ethnicity, and marriage. Our results shed light on population-level declines in testosterone worldwide.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "남성성 변화: 미국 남성의 여성 취업 및 기타 사회인구통계학적 테스토스테론 예측 인자",
+   "ko_abstract": "미국 남성의 테스토스테론 예측 변수에 대한 이번 조사는 여성의 노동 시장 통합에 초점을 맞췄습니다. 직장에서 남성이 여성에 노출되는 것은 테스토스테론 수치와 반비례합니다. 다른 변수(예: 연령, 인종 및 민족, 결혼)는 테스토스테론을 유의미하게 예측합니다. 우리의 결과는 전 세계적으로 테스토스테론의 인구 수준 감소를 밝혀줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -190,8 +190,8 @@
    "doi": "10.1215/00703370-12861165",
    "url": "https://doi.org/10.1215/00703370-12861165",
    "abstract": "Joint physical custody remains strongly stratified by education, even in European countries where JPC is widespread. Medium-educated parents catch up with highly educated parents where JPC prevalence is high. Low-educated parents remain less likely to use JPC, regardless of its prevalence across countries. JPC use with young children remains lower, even in countries where shared care is widespread. Flexible forms of JPC (unequal share) are more common in low-prevalence countries.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "공동 신체 양육권의 민주화가 있습니까? 유럽의 증거",
+   "ko_abstract": "JPC가 널리 퍼져 있는 유럽 국가에서도 공동 신체적 양육권은 교육에 따라 강력하게 계층화되어 있습니다. JPC 보급률이 높은 곳에서는 중간 교육 수준의 부모가 높은 교육 수준의 부모를 따라잡습니다. 국가 간 보급률에 관계없이 저학력 부모는 JPC를 사용할 가능성이 낮습니다. 공유 돌봄이 널리 보급된 국가에서도 어린 자녀에 대한 JPC 사용은 여전히 ​​낮습니다. 유연한 형태의 JPC(불균등 지분)는 유병률이 낮은 국가에서 더 일반적입니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -208,8 +208,8 @@
    "doi": "10.1215/00703370-12879760",
    "url": "https://doi.org/10.1215/00703370-12879760",
    "abstract": "Gay and lesbian adults cohabit longer before marriage and marry at older ages than heterosexual adults. Bisexual women in same-sex relationships marry nearly six years later and cohabit about 1.5 years longer before marriage than bisexual women in different-sex relationships, who marry younger than any other group. Age at cohabitation varies little across groups, and differences by partner sex among bisexual men are not statistically significant.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "미국 LGB 성인의 결혼 및 혼전 동거 시기: 연구 노트",
+   "ko_abstract": "게이와 레즈비언 성인은 이성애자 성인보다 결혼 전 동거 기간이 더 길고, 더 나이가 들어 결혼합니다. 동성 관계에 있는 양성애자 여성은 다른 그룹보다 더 어린 나이에 결혼하는 이성애자 여성에 비해 거의 6년 후에 결혼하고 결혼 전 약 1.5년 더 오랫동안 동거합니다. 동거 연령은 그룹별로 거의 다르지 않으며 양성애자 남성의 파트너 성별 차이는 통계적으로 유의하지 않습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -225,8 +225,8 @@
    "doi": "10.1215/00703370-12904529",
    "url": "https://doi.org/10.1215/00703370-12904529",
    "abstract": "We present a Bayesian parametric model to estimate the percentage of childless U.S. women across age. There have been substantial changes to childbearing trajectories for women born in 1950‒1999. The share of women who are childless has increased across most ages in younger cohorts. This increase has not yet had substantial effects on the share of women without children at age 45. Young cohorts would need to experience significant rises in births in the 30s to match earlier cohorts' low childlessness at age 45.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "미국의 연령, 인종, 민족, 교육별 자녀 없는 추세 및 패턴: 연구 노트",
+   "ko_abstract": "우리는 연령별 자녀가 없는 미국 여성의 비율을 추정하기 위해 베이지안 매개변수 모델을 제시합니다. 1950~1999년에 태어난 여성의 출산 궤적에는 상당한 변화가 있었습니다. 자녀가 없는 여성의 비율은 젊은 집단에서 대부분의 연령대에 걸쳐 증가했습니다. 이러한 증가는 아직 45세에 아이가 없는 여성의 비율에 실질적인 영향을 미치지 않았습니다. 젊은 코호트는 45세에 초기 코호트의 낮은 자녀 없음과 일치하도록 30대에 출생률의 상당한 증가를 경험해야 합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -241,8 +241,8 @@
    "doi": "10.1215/00703370-12886422",
    "url": "https://doi.org/10.1215/00703370-12886422",
    "abstract": "Poland's 2020 abortion ruling led to a sharp 6% drop in births 37 weeks later. The decline exceeded the number of legal abortions previously performed. The decline was strongest among younger and childless women. Abortion bans may reduce fertility when they heighten risks of childbearing.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "낙태법 제한이 출산에 미치는 단기 영향: 연구 노트",
+   "ko_abstract": "폴란드의 2020년 낙태 판결로 인해 37주 만에 출산율이 6% 급감했습니다. 이는 이전에 합법적으로 시행된 낙태 건수를 넘어선 수치입니다. 감소세는 젊고 자녀가 없는 여성에게서 가장 두드러졌습니다. 낙태 금지는 출산 위험을 높이는 동시에 출산율을 감소시킬 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -256,8 +256,8 @@
    "doi": "10.1215/00703370-12908491",
    "url": "https://doi.org/10.1215/00703370-12908491",
    "abstract": "Maternal income at birth predicts children's epigenetic aging more strongly than later income. Children of college-educated mothers show lower epigenetic age acceleration at ages 9 and 15. Socioeconomic gaps differ by epigenetic clock: PhenoAge attenuates, DunedinPACE holds, and GrimAge grows by 15. Girls with faster epigenetic aging at age 9 experience menarche earlier. Higher GrimAge at age 9 predicts slower height growth between 9 and 15.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "생물학적 노화의 초기 기원: 9~15세의 산모 소득, 교육 및 DNA 메틸화 패턴",
+   "ko_abstract": "출생 시 산모의 소득은 이후 소득보다 자녀의 후생적 노화를 더 강력하게 예측합니다. 대학 교육을 받은 어머니의 자녀는 9세와 15세에 후성적 연령 가속이 더 낮습니다. 사회 경제적 격차는 후성적 시계에 따라 다릅니다. PhenoAge는 약화되고 DunedinPACE는 유지되며 GrimAge는 15세만큼 증가합니다. 9세에 후성적 노화가 더 빠른 소녀는 초경을 더 일찍 경험합니다. 9세에 GrimAge가 높을수록 9세에서 15세 사이의 키 성장이 느려질 것으로 예상됩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -271,8 +271,8 @@
    "doi": "10.1215/00703370-12908899",
    "url": "https://doi.org/10.1215/00703370-12908899",
    "abstract": "Greater average state Medicaid spending is associated with better self-rated health for poor single mothers. This relationship is stronger for poor, Black single mothers than poor, White or Latina single mothers. Spending variation by state generates substantial spatial inequalities in health. States with larger Black populations spend less, creating a mismatch between effectiveness and implementation.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "건강 및 사회 정책의 인종 불평등: 가난한 미혼모의 메디케이드 지출과 자가 평가 건강 간의 관계 조사",
+   "ko_abstract": "더 큰 평균 주 Medicaid 지출은 가난한 미혼모의 더 나은 자체 평가 건강과 관련이 있습니다. 이 관계는 가난한 백인 또는 라틴계 미혼모보다 가난한 흑인 미혼모의 경우 더 강력합니다. 주별 지출 차이로 인해 건강에 상당한 공간적 불평등이 발생합니다. 흑인 인구가 많은 주는 지출이 적기 때문에 효율성과 실행 사이에 불일치가 발생합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -291,8 +291,8 @@
    "doi": "10.1215/00703370-12902176",
    "url": "https://doi.org/10.1215/00703370-12902176",
    "abstract": "Black infants were tested for drug exposure at more than twice the rate of White infants. Among those tested, both groups had similar positive rates-approximately 20%. Clinical risk factors explain only 38% of the racial disparity in testing rates. The remaining 61% may reflect differential treatment or unmeasured clinician observations. These findings raise concerns about fairness and trust in clinical decision-making.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "유아용 약물 테스트의 인종적 격차: 연구 노트",
+   "ko_abstract": "흑인 영아는 백인 영아에 비해 두 배 이상의 비율로 약물 노출 테스트를 받았습니다. 테스트한 그룹 중 두 그룹 모두 약 20%로 비슷한 양성률을 보였습니다. 임상적 위험 요인은 검사율의 인종적 격차의 38%만을 설명합니다. 나머지 61%는 차등 치료 또는 측정되지 않은 임상 관찰을 반영할 수 있습니다. 이러한 발견은 임상 의사결정의 공정성과 신뢰에 대한 우려를 불러일으킵니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -307,8 +307,8 @@
    "doi": "10.1215/00703370-12916203",
    "url": "https://doi.org/10.1215/00703370-12916203",
    "abstract": "We link full-count 1920-1940 U.S. censuses to death records to study citizenship and longevity. Immigrant men who were citizens by 1930 lived 7.6 months longer than those without first papers. Sons whose fathers were citizens by 1920 lived 4.1 months longer than sons of noncitizens. Earlier naturalization is associated with greater longevity gains in both generations. Adjusting for fathers' SES and sons' early-adult SES reduces the fathers' citizenship effect.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "시민권 및 이민자 장수: 미국 인구조사와 연계된 사회보장국 사망 기록의 증거",
+   "ko_abstract": "우리는 시민권과 장수를 연구하기 위해 1920~1940년 전체 미국 인구 조사를 사망 기록과 연결합니다. 1930년까지 시민이었던 이민자 남성은 첫 번째 서류가 없는 이민자보다 7.6개월 더 오래 살았습니다. 1920년에는 아버지가 시민권자인 아들이 비시민권자의 아들보다 4.1개월 더 오래 살았습니다. 조기 귀화는 두 세대 모두에서 더 큰 장수 이득과 ​​관련이 있습니다. 아버지의 SES와 아들의 초기 성인 SES를 조정하면 아버지의 시민권 효과가 감소합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -323,8 +323,8 @@
    "doi": "10.1111/jomf.70147",
    "url": "https://doi.org/10.1111/jomf.70147",
    "abstract": "Objective We examine how parent–child disconnectedness relates to depressive symptoms among older Europeans, and how this association varies by region, gender, and marital history. Background Negative family dynamics, such as parent–child disconnectedness, may be stigmatized in sociocultural contexts in which it conflicts with values like familism and intergenerational solidarity. While disconnectedness has been linked to compromised well‐being among older adults, its psychological consequences may be more pronounced where strained or absent ties are rare and thus more stigmatized. Method We use eight waves (2004–2022) of Survey of Health and Retirement in Europe (SHARE; n = 159,768 observations) and pooled OLS models to examine whether European region (North, East, South, West) moderates the disconnectedness‐depression association, and whether this varies by gender and marital history. Results Disconnectedness rates range from 1% in Southern Europe to 6% in Western Europe. Men report higher levels of disconnectedness than women across regions, except Southern Europe. Disconnectedness is linked to depressive symptoms in all four regions, with the largest effects in Southern Europe. These associations do not differ significantly by gender, although we detect variation by marital history. Conclusions Disconnectedness has especially severe consequences in contexts with strong familistic norms. In such contexts, disconnected parents may experience feelings of stigmatization, shame, or guilt which render them vulnerable to depression. Structural supports for disconnected parents should consider the broader sociocultural context.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "부모-자녀 단절과 노인의 우울증 증상: 유럽 지역에 따라 협회가 다른가요?",
+   "ko_abstract": "목표 우리는 부모-자녀 단절이 노인 유럽인의 우울증 증상과 어떻게 관련되는지, 그리고 이 연관성이 지역, 성별 및 결혼 이력에 따라 어떻게 다른지 조사합니다. 배경 부모-자녀 단절과 같은 부정적인 가족 역학은 가족주의 및 세대 간 연대와 같은 가치와 충돌하는 사회 문화적 맥락에서 낙인 찍힐 수 있습니다. 단절은 노년층의 웰빙 저하와 연관되어 있지만, 긴장되거나 결여된 유대 관계가 드물고 따라서 낙인이 더 많이 찍힐 경우 그 심리적 결과는 더욱 두드러질 수 있습니다. 방법 우리는 유럽 지역(북부, 동부, 남부, 서부)이 단절 우울증 연관성을 조절하는지 여부와 이것이 성별 및 결혼 이력에 따라 달라지는지 여부를 조사하기 위해 유럽의 건강 및 은퇴 조사(SHARE, n = 159,768 관찰)의 8개 파동(2004~2022)과 통합 OLS 모델을 사용합니다. 결과 연결 끊김 비율은 남부 유럽의 1%에서 서유럽의 6%까지 다양합니다. 남부 유럽을 제외한 모든 지역에서 남성은 여성보다 단절 수준이 더 높은 것으로 나타났습니다. 단절은 4개 지역 모두에서 우울증 증상과 연관되어 있으며, 남부 유럽에서 가장 큰 영향을 미칩니다. 이러한 연관성은 성별에 따라 크게 다르지 않지만 결혼 이력에 따라 차이가 있음을 감지합니다. 결론 단절은 가족주의적 규범이 강한 상황에서 특히 심각한 결과를 초래합니다. 그러한 맥락에서 단절된 부모는 낙인, 수치심, 죄책감을 경험하여 우울증에 취약해질 수 있습니다. 단절된 부모를 위한 구조적 지원은 더 넓은 사회문화적 맥락을 고려해야 합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -340,8 +340,8 @@
    "doi": "10.1111/jomf.70148",
    "url": "https://doi.org/10.1111/jomf.70148",
    "abstract": "Objective In the current study, we focus on perceived partner responsiveness and use a dyadic approach to examine motives and responsiveness simultaneously. Background Perceived partner responsiveness is an important predictor of relationship outcomes such as satisfaction. One predictor of enacted responsiveness is a person's own approach and avoidance motives. Method We used a sample of community couples (N = 214) to examine both partners' approach and avoidance motives as a predictor of both partners' perceived partner responsiveness and relationship satisfaction. Results Results showed that people who had higher approach and avoidance motives were seen as more responsive, and people who saw their partner as more responsive had higher relationship satisfaction. Also, people who had higher approach and avoidance motives saw their partners as more responsive and were more satisfied with their relationship. Finally, people who had higher approach and avoidance motives were more satisfied after accounting for perceptions of partner responsiveness, but this was not true for their partner's satisfaction. Conclusion These results suggest that both partners' approach and avoidance motives influence perceived partner responsiveness and consequently relationship satisfaction.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "동기가 중요하다: 일일 접근 및 회피 동기와 인지된 파트너 반응에 대한 이중적 조사",
+   "ko_abstract": "목표 현재 연구에서 우리는 인식된 파트너 반응성에 초점을 맞추고 동기와 반응성을 동시에 조사하기 위해 이원적 접근 방식을 사용합니다. 배경 인식된 파트너 반응은 만족도와 같은 관계 결과를 예측하는 중요한 요인입니다. 제정된 반응을 예측하는 한 가지 요인은 개인 자신의 접근 방식과 회피 동기입니다. 방법 우리는 커뮤니티 커플(N = 214)의 샘플을 사용하여 두 파트너의 인식된 파트너 반응 및 관계 만족도를 예측하는 변수로서 두 파트너의 접근 방식과 회피 동기를 조사했습니다. 결과 결과에 따르면 접근 동기와 회피 동기가 높은 사람들은 반응성이 더 높은 것으로 나타났고, 파트너의 반응성이 더 높다고 생각하는 사람들은 관계 만족도가 더 높았습니다. 또한 접근 동기와 회피 동기가 높은 사람들은 파트너가 더 반응적이고 관계에 더 만족한다고 여겼습니다. 마지막으로, 접근 동기와 회피 동기가 더 높은 사람들은 파트너 반응에 대한 인식을 고려한 후 더 만족했지만 파트너의 만족도는 그렇지 않았습니다. 결론 이러한 결과는 파트너의 접근 동기와 회피 동기가 인지된 파트너 반응성과 결과적으로 관계 만족도에 영향을 미친다는 것을 시사합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -358,8 +358,8 @@
    "doi": "10.1111/jomf.70145",
    "url": "https://doi.org/10.1111/jomf.70145",
    "abstract": "Objective The objectives of this study were to examine: (1) how much time parents spent in childcare and device use during the pandemic, and (2) how device use during childcare was associated with parental well‐being. Background The pandemic brought dramatic shifts to how people spent their days. Childcare, school, and work moved into family homes, and non‐family connections were facilitated via phones and computers. Parents spent more time both with their children and on devices. Method This study leveraged population‐representative time diary data from 670 parents collected between September 2020 and April 2021 from the National Couples' Health and Time Study. Random intercept models estimated associations between features of childcare and parental well‐being. Results Parents spent 42% of childcare time on a device, and device use during childcare was associated with less happiness and engagement and more stress than childcare without a device. Device use was more common during essential care and backdrop parenting than during enrichment care. Proportionally, more childcare time with adolescent children was concurrent with device use than with younger children. However, the negative association between parents' engagement in childcare and concurrent device use was weaker when care was with adolescents compared to younger children. Conclusion This study suggests that parents' device use may be relevant to understanding the national crisis in parental stress and well‐being. We found that device use has permeated parenting time and device use concurrent with childcare was associated with more stress and less happiness and engagement.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "코로나19 팬데믹 기간 동안 보육, 기기 사용 및 부모의 웰빙",
+   "ko_abstract": "목적 이 연구의 목적은 다음을 조사하는 것이었습니다: (1) 팬데믹 기간 동안 부모가 보육 및 기기 사용에 소비한 시간, (2) 보육 중 기기 사용이 부모의 행복과 어떻게 연관되어 있는지. 배경 팬데믹은 사람들이 하루를 보내는 방식에 극적인 변화를 가져왔습니다. 보육, 학교, 직장이 가족의 집으로 옮겨졌고, 전화와 컴퓨터를 통해 가족 외의 연결이 촉진되었습니다. 부모는 자녀와 함께 기기를 사용하는 데 더 많은 시간을 보냈습니다. 방법 이 연구는 전국 커플의 건강 및 시간 연구에서 2020년 9월부터 2021년 4월 사이에 수집된 670명의 부모로부터 인구를 대표하는 시간 일기 데이터를 활용했습니다. 무작위 절편 모델은 보육 기능과 부모 복지 사이의 연관성을 추정했습니다. 결과 부모는 보육 시간의 42%를 기기에 보냈고, 보육 중 기기 사용은 기기 없이 보육하는 것보다 행복감과 참여도가 낮고 스트레스가 더 많은 것과 관련이 있었습니다. 강화형 돌봄보다는 필수 돌봄과 배경 양육 시 장치 사용이 더 흔했습니다. 비례적으로 청소년기 아동의 보육 시간은 어린 아동보다 기기 사용과 동시에 더 많이 발생했습니다. 그러나 부모의 보육 참여와 동시 장치 사용 사이의 부정적인 연관성은 어린 아이들에 비해 청소년을 돌볼 때 더 약했습니다. 결론 이 연구는 부모의 기기 사용이 부모의 스트레스와 웰빙에 대한 국가적 위기를 이해하는 데 관련이 있을 수 있음을 시사합니다. 우리는 기기 사용이 육아 시간에 스며들었고, 육아와 동시에 기기 사용이 스트레스 증가, 행복 및 참여 감소와 관련이 있다는 것을 발견했습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -375,8 +375,8 @@
    "doi": "10.1111/jomf.70143",
    "url": "https://doi.org/10.1111/jomf.70143",
    "abstract": "Objective This study examined how mothers' and fathers' cumulative multi‐partnered fertility (MPF) trajectories from the focal child's birth to age 15 are associated with parent–child relationship quality in young adulthood and the extent to which these associations are accounted for by parental union dissolution. Background MPF—when parents have children with more than one partner—creates complex family dynamics as compared to traditional nuclear families. Parental financial and emotional support is crucial for young adults to successfully navigate their transitions into adult roles. Yet, prior studies of MPF have focused on outcomes in early and middle childhood. Method Data come from Waves 1–7 of the Future of Families and Child Wellbeing Study (N = 2157 mother–child pairs; N = 1873 father–child pairs). Multivariate OLS and logit models assessed associations between MPF that occurred before versus after the focal child's birth and the child's contact frequency and emotional closeness with each parent, controlling for extensive socioeconomic, demographic, and psychosocial factors. Results MPF—particularly when occurring after the focal child's birth—was consistently linked to weaker parent–young adult relationships, more strongly for father–child contact and closeness. After accounting for union dissolution, these associations were substantially reduced in magnitude but remained statistically significant in many cases, suggesting the unique role of MPF in shaping family dynamics. Conclusion This study provides the first longitudinal evidence linking cumulative maternal and paternal MPF trajectories to diminished parent–young adult relationships.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "성인 초기의 다자간 출산 및 부모-자녀 관계 품질: 가족의 미래 및 아동 복지 연구에서 얻은 증거",
+   "ko_abstract": "목적 이 연구는 초점 자녀의 출생부터 15세까지 어머니와 아버지의 누적 다자간 출산(MPF) 궤적이 젊은 성인기의 부모-자녀 관계 질과 어떻게 연관되어 있는지, 그리고 이러한 연관성이 부모 결합 해체에 의해 설명되는 정도를 조사했습니다. 배경 MPF(부모가 둘 이상의 파트너와 함께 자녀를 갖는 경우)는 전통적인 핵가족과 비교하여 복잡한 가족 역학을 만듭니다. 부모의 재정적, 정서적 지원은 청년들이 성인 역할로 성공적으로 전환하는 데 매우 중요합니다. 그러나 MPF에 대한 이전 연구는 유아기 및 중기 아동기의 결과에 중점을 두었습니다. 방법 데이터는 가족의 미래 및 아동 복지 연구의 1~7차년도에서 나왔습니다(N = 2157 모자-자녀 쌍, N = 1873 아버지-자녀 쌍). 다변량 OLS 및 로짓 모델은 초점 아동의 출생 전후에 발생한 MPF와 아동의 접촉 빈도 및 각 부모와의 정서적 친밀감 사이의 연관성을 평가하여 광범위한 사회경제적, 인구통계학적, 심리사회적 요인을 통제했습니다. 결과 MPF(특히 초점 자녀가 태어난 후에 발생하는 경우)는 지속적으로 약한 부모-젊은 성인 관계와 연관되어 있으며, 아버지-자녀 접촉 및 친밀감은 더욱 강력하게 연관되어 있습니다. 노조 해산을 고려한 후 이러한 연관성은 규모가 크게 줄어들었지만 많은 경우 통계적으로 유의미한 수준을 유지했으며 이는 가족 역학 형성에 있어 MPF의 고유한 역할을 시사합니다. 결론 이 연구는 누적된 모성 및 부계 MPF 궤적을 감소된 부모-젊은 성인 관계와 연결하는 최초의 종단적 증거를 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -391,8 +391,8 @@
    "doi": "10.1111/jomf.70142",
    "url": "https://doi.org/10.1111/jomf.70142",
    "abstract": "Objective This study examines differences in union dissolution risk between same‐gender and different‐gender relationships across 16 countries/territories. Background Previous single‐country studies come to distinct conclusions about whether same‐gender relationships are more likely to dissolve than different‐gender relationships. However, it is unclear whether these differences in findings indicate actual cross‐country variation or differences in data and methods. Methods The analysis relies on harmonized data from the second round of the Generations and Gender Survey, covering 16 countries/territories. Event‐history models based on 97,154 co‐residential unions, including 2952 same‐gender unions, are used to estimate differences in union dissolution risk. Results We find that same‐gender relationships are more likely to dissolve than different‐gender relationships in all 16 countries/territories. Effect sizes are stronger in countries with relatively unfavorable laws and attitudes, but they are also relatively strong in some of the most favorable country contexts. Differences are more pronounced among marriages than among cohabiting unions. Conclusion Same‐gender relationships are more likely to dissolve than different‐gender relationships across all countries and territories, and there is modest cross‐national variation in the strength of this association.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "동성커플과 이성커플의 결합해산 위험 차이에 대한 16개국 연구",
+   "ko_abstract": "목적 이 연구는 16개 국가/지역에 걸쳐 동성 관계와 이성 관계 간의 노조 해산 위험의 차이를 조사합니다. 배경 이전의 단일 국가 연구에서는 동성 관계가 이성 관계보다 해소될 가능성이 더 높은지에 대해 뚜렷한 결론을 내렸습니다. 그러나 이러한 결과의 차이가 실제 국가 간 차이를 나타내는지, 아니면 데이터와 방법의 차이를 나타내는지는 확실하지 않습니다. 방법 분석은 16개 국가/영토를 대상으로 한 2차 세대 및 성별 설문조사의 조화된 데이터에 의존합니다. 2952개의 동성 노조를 포함해 97,154개의 공동 거주 노조를 기반으로 한 사건 이력 모델을 사용하여 노조 해산 위험의 차이를 추정했습니다. 결과 우리는 16개 국가/영토 모두에서 동성 관계가 이성 관계보다 해소될 가능성이 더 높다는 것을 발견했습니다. 효과 크기는 법과 태도가 상대적으로 불리한 국가에서 더 강하지만, 가장 유리한 일부 국가 상황에서도 상대적으로 강합니다. 동거 조합보다 결혼 생활에서 차이가 더 두드러집니다. 결론 모든 국가와 지역에서 동성 관계는 이성 관계보다 해소될 가능성이 더 높으며, 이 연관성의 강도에는 국가 간 차이가 약간 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -407,8 +407,8 @@
    "doi": "10.1111/jomf.70139",
    "url": "https://doi.org/10.1111/jomf.70139",
    "abstract": "Objective Using a sample of US parents, this study analyzes how wealth deprivation, as measured through net worth poverty, is associated with parental psychosocial health, including measures of distress, self‐esteem, aggravation, and disagreement. Background Net worth poverty refers to households whose wealth (assets minus debts) is less than one‐fourth of the federal poverty line. As a type of economic distress, net worth poverty likely has negative effects on parental psychosocial wellbeing. These effects likely complement, but are not a substitute for the negative effects of income poverty. Method Data come from the Panel Study of Income Dynamics on 5507 parents observed between 2001 and 2021. Multilevel (mixed‐effects) models assessed the association between poverty status and outcomes. Poverty status included considerations of both income and net worth, with additional models measuring whether net worth poverty status reflected the absence of assets (asset poverty) or the presence of debts (debt poverty). Results Relative to not being poor, parents who experienced net worth poverty had higher predicted levels of psychological distress and lower levels of self‐esteem. Effects were statistically comparable to those of income poverty. Parents who were most at risk were those who experienced asset poverty; debt poverty was associated only with lower self‐esteem. Conclusion Net worth poverty, the modal form of poverty in the US, is an important component of economic distress and was associated with poorer parental wellbeing.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "순자산 빈곤과 부모의 복지",
+   "ko_abstract": "목적 미국 부모의 표본을 사용하여 이 연구는 순자산 빈곤을 통해 측정된 부의 박탈이 고통, 자존감, 악화 및 불일치 측정을 포함한 부모의 심리사회적 건강과 어떻게 연관되어 있는지 분석합니다. 배경 순자산 빈곤은 자산(부채를 뺀 자산)이 연방 빈곤선의 4분의 1 미만인 가구를 의미합니다. 경제적 고통의 한 유형으로서 순자산 빈곤은 부모의 심리사회적 웰빙에 부정적인 영향을 미칠 가능성이 높습니다. 이러한 효과는 소득 빈곤의 부정적인 효과를 보완할 수는 있지만 대체할 수는 없습니다. 방법 데이터는 2001년부터 2021년 사이에 관찰된 5507명의 부모를 대상으로 한 소득 역학 패널 연구에서 나온 것입니다. 다단계(혼합 효과) 모델은 빈곤 상태와 결과 사이의 연관성을 평가했습니다. 빈곤 상태에는 순자산 빈곤 상태가 자산 부재(자산 빈곤) 또는 부채 존재(부채 빈곤)를 반영하는지 여부를 측정하는 추가 모델과 함께 소득과 순자산에 대한 고려 사항이 포함되었습니다. 결과 가난하지 않은 것과 비교하여 순자산 빈곤을 경험한 부모는 예상되는 심리적 고통 수준이 높았고 자존감 수준이 낮았습니다. 효과는 소득 빈곤의 효과와 통계적으로 유사했습니다. 가장 위험에 처한 부모는 자산 빈곤을 경험한 부모였습니다. 부채 빈곤은 낮은 자존감과만 관련이 있었습니다. 결론 미국에서 빈곤의 양상적 형태인 순자산 빈곤은 경제적 어려움의 중요한 구성 요소이며 부모의 복지가 좋지 않은 것과 관련이 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -424,8 +424,8 @@
    "doi": "10.1111/jomf.70144",
    "url": "https://doi.org/10.1111/jomf.70144",
    "abstract": "Objective This study examines the association between informal caregiving and depressive symptoms among young adults in South Korea, with attention to gender differences and care target heterogeneity. Background Research on informal caregiving and caregivers' well‐being has largely focused on caregivers who assume this role at a normatively expected stage of the life course. In South Korea, rapid population aging and continued reliance on family‐based care have made caregiving during young adulthood an increasingly important social issue. Yet little is known about how caregiving is associated with young adults' mental health or whether these associations differ by gender. Method Data come from three waves (2022–2024) of the Seoul Young Adult Panel Study (N = 12,485 person‐waves from 5106 individuals aged 18–35). Individual fixed effects models are estimated to use within‐person variation and control for time‐invariant characteristics. Gender‐stratified models, interaction analyses, and care target‐specific models are employed. Results Caregiving is associated with a significant increase in depressive symptoms. This association is significantly stronger among women than men. Care target analyses reveal that grandparent and parent care are linked to elevated depressive symptoms among women, whereas no care target is significantly associated with men's mental health. Conclusion Mental health costs of early family care may fall disproportionately on women, contributing to gender inequality in health during the transition to adulthood. These findings underscore the need for formal care provisions and gender‐sensitive support policies that address the disproportionate burden borne by young women in rapidly aging societies.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "가족 부양자로서의 청년: 한국 서울의 비공식 돌봄과 우울 증상의 연관성에 대한 성별 차이",
+   "ko_abstract": "목적 본 연구는 성별 차이와 돌봄 대상 이질성에 주목하여 한국 청년들의 비공식 돌봄과 우울증 증상 사이의 연관성을 조사합니다. 배경 비공식 간병과 간병인의 웰빙에 관한 연구는 일반적으로 기대되는 인생 과정의 단계에서 이러한 역할을 맡는 간병인에 주로 초점을 맞춰 왔습니다. 한국에서는 급속한 인구 고령화와 가족 기반 돌봄에 대한 지속적인 의존으로 인해 청년기 돌봄이 점점 더 중요한 사회 문제로 자리잡고 있습니다. 그러나 간병이 젊은 성인의 정신 건강과 어떻게 연관되어 있는지 또는 이러한 연관성이 성별에 따라 다른지에 대해서는 알려진 바가 거의 없습니다. 방법 데이터는 서울 청년 패널 연구의 세 가지 파동(2022-2024)에서 나왔습니다(18-35세 개인 5,106명, N = 12,485명 파동). 개별 고정 효과 모델은 시간 불변 특성에 대해 개인 내 변동 및 제어를 사용하는 것으로 추정됩니다. 성별 계층화 모델, 상호 작용 분석 및 치료 대상별 모델이 사용됩니다. 결과 간병은 우울증 증상의 상당한 증가와 관련이 있습니다. 이 연관성은 남성보다 여성에게서 훨씬 더 강합니다. 치료 대상 분석에 따르면 조부모와 부모의 돌봄은 여성의 우울증 증상 증가와 관련이 있는 반면, 남성의 정신 건강과 유의미한 연관은 없는 치료 대상이 있는 것으로 나타났습니다. 결론 초기 가족 돌봄의 정신 건강 비용은 여성에게 불균형적으로 쏠릴 수 있으며, 이는 성인으로 전환하는 동안 건강에 있어서 성 불평등에 기여할 수 있습니다. 이러한 연구 결과는 급속히 노령화되는 사회에서 젊은 여성이 짊어지는 불균형적인 부담을 해결하기 위한 공식적인 돌봄 조항과 성인지 지원 정책의 필요성을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -444,8 +444,8 @@
    "doi": "10.1111/jomf.70141",
    "url": "https://doi.org/10.1111/jomf.70141",
    "abstract": "Objective This study investigated whether parental leave duration and personal income predict trajectories of postpartum relationship and sexual satisfaction in first‐time parent couples. Background The transition to parenthood disrupts couples' functioning due to personal, relational, and economic changes. Yet, to our knowledge, no study has investigated how income and parental leave policies could simultaneously contribute to trajectories of relationship and sexual satisfaction, particularly among first‐time parent couples. Method A convenience sample of 211 Canadian primiparous couples participated in a dyadic prospective study, completing validated questionnaires from pregnancy to 24 months postpartum. Results Dyadic latent growth curve analyses revealed that bearing mothers' higher income and partners' longer parental leave were associated with mothers' higher relationship satisfaction at 4 months postpartum, whereas partners' higher income predicted lower relationship satisfaction for mothers at 4 months postpartum. Both parents' income was associated with slower declines in partners' relationship satisfaction over time, whereas partners' leave duration was associated with mothers' faster decline in relationship satisfaction over time, with a quicker decline from 4 to 12 months postpartum. For sexual satisfaction, mothers' longer leave predicted lower satisfaction in their partners at 4 months postpartum, whereas higher income showed mixed associations. Conclusion Parental leave and income appear to play both protective and detrimental roles in first‐time parents' postpartum relationship and sexual satisfaction. Implications Findings offer valuable insights for perinatal professionals and policymakers supporting new parents.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "소득과 육아 휴직 기간은 처음 부모가 된 부부의 관계 및 성적 만족도의 궤적과 관련이 있습니까?",
+   "ko_abstract": "목적 본 연구는 초보 부부의 출산휴가 기간과 개인 소득이 산후 관계와 성적 만족도의 궤적을 예측하는지를 조사했다. 배경 부모가 되는 전환은 개인적, 관계적, 경제적 변화로 인해 부부의 기능을 방해합니다. 그러나 우리가 아는 한, 소득과 육아 휴직 정책이 어떻게 관계와 성적 만족의 궤적에 동시에 기여할 수 있는지, 특히 처음으로 부모를 둔 부부 사이에서 조사한 연구는 없습니다. 방법 211명의 캐나다 초산부부로 구성된 편의 표본이 부부 전향적 연구에 참여하여 임신부터 산후 24개월까지 검증된 설문지를 작성했습니다. 결과 Dyadic 잠재 성장 곡선 분석에 따르면 산모의 소득이 높을수록, 파트너의 육아 휴직 기간이 길어지면 산후 4개월에 어머니의 관계 만족도가 높아지는 반면, 파트너의 소득이 높을수록 산후 4개월에 어머니의 관계 만족도가 낮아질 것으로 예상됩니다. 두 부모 모두의 소득은 시간이 지남에 따라 파트너의 관계 만족도가 더 느리게 감소하는 것과 관련이 있는 반면, 파트너의 휴가 기간은 시간이 지남에 따라 어머니의 관계 만족도가 더 빠르게 감소하는 것과 관련이 있으며, 산후 4개월에서 12개월 사이에 더 빠르게 감소합니다. 성적 만족도에 대해서는 산모의 휴가가 길어질수록 산후 4개월 파트너의 만족도가 낮아질 것으로 예상되는 반면, 소득이 높을수록 혼합된 연관성을 보였습니다. 결론 육아 휴직과 소득은 초보 부모의 산후 관계와 성적 만족도에 보호적인 역할과 해로운 역할을 모두 수행하는 것으로 보입니다. 시사점 결과는 새로운 부모를 지원하는 주산기 전문가와 정책 입안자에게 귀중한 통찰력을 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -461,8 +461,8 @@
    "doi": "10.1111/jomf.70138",
    "url": "https://doi.org/10.1111/jomf.70138",
    "abstract": "Objective This research examines how children's living arrangements with grandparents, alongside their living arrangements with parents, are associated with cognitive achievement. It also investigates whether these associations are confounded and moderated by household environments and coresiding parents' characteristics. Background The critical role of parents and their living arrangements with children in shaping developmental outcomes is well‐documented. Despite growing attention to the role of grandparents in social mobility and the prevalence of multigenerational coresidence in India, little is known about how grandparent coresidence influences children's cognitive achievement. Method Probit and ordered probit models were used to analyze data from the India Human Development Survey (n = 30,460 children). To address potential confounding, Inverse Probability of Treatment Weighting was applied. Results Among children aged 8–11 who have coresiding mothers, living with grandparents is associated with higher cognitive test scores, particularly among those without coresiding fathers. However, this association is substantially attenuated after adjusting for the higher household socioeconomic status and parental education levels typically observed in multigenerational households. The cognitive advantages associated with grandparent coresidence are concentrated in rural households. Conclusion Grandparent coresidence largely mirrors and reproduces existing social inequalities, but may also serve to mitigate inequalities by providing additional developmental support to children in resource‐constrained households.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "인도의 조부모 공동 거주와 어린이의 인지 성취",
+   "ko_abstract": "목적 이 연구는 자녀의 조부모와의 생활 방식과 부모와의 생활 방식이 인지적 성취와 어떻게 연관되어 있는지 조사합니다. 또한 이러한 연관성이 가정 환경과 함께 거주하는 부모의 특성에 의해 혼란스럽고 조정되는지 여부를 조사합니다. 배경 발달 결과를 형성하는 데 있어 부모와 자녀와의 생활 방식의 중요한 역할은 잘 문서화되어 있습니다. 인도에서 사회적 이동성과 다세대 동거의 확산에 있어 조부모의 역할에 대한 관심이 높아지고 있음에도 불구하고 조부모의 동거가 어린이의 인지적 성취에 어떻게 영향을 미치는지에 대해서는 알려진 바가 거의 없습니다. 인도 인간 발달 조사(n = 30,460명의 어린이) 데이터를 분석하기 위해 방법 프로빗(Probit) 모델과 순서형 프로빗(Ordered Probit) 모델을 사용했습니다. 잠재적 혼란을 해결하기 위해 치료 확률의 역확률 가중치가 적용되었습니다. 결과 동거하는 어머니가 있는 8~11세 아동 중 조부모와 함께 사는 경우 특히 동거하는 아버지가 없는 아동의 인지 테스트 점수가 더 높았습니다. 그러나 이러한 연관성은 다세대 가구에서 일반적으로 관찰되는 높은 가구의 사회 경제적 지위와 부모 교육 수준을 조정한 후에는 상당히 약화됩니다. 조부모 공동 거주와 관련된 인지적 이점은 농촌 가구에 집중되어 있습니다. 결론 조부모 공동 거주는 기존의 사회적 불평등을 대부분 반영하고 재생산하지만 자원이 제한된 가구의 어린이에게 추가적인 발달 지원을 제공하여 불평등을 완화하는 역할도 할 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -477,8 +477,8 @@
    "doi": "10.1111/jomf.70137",
    "url": "https://doi.org/10.1111/jomf.70137",
    "abstract": "Objective This study examines German parents' post‐birth employment trajectories, highlighting gender differences in (mis)matches between work‐hour preferences and actual employment. Background Previous studies on post‐birth employment rarely considered work‐hour preferences, whereas research on such preferences seldom takes a longitudinal perspective. We bridge these two literature streams by using a dynamic approach, illustrating how actual‐to‐preferred work‐hour mismatches evolve when the youngest child is aged 0–3. Method We applied multichannel sequence and fuzzy clustering analysis on data from the German Socio‐Economic Panel (SOEP, 2008–2025), restricting our sample to 525 cohabitating couples. Next, we used Dirichlet regression to link the identified (fuzzy) patterns to individual, household, and contextual characteristics. Results Among mothers, many were satisfied with their current work hours, but mismatches between actual and preferred working hours increased for some as children grew older, with mothers employed in short part‐time jobs being more likely to wish to work more hours (i.e., underemployment), whereas full‐time working mothers preferred to reduce their hours (i.e., overemployment). Among full‐time working fathers, a substantial share felt either consistently overemployed or satisfied with their current hours. Dirichlet regression revealed that among fathers, especially job characteristics were associated with overemployment, whereas individual characteristics and constraints were associated with longer‐term preferences for inactivity among mothers. Conclusion Results highlight that overemployment and employment matched with preferences were much more common among parents than underemployment, leaving little room for reallocation of paid and unpaid work within couples.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "실제 근무 시간과 선호 근무 시간 간의 (불일)일치: 독일 부모의 출생 후 궤적에 대한 동적 분석",
+   "ko_abstract": "목적 이 연구는 독일 부모의 출산 후 취업 궤적을 조사하여 근무 시간 선호와 실제 고용 사이의 (불)일치에 있어서 성별 차이를 강조합니다. 배경 출산 후 취업에 관한 이전 연구에서는 근무 시간 선호도를 거의 고려하지 않았으나, 그러한 선호도에 대한 연구에서는 종단적 관점을 취하는 경우가 거의 없었습니다. 우리는 막내 아이가 0~3세일 때 실제 근무 시간과 선호 근무 시간의 불일치가 어떻게 전개되는지를 보여주는 동적 접근 방식을 사용하여 이 두 가지 문헌 흐름을 연결합니다. 방법 독일 사회경제 패널(SOEP, 2008-2025)의 데이터에 다중 채널 시퀀스 및 퍼지 클러스터링 분석을 적용하여 표본을 525명의 동거 커플로 제한했습니다. 다음으로 Dirichlet 회귀 분석을 사용하여 식별된(퍼지) 패턴을 개인, 가구 및 상황별 특성에 연결했습니다. 결과 어머니들 중 많은 사람들이 현재 근무 시간에 만족했지만, 자녀가 성장함에 따라 실제 근무 시간과 선호하는 근무 시간의 불일치가 일부 증가했으며, 단기 시간제 근무를 하는 어머니는 더 많은 시간을 일하고 싶어하는 경향이 높았고(즉, 불완전 고용), 전일제 일하는 어머니는 시간을 줄이는 것을 선호했습니다(예: 과잉 고용). 풀타임으로 일하는 아버지들 사이에서 상당한 비율이 지속적으로 과잉 고용을 느끼거나 현재 시간에 만족한다고 느꼈습니다. Dirichlet 회귀 분석에 따르면 아버지의 경우 특히 직업 특성이 과잉 고용과 관련이 있는 반면, 어머니의 개인 특성과 제약은 비활동에 대한 장기적인 선호와 관련이 있는 것으로 나타났습니다. 결론 결과는 과잉고용과 선호도에 맞는 고용이 불완전 고용보다 부모들 사이에서 훨씬 더 흔했으며, 부부 내에서 유급 및 무급 노동을 재분배할 여지가 거의 없음을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -493,8 +493,8 @@
    "doi": "10.1111/jomf.70140",
    "url": "https://doi.org/10.1111/jomf.70140",
    "abstract": "Objective This study investigates whether the receipt of child support is associated with adolescents' likelihood of completing high school and doing so on time among youth raised in single‐parent households. Background Children growing up in single‐parent families, particularly, those headed by single mothers, face elevated risks of economic and educational disadvantages. Prior research shows that child support improves children's cognitive and socioemotional development in early and middle childhood, yet evidence on its association with longer‐term educational attainment remains limited. Methods Using data from the 1997 cohort of the National Longitudinal Survey of Youth, we analyze a sample of 1931 youth who either received child support or were eligible to receive it. Outcomes include timely high school graduation and high school diploma attainment. We estimate logistic regression models and augmented inverse probability weighted models to compare educational outcomes between child support recipients and eligible nonrecipients. Additional heterogeneity analyses by parental education and sensitivity checks are conducted. Results Youth who received child support were both more likely to graduate from high school on time and to eventually earn a high school diploma compared to nonrecipients. These differences were not observed among adolescents in socioeconomically disadvantaged single‐parent households. Conclusion Child support receipt is associated with more favorable educational trajectories for some adolescents in single‐parent families, particularly with respect to timely and conventional high school completion.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "한부모 가정 청소년의 고등학교 성적 형성에 있어서 자녀 양육비의 역할",
+   "ko_abstract": "목적 본 연구는 한부모 가정에서 자란 청소년 중 자녀양육비 수령이 청소년의 고등학교 졸업 및 제때 졸업 가능성과 관련이 있는지 조사합니다. 배경 한부모 가정에서 성장하는 아동, 특히 미혼모 가정에서 성장하는 아동은 경제적, 교육적 불이익을 당할 위험이 높습니다. 이전 연구에 따르면 자녀 양육비는 유아기 및 중기 아동의 인지 및 사회정서적 발달을 향상시키지만 장기 교육 달성과의 연관성에 대한 증거는 여전히 제한적입니다. 방법 전국 청소년 종단 조사의 1997년 코호트 데이터를 사용하여 자녀 양육비를 받았거나 받을 자격이 있는 1931명의 청소년 샘플을 분석합니다. 결과에는 적시에 고등학교 졸업 및 고등학교 졸업장 취득이 포함됩니다. 우리는 자녀 양육비 수혜자와 적격 비수혜자 간의 교육 결과를 비교하기 위해 로지스틱 회귀 모델과 증강 역확률 가중 모델을 추정합니다. 부모교육을 통한 추가적인 이질성 분석과 민감도 점검을 실시한다. 결과 자녀양육비를 받은 청소년은 비수혜자에 비해 고등학교를 제때 졸업할 가능성이 더 높았고 최종적으로 고등학교 졸업장을 취득할 가능성도 더 높았습니다. 이러한 차이는 사회 경제적으로 불리한 편부모 가구의 청소년들에서는 관찰되지 않았습니다. 결론 자녀 양육비 수령은 편부모 가정의 일부 청소년에게 특히 시기적절하고 일반적인 고등학교 졸업과 관련하여 보다 유리한 교육 궤도와 관련이 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -510,8 +510,8 @@
    "doi": "10.1111/jomf.70135",
    "url": "https://doi.org/10.1111/jomf.70135",
    "abstract": "Objective This study examines how short‐term fertility intentions evolve before and after transitions between relationship stages. Background Prior research has primarily compared fertility intentions across partnership statuses, while giving less attention to within‐person dynamics surrounding partnership transitions and the question of whether shifts reflect anticipatory selection or post‐transition changes. Method Using longitudinal data from the German Family Panel (waves 2008–2022), we apply an event‐centered fixed effects design to estimate changes in fertility intentions up to 2 years before and after transitions to dating, cohabitation, and marriage. Stratified analyses assess variation by gender, age, and subsequent relationship stability. Results Entry into dating from singlehood is followed by a modest within‐person increase in fertility intentions. Entry into cohabitation is associated with rising intentions before the transition and sustained increases thereafter. Marriage transitions are characterized by anticipatory increases. Intentions increase after dating only in relationships that persist, underscoring the role of stability. Men and older individuals enter marriage with high fertility intentions, while women report higher intentions before cohabitation. Conclusions Different partnership stages act as distinct mechanisms for the evolution of fertility intentions over the life course. Dating is an early stage at which intentions begin to respond to new relational circumstances, while intentions increase ahead of cohabitation and are already high before marriage.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "데이트에서 결혼까지: 파트너십 전환에 따른 단기 출산 의도의 변화",
+   "ko_abstract": "목표 이 연구는 관계 단계 간 전환 전후에 단기 출산 의도가 어떻게 진화하는지 조사합니다. 배경 이전 연구에서는 주로 파트너십 상태 전반에 걸쳐 출산 의도를 비교한 반면, 파트너십 전환을 둘러싼 개인 내 역학과 변화가 예상 선택 또는 전환 후 변화를 반영하는지 여부에 대한 질문에는 덜 관심을 기울였습니다. 방법 독일 가족 패널(2008~2022년 조사)의 종단적 데이터를 사용하여 이벤트 중심 고정 효과 설계를 적용하여 데이트, 동거 및 결혼으로 전환하기 전후 최대 2년까지 출산 의도의 변화를 추정합니다. 계층화 분석은 성별, 연령 및 후속 관계 안정성에 따른 변화를 평가합니다. 결과 독신 생활부터 데이트를 시작하면 출산 의향이 약간 증가합니다. 동거에 진입하는 것은 전환 전의 의도 상승과 이후 지속적인 증가와 관련이 있습니다. 결혼 전환은 기대되는 증가를 특징으로 합니다. 지속되는 관계에서만 데이트 후 의도가 증가하여 안정성의 역할을 강조합니다. 남성과 노년층은 임신 가능성이 높은 결혼 의향을 갖고 결혼하는 반면, 여성은 동거 전 결혼 의향이 더 높은 것으로 보고됩니다. 결론 다양한 파트너십 단계는 생애 전반에 걸쳐 출산 의도의 진화를 위한 뚜렷한 메커니즘으로 작용합니다. 데이트는 새로운 관계 상황에 반응하기 시작하는 초기 단계이며, 동거를 앞두고 의도가 높아지고 결혼 전에도 이미 의도가 높습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -527,8 +527,8 @@
    "doi": "10.1111/jomf.70132",
    "url": "https://doi.org/10.1111/jomf.70132",
    "abstract": "Background Family research on TGD youth has largely framed parental responses as affirming or rejecting, obscuring the ambiguous relational space where support and doubt coexist. Ambiguous Loss Theory and the Minority Family Stress Model (MFSM) offer complementary frameworks for understanding how unclear, inconsistent, or fragmented family responses may function as a distinct form of minority stress. Centering youths' perspectives is critical for clarifying how these dynamics shape well‐being. Method Using a qualitative design, semi‐structured interviews were conducted with a convenience sample of TGD adolescents who had disclosed their gender identity to at least one family member. Interviews focused on family reactions to disclosure and subsequent relational dynamics. Data were analyzed using reflexive thematic analysis to identify patterns of ambiguity in parental and family responses. Results Analysis identified multiple forms of family response ambiguity, including partial affirmation, misalignment between verbal support and behavior, emotional unpreparedness, and divided responses across family members. Participants described relational climates marked by instability and uncertainty, in which caregivers were physically present yet emotionally inconsistent. These ambiguous responses were experienced as ongoing stressors rather than transitional stages toward acceptance. Conclusion Ambiguous parental responses constitute a distinct relational process that produces conditions of ambiguous loss for TGD adolescents, with caregivers present in form but not emotional substance. Implications Findings highlight the need for family‐level interventions that promote clarity, consistency, and integrated affirmation to reduce minority family stress and support TGD youths' well‐being.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "“그들은 적극적으로 악의적이지 않으며 적극적으로 지지하지도 않습니다”: 트랜스젠더와 성별이 다양한 청소년의 혼합 가족 지원과 모호한 소속감",
+   "ko_abstract": "배경 TGD 청소년에 대한 가족 연구는 대체로 부모의 반응을 긍정 또는 거부로 구성하여 지지와 의심이 공존하는 모호한 관계 공간을 모호하게 만들었습니다. 모호한 손실 이론과 소수자 가족 스트레스 모델(MFSM)은 불분명하고 일관성이 없거나 단편화된 가족 반응이 소수자 스트레스의 독특한 형태로 작용할 수 있는 방법을 이해하기 위한 보완적인 프레임워크를 제공합니다. 이러한 역학이 웰빙을 어떻게 형성하는지 명확히 하려면 청소년의 관점을 중심에 두는 것이 중요합니다. 방법 질적 설계를 사용하여 적어도 한 명의 가족 구성원에게 자신의 성 정체성을 공개한 TGD 청소년의 편의 표본을 사용하여 반구조화된 인터뷰를 실시했습니다. 인터뷰는 공개에 대한 가족의 반응과 그에 따른 관계 역학에 초점을 맞췄습니다. 부모와 가족 반응의 모호함 패턴을 식별하기 위해 성찰적 주제 분석을 사용하여 데이터를 분석했습니다. 결과 분석에서는 부분적인 긍정, 언어 지원과 행동 간의 불일치, 감정적 준비 부족, 가족 구성원 간의 분열된 반응 등 다양한 형태의 가족 반응 모호성을 식별했습니다. 참가자들은 간병인이 물리적으로 존재하지만 정서적으로 일관성이 없는 불안정성과 불확실성으로 특징지어지는 관계적 분위기를 설명했습니다. 이러한 모호한 반응은 수용을 향한 과도기 단계라기보다는 지속적인 스트레스 요인으로 경험되었습니다. 결론 모호한 부모의 반응은 TGD 청소년에게 모호한 상실의 조건을 생성하는 뚜렷한 관계 과정을 구성하며, 보호자는 형식적으로는 존재하지만 감정적인 내용은 존재하지 않습니다. 시사점 결과는 소수 가족의 스트레스를 줄이고 TGD 청소년의 웰빙을 지원하기 위해 명확성, 일관성 및 통합된 확인을 촉진하는 가족 수준 개입의 필요성을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -542,8 +542,8 @@
    "doi": "10.1111/jomf.70124",
    "url": "https://doi.org/10.1111/jomf.70124",
    "abstract": "Objective Drawing on in‐depth interviews, this study explores why different‐sex couples choose marriage over nonmarital cohabitation. Background Studies find that nonmarital cohabitation and other alternatives to marriage have become increasingly common and widely accepted in the United States, yet marriage remains prevalent and aspirational, particularly among college‐educated adults. Existing accounts emphasize marriage's symbolic value as a marker of status and adulthood, its legal and financial benefits, and its normative force as a taken‐for‐granted next step in a committed relationship. We know less about whether and how partners subscribe to these meanings, how they negotiate them in a relationship, or how the decision to marry unfolds as a dyadic process. Methods I conducted 34 in‐depth separate interviews with 17 economically advantaged US couples ages 25–40, some married and others in nonmarital cohabitation, to examine how respondents perceived differences between nonmarital cohabitation and marriage. Results Partners experienced marriage and nonmarital cohabitation as substantively similar and their relationship as already complete without marriage. They still described marriage as necessary to secure legibility, that is, to make their relationship easily and readily understandable and recognizable to others. This concern was less about judgment from loved ones than about misrecognition by strangers and institutional gatekeepers. Interviewing both partners shows that legibility is a relational property, with its burdens traveling across the dyad and concentrating unevenly between partners. Conclusion This study highlights the continuing importance of marriage as an institution in contemporary American society, even amid widely accepted alternatives. The continuity couples experience between nonmarital cohabitation and marriage lends some support to deinstitutionalization accounts. The persistence of legibility concerns, however, suggests that marriage has not lost its institutional force so much as shifted where that force operates, from inside the relationship to the social world surrounding it. As long as marriage remains the most legible form of partnership, opting out carries costs that even the most secure and committed couples feel compelled to avoid.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "결혼하는 이유는 무엇입니까? 변화하는 관계 환경에서 결혼 지속성에 대한 이해",
+   "ko_abstract": "목적 심층 인터뷰를 바탕으로 이 연구는 이성 커플이 비혼 동거 대신 결혼을 선택하는 이유를 탐구합니다. 배경 연구에 따르면 미국에서는 비혼 동거와 결혼에 대한 다른 대안이 점점 보편화되고 널리 받아들여지고 있지만, 특히 대학 교육을 받은 성인들 사이에서는 결혼이 여전히 널리 퍼져 있고 열망하는 것으로 나타났습니다. 기존 기록에서는 지위와 성인기의 지표로서 결혼의 상징적 가치, 결혼의 법적, 재정적 혜택, 그리고 헌신적인 관계의 다음 단계로 당연시되는 규범적 힘을 강조합니다. 우리는 파트너가 이러한 의미에 동의하는지 여부와 방법, 관계에서 이를 협상하는 방법, 결혼 결정이 일대일 과정으로 어떻게 전개되는지에 대해 덜 알고 있습니다. 방법 나는 응답자들이 비혼 동거와 결혼 사이의 차이를 어떻게 인식하는지 조사하기 위해 경제적으로 유리한 25~40세 미국 커플 17쌍(일부는 기혼, 비혼 동거 중)을 대상으로 34회의 심층 개별 인터뷰를 실시했습니다. 결과 파트너는 결혼과 비혼인 동거를 실질적으로 유사하게 경험했으며 결혼 없이도 두 사람의 관계가 이미 완전한 것으로 나타났습니다. 그들은 여전히 ​​가독성을 확보하기 위해, 즉 자신의 관계를 다른 사람들이 쉽고 쉽게 이해하고 알아볼 수 있도록 하기 위해 결혼이 필요하다고 설명했습니다. 이러한 우려는 사랑하는 사람의 판단보다는 낯선 사람과 제도적 문지기의 잘못된 인식에 대한 것이었습니다. 두 파트너를 인터뷰한 결과 가독성은 관계형 속성이며, 그 부담은 쌍방을 가로질러 이동하고 파트너 간에 고르지 않게 집중된다는 것을 보여줍니다. 결론 이 연구는 널리 받아들여지는 대안들 속에서도 현대 미국 사회에서 제도로서 결혼의 지속적인 중요성을 강조합니다. 비혼 동거와 결혼 사이의 연속성 부부 경험은 탈시설 계정에 어느 정도 도움을 줍니다. 그러나 가독성에 대한 우려가 지속된다는 것은 결혼이 제도적 힘을 잃지 않고 그 힘이 작용하는 곳, 즉 관계 내부에서 그것을 둘러싼 사회 세계로 이동했음을 시사합니다. 결혼이 가장 읽기 쉬운 파트너십 형태로 남아 있는 한, 결혼을 거부하는 것은 가장 안전하고 헌신적인 커플이라도 피해야 한다고 느끼는 비용을 수반합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -561,8 +561,8 @@
    "doi": "10.1111/jomf.70136",
    "url": "https://doi.org/10.1111/jomf.70136",
    "abstract": "Objective The present study examined multilevel family processes involving individual‐level psychological functioning (i.e., low life satisfaction) and dyad‐level behavioral functioning (i.e., shared breakfast skipping) underlying the associations between family socioeconomic disadvantages and physical health outcomes (i.e., overweight/obesity and poor self‐rated health) among Korean parents and adolescents. Background Family socioeconomic disadvantages are associated with physical health outcomes. However, few studies have examined psychological and behavioral pathways underlying these associations and how such dynamics unfold through individual‐, dyad‐, and cross‐level continuities within Korean families. Method Data were from 2387 Korean parent‐adolescent dyads (89% mothers; M age = 43.44, SD = 3.78; 45.8% adolescent girls; M age = 12.99, SD = 0.13) participating in Waves 1, 2, and 3 (2018–2020) of the Korean Children and Youth Panel Survey. Longitudinal structural equation modeling was used. Results Longitudinal associations between family socioeconomic disadvantages and parent and adolescent physical health outcomes were mediated by multilevel family processes. For example, cross‐level continuities emerged such that parents' low life satisfaction (individual‐level) influenced by family socioeconomic disadvantages positively predicted shared breakfast‐skipping behavior (dyad‐level). In turn, this shared breakfast‐skipping predicted poor physical health outcomes among both parents and adolescents. Conclusion Findings suggested that family socioeconomic disadvantage shapes multilevel family stress processes, which contribute to less favorable physical health outcomes among Korean parents and adolescents. Addressing poor parental psychological functioning may help reduce its downstream effects on shared behavioral and physical health risks within Korean families.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "가족의 사회경제적 단점, 심리행동적 가족과정, 한국 부모와 청소년의 신체건강",
+   "ko_abstract": "목적 본 연구는 한국 부모와 청소년의 가족 사회 경제적 불리함과 신체 건강 결과(즉, 과체중/비만 및 열악한 자기 평가 건강) 사이의 연관성을 뒷받침하는 개인 수준의 심리적 기능(즉, 낮은 삶의 만족도) 및 부부 수준의 행동 기능(즉, 아침 식사를 함께 거르는 것)과 관련된 다단계 가족 프로세스를 조사했습니다. 배경 가족의 사회경제적 불이익은 신체 건강 결과와 관련이 있습니다. 그러나 이러한 연관성의 근간을 이루는 심리적, 행동적 경로와 그러한 역학이 한국 가족 내에서 개인, 부부, 교차 수준의 연속성을 통해 어떻게 전개되는지 조사한 연구는 거의 없습니다. 방법 데이터는 한국 아동 및 청소년 패널 설문조사의 1차, 2차, 3차(2018~2020)에 참여한 한국 부모 청소년 쌍방(89% 어머니, M 연령 = 43.44, SD = 3.78, 45.8% 여아 청소년, M 연령 = 12.99, SD = 0.13)에서 얻은 것입니다. 종방향 구조 방정식 모델링이 사용되었습니다. 결과 가족의 사회경제적 불이익과 부모 및 청소년의 신체 건강 결과 사이의 종단적 연관성은 다단계 가족 과정에 의해 매개되었습니다. 예를 들어, 가족의 사회경제적 불이익에 영향을 받은 부모의 낮은 삶의 만족도(개인 수준)가 아침 식사를 거르는 행동(쌍 수준)을 공유하는 것을 긍정적으로 예측하는 교차 수준 연속성이 나타났습니다. 결과적으로, 이렇게 함께 아침 식사를 거르는 것은 부모와 청소년 모두의 신체 건강에 좋지 않은 결과를 가져올 것으로 예측되었습니다. 결론 연구 결과는 가족의 사회경제적 불리함이 다단계 가족 스트레스 과정을 형성하고, 이는 한국 부모와 청소년의 신체 건강 결과에 덜 유리한 영향을 미친다는 것을 시사했습니다. 부모의 열악한 심리적 기능을 해결하는 것은 한국 가족 내에서 공유되는 행동 및 신체 건강 위험에 대한 후속 영향을 줄이는 데 도움이 될 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -577,8 +577,8 @@
    "doi": "10.1111/jomf.70133",
    "url": "https://doi.org/10.1111/jomf.70133",
    "abstract": "Objective This study examines the extent to which the “Empty Nest Syndrome” (ENS) is experienced in the United Kingdom—the phenomenon whereby parents experience adverse mental and physical health following their final child leaving home. Background Although the ENS has previously been explored in cross‐sectional data, such analyses cannot determine whether effects develop following this life course event or account for time‐variant heterogeneities. Method We employ within‐effects, two‐way fixed effects (TWFE), and fixed‐effects individual slopes (FEIS) models on 13 waves of the UK Household Longitudinal Study (N = 12,530). Results Using within‐effects regressions we find that parents suffer negligible negative health outcomes following a transition to the empty nest, irrespective of sex, age, or social class. Two‐way fixed effects models indicate no significant associations between becoming an empty‐nester and health. However, women experience a significant decrease in physical health, potentially reflecting reciprocity in mother–child relations—a mechanism previously unconsidered, warranting further investigation. Conclusion This study provides a necessary longitudinal perspective on the existence of empty nest syndrome, examining both its mental and physical components.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "영국의 빈 둥지 증후군",
+   "ko_abstract": "목적 이 연구는 영국에서 마지막 자녀가 집을 떠난 후 부모가 정신적, 육체적 건강에 부정적인 영향을 미치는 현상인 \"빈 둥지 증후군\"(ENS)이 경험되는 정도를 조사합니다. 배경 ENS는 이전에 횡단면 데이터에서 탐색되었지만 그러한 분석으로는 이 생애 과정 이후에 영향이 발생하는지 또는 시간에 따른 이질성을 설명하는지 결정할 수 없습니다. 방법 우리는 영국 가구 종단 연구(N = 12,530)의 13개 파동에 대해 내효과, 양방향 고정 효과(TWFE) 및 고정 효과 개별 기울기(FEIS) 모델을 사용합니다. 결과 효과 내 회귀를 사용하여 우리는 부모가 성별, 연령 또는 사회 계층에 관계없이 빈 둥지로 전환한 후 무시할 수 있는 부정적인 건강 결과를 겪는다는 것을 발견했습니다. 양방향 고정 효과 모델은 빈 둥지가 되는 것과 건강 사이에 유의미한 연관성이 없음을 나타냅니다. 그러나 여성은 신체 건강이 크게 감소하며 이는 잠재적으로 모자 관계의 상호성을 반영합니다. 이는 이전에는 고려되지 않았던 메커니즘이므로 추가 조사가 필요합니다. 결론 이 연구는 정신적, 육체적 구성 요소를 모두 조사하여 빈 둥지 증후군의 존재에 대해 필요한 종단적 관점을 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -593,8 +593,8 @@
    "doi": "10.1111/jomf.70131",
    "url": "https://doi.org/10.1111/jomf.70131",
    "abstract": "Objective This study investigates how parent–child closeness is linked with children's outcomes and whether the association is moderated by family socioeconomic status (SES). Background Much of the prior research on parenting and child wellbeing centers around “investments” that parents make in children, including intensive educational and engagement activities. These investments differ by parental SES, with higher economic status enabling parents to invest more resources in their children's development. Yet, close parent–child relationships are another key aspect of family life which are beneficial for youth outcomes and may have less variation by SES. Method We use data from the Future of Families and Child Wellbeing Study (n = 1563) to investigate the association between parent–child closeness, child activities, and youth behavioral problems at ages 9 and 15. We test how these associations differ by family SES and we consider the association between child activities and parent–child closeness. Results We find a significant association between parent–child closeness and youth behavioral problems at Years 9 and 15, net of covariates and child activities. We also find some evidence that the association is stronger among low‐income youth, particularly, at age 9. Conclusion These findings suggest that parent–child closeness may be an especially important source of support for youth in lower‐income families, where access to resource‐intensive activities and other forms of parental investment is more limited. Implications Future research on family dynamics and child wellbeing should take parent–child closeness into account and should explore the role of SES in shaping family dynamics.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "부모-자녀 친밀감과 자녀 행동: 낮은 사회경제적 지위의 강점 가족 생활",
+   "ko_abstract": "목적 이 연구는 부모-자녀 친밀감이 어린이의 결과와 어떻게 연관되어 있는지, 그리고 이러한 연관성이 가족 사회경제적 지위(SES)에 의해 조정되는지 여부를 조사합니다. 배경 양육 및 아동 복지에 관한 이전 연구의 대부분은 집중적인 교육 및 참여 활동을 포함하여 부모가 아동에게 하는 \"투자\"를 중심으로 이루어졌습니다. 이러한 투자는 부모의 SES에 따라 다르며, 경제적 지위가 높을수록 부모는 자녀의 발달에 더 많은 자원을 투자할 수 있습니다. 그러나 긴밀한 부모-자녀 관계는 청소년 결과에 유익하고 SES에 의한 변동이 적을 수 있는 가족 생활의 또 다른 주요 측면입니다. 방법 우리는 미래의 가족 및 아동 복지 연구(n = 1563)의 데이터를 사용하여 9세와 15세의 부모-자녀 친밀감, 아동 활동 및 청소년 행동 문제 사이의 연관성을 조사합니다. 우리는 이러한 연관성이 가족 SES에 따라 어떻게 다른지 테스트하고 아동 활동과 부모-자녀 친밀감 사이의 연관성을 고려합니다. 결과 우리는 공변량과 아동 활동을 제외하고 9학년과 15학년의 부모-자녀 친밀감과 청소년 행동 문제 사이에 중요한 연관성을 발견했습니다. 우리는 또한 저소득층 청소년, 특히 ​​9세에서 연관성이 더 강하다는 몇 가지 증거를 발견했습니다. 결론 이러한 연구 결과는 부모-자녀 친밀감이 자원 집약적 활동 및 기타 형태의 부모 투자에 대한 접근이 더 제한적인 저소득층 청소년을 지원하는 데 특히 중요한 원천이 될 수 있음을 시사합니다. 시사점 가족 역동성과 아동 복지에 대한 향후 연구에서는 부모-자녀 친밀도를 고려해야 하며 가족 역동성을 형성하는 데 있어 SES의 역할을 탐구해야 합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -609,8 +609,8 @@
    "doi": "10.1111/jomf.70134",
    "url": "https://doi.org/10.1111/jomf.70134",
    "abstract": "Objective This study sought to identify sibling relationship profiles based on warmth, hostility, rivalry, and conflict resolution, and examines their associations with socio‐emotional adjustment. We addressed two main questions: (1) Do distinct profiles emerge when incorporating rivalry and conflict resolution? and (2) How do these profiles differ in their associations with prosocial behavior, conduct problems, and self‐esteem? Background Sibling research often overlooks rivalry and conflict resolution. These dimensions are critical during middle childhood and adolescence as peer and identity dynamics intensify. Method Using data from 657 German children (M age = 11.25, SD = 2.14; 49.2% female), we employed latent profile analysis (LPA). Associations with adjustment (prosocial behavior, conduct problems, and self‐esteem) were examined using the R3‐step and BCH methods to account for classification uncertainty. Results Five profiles were identified: harmonious, hostile, rival, affect‐intense, and uninvolved. Harmonious profiles were associated with higher prosocial behavior and self‐esteem and lower conduct problems. Hostile and rival profiles showed less favorable adjustment, characterized by lower self‐esteem and higher conduct problems. Affect‐intense and uninvolved profiles displayed intermediate patterns of adjustment. Conclusion Sibling relationship profiles were meaningfully associated with children's socio‐emotional adjustment. Including rivalry and conflict resolution reveals previously overlooked dynamics, such as the rival profile. Implications Findings highlight the importance of considering sibling dynamics in family‐based interventions aimed at fostering children's emotional and social well‐being.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "형제 관계 프로필 및 사회 정서적 적응과의 연관성",
+   "ko_abstract": "목적 본 연구는 따뜻함, 적대감, 경쟁, 갈등 해결을 기반으로 형제 관계 프로필을 식별하고 사회 정서적 적응과의 연관성을 조사하려고 했습니다. 우리는 두 가지 주요 질문을 다루었습니다. (1) 경쟁과 갈등 해결을 통합할 때 뚜렷한 프로필이 나타나는가? (2) 친사회적 행동, 품행 문제, 자존감과의 연관성에서 이러한 프로필은 어떻게 다릅니까? 배경 형제자매 연구는 종종 경쟁과 갈등 해결을 간과합니다. 이러한 차원은 또래와 정체성 역학이 강화되는 유년기와 청소년기에 매우 중요합니다. 방법 657명의 독일 어린이(M 연령 = 11.25, SD = 2.14, 49.2% 여성)의 데이터를 사용하여 잠재 프로필 분석(LPA)을 사용했습니다. 분류 불확실성을 설명하기 위해 R3 단계 및 BCH 방법을 사용하여 조정(친사회적 행동, 품행 문제 및 자존감)과의 연관성을 조사했습니다. 결과 다섯 가지 프로필이 확인되었습니다: 조화로움, 적대적, 경쟁적, 정서적 집중, 비관여. 조화로운 프로필은 높은 친사회적 행동과 자존감, 낮은 행동 문제와 관련이 있었습니다. 적대적 및 경쟁적 프로필은 낮은 자존감과 높은 행동 문제를 특징으로 하는 덜 호의적인 조정을 보여주었습니다. 영향이 강한 프로필과 관련되지 않은 프로필은 중간 조정 패턴을 나타냈습니다. 결론 형제자매 관계 프로필은 아동의 사회정서적 적응과 유의미한 연관이 있었습니다. 경쟁과 갈등 해결을 포함하면 라이벌 프로필과 같이 이전에 간과되었던 역학 관계가 드러납니다. 시사점 연구 결과는 어린이의 정서적, 사회적 복지를 육성하기 위한 가족 기반 개입에서 형제자매 역학을 고려하는 것이 중요하다는 점을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -630,8 +630,8 @@
    "doi": "10.1111/jomf.70129",
    "url": "https://doi.org/10.1111/jomf.70129",
    "abstract": "Objective The current paper examines the relationship between the racial composition of parent dyads and stress, with family support as a potential mediator. Background Multiracial families have increased dramatically in the United States over the last several decades. Research indicates that parents in multiracial families face more stress and family conflict than their monoracial counterparts, resulting in increased rates of relationship dissolution. Little research, however, addresses the key determinants of stress that may lead to greater relational distress for parents in multiracial families. Moreover, during major life transitions, such as the early years of parenthood, parents in multiracial families may face unique, and potentially more frequent challenges, than parents in monoracial families as they attempt to mesh differing cultural values and norms, exacerbating their experiences of stress. Moreover, the challenges multiracial families face must be situated within the present‐day, sociopolitical context in the United States where racial tensions and immigration policies have heightened the stress experienced by families of color. In the face of these challenges, the current study examines how family support may serve as a key resilience factor during new parenthood for multiracial families. Method Analyses were conducted using data from Wave IV of the National Longitudinal Study of Adolescent to Adult Health, which included 3831 parents during early parenthood (3132 Monoracial; 699 Multiracial) between 25 and 34 years old (M = 29.24; 58% Female; child age range: 0–3 years old). The analyses are not dyadic; the data includes measurements from one parent only. Results Parents in multiracial families experienced more general stress than parents in monoracial families. Furthermore, parents in White partner/partner of color (White‐POC) dyads reported higher stress compared to all other racial compositions. Financial family support, but not emotional support, partially mediated the relationship between racial composition and stress; such that parents in multiracial families reported more financial family support, which then predicted greater stress. Conclusion Parents in certain types of multiracial families (i.e., White‐POC) may be at heightened risk of experiencing stress. In addition, receiving financial support from family members was a significant predictor of stress for parents in multiracial families. Future analysis should continue to explore the diversity of multiracial dyads to understand the specific risks within different racial compositions.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "다인종 가족의 스트레스와 건강 격차: 정서적, 재정적 가족 지원이 인지된 스트레스와 생리적 스트레스에 미치는 차별적 영향",
+   "ko_abstract": "목표 현재 논문은 부모 쌍방의 인종 구성과 스트레스 사이의 관계를 잠재적 중재자로서의 가족 지원을 통해 조사합니다. 배경 지난 수십 년 동안 미국에서는 다인종 가족이 극적으로 증가했습니다. 연구에 따르면 다인종 가족의 부모는 단일 인종 가족에 비해 더 많은 스트레스와 가족 갈등에 직면하여 관계 해소 비율이 높아집니다. 그러나 다인종 가족의 부모에게 더 큰 관계적 고통을 초래할 수 있는 스트레스의 주요 결정 요인을 다루는 연구는 거의 없습니다. 더욱이, 부모가 되는 초기와 같은 인생의 주요 전환기 동안 다인종 가족의 부모는 서로 다른 문화적 가치와 규범을 결합하려고 시도하여 스트레스 경험을 악화시키려고 시도하면서 단일 인종 가족의 부모보다 독특하고 잠재적으로 더 빈번한 어려움에 직면할 수 있습니다. 더욱이, 다인종 가족이 직면한 어려움은 인종적 긴장과 이민 정책으로 인해 유색인종 가족이 경험하는 스트레스가 고조된 현재 미국의 사회정치적 상황에 놓여 있어야 합니다. 이러한 어려움에 직면하여 현재 연구에서는 다인종 가족의 새로운 부모 역할을 하는 동안 가족 지원이 어떻게 주요 회복력 요소로 작용할 수 있는지 조사합니다. 방법 분석은 25세에서 34세 사이의 초기 부모(3132 단일인종, 699 다인종)(M = 29.24, 58% 여성, 아동 연령 범위: 0-3세) 동안 3,831명의 부모를 포함하는 청소년부터 성인 건강에 대한 전국 종단 연구의 4차 데이터를 사용하여 수행되었습니다. 분석은 이원적이지 않습니다. 데이터에는 한 부모의 측정값만 포함됩니다. 결과 다인종 가족의 부모는 단일 인종 가족의 부모보다 일반적인 스트레스를 더 많이 경험했습니다. 또한, 백인 파트너/유색인 파트너(White‐POC) 쌍의 부모는 다른 모든 인종 구성에 비해 더 높은 스트레스를 보고했습니다. 정서적 지원이 아닌 재정적 가족 지원은 인종 구성과 스트레스 사이의 관계를 부분적으로 매개했습니다. 다인종 가족의 부모는 가족의 재정적 지원을 더 많이 보고했고, 이는 더 큰 스트레스를 예측했습니다. 결론 특정 유형의 다인종 가족(예: White‐POC)의 부모는 스트레스를 경험할 위험이 더 높을 수 있습니다. 또한, 가족으로부터 경제적 지원을 받는 것은 다인종가정 부모의 스트레스를 예측하는 중요한 변수였다. 향후 분석에서는 다양한 인종 구성 내의 구체적인 위험을 이해하기 위해 다인종 쌍방의 다양성을 계속해서 탐구해야 합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -646,8 +646,8 @@
    "doi": "10.1111/jomf.70130",
    "url": "https://doi.org/10.1111/jomf.70130",
    "abstract": "Objective This study examines historical change in the gendered economic foundations of marriage among U.S. cohabiting couples from 1983 to 2019. Background Men's economic prospects have long been central to marriage formation, and women's have become more important over time. Less is known about historical change in associations between partners' relative earnings and marriage and whether these patterns differ by education. Method This study analyzes 16 panels of the nationally representative Survey of Income and Program Participation (https://www.census.gov/programs‐surveys/sipp/data.html), following 19,014 different‐sex cohabiting couples prospectively from observed cohabitation onset (183,710 couple‐months; 2647 marriages). Cox proportional hazards models estimate associations between couples' relative earnings and marriage across cohabitation‐onset cohorts and by couple education. Results Dual‐earner and male‐breadwinner couples have similar marriage hazards. Female‐breadwinner couples have lower marriage hazards, particularly in earlier cohabitation‐onset cohorts, but this negative association attenuates over time. The female‐breadwinner association is substantially more negative among couples in which neither partner has a college degree than among couples in which either partner has a college degree, with little evidence that its change over time differs by education. Conclusion The economic correlates of marriage have become less differentiated by gender. This change is driven primarily by a declining marriage penalty associated with female breadwinning, while dual‐earner couples remain broadly similar to male‐breadwinner couples. Implications In the context of stalled progress toward gender equality, these findings point to meaningful but incomplete change in the gendered economic foundations of marriage, alongside persistent educational disparities in the marriage penalty associated with female breadwinning.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "1983~2019년 미국 동거 커플의 성별에 따른 결혼 경제 기반 변화",
+   "ko_abstract": "목적 이 연구는 1983년부터 2019년까지 미국 동거 커플의 성별에 따른 경제적 결혼 기반의 역사적 변화를 조사합니다. 배경 남성의 경제적 전망은 오랫동안 결혼 형성의 핵심이었으며 여성의 경제적 전망은 시간이 지남에 따라 더욱 중요해졌습니다. 파트너의 상대적 소득과 결혼 간 연관성의 역사적 변화와 이러한 패턴이 교육에 따라 다른지에 대해서는 알려진 바가 적습니다. 방법 이 연구는 동거가 시작될 것으로 예상되는 19,014쌍의 이성 동거 커플(183,710쌍 월, 2647쌍 결혼)을 대상으로 전국을 대표하는 소득 및 프로그램 참여 조사(https://www.census.gov/programs‐surveys/sipp/data.html)의 16개 패널을 분석합니다. Cox 비례 위험 모델은 동거 시작 코호트와 부부 교육을 통해 부부의 상대 소득과 결혼 사이의 연관성을 추정합니다. 결과 맞벌이 부부와 남성 부양자 부부는 결혼에 대한 위험이 비슷합니다. 여성 가장이 가장 많은 커플은 결혼 위험이 더 낮으며, 특히 초기 동거 시작 집단에서 이러한 부정적인 연관성은 시간이 지남에 따라 약화됩니다. 여성 가장의 연관성은 파트너 중 한 사람이 대학 학위를 갖고 있는 커플보다 두 파트너 모두 대학 학위가 없는 커플 사이에서 훨씬 더 부정적이며, 시간에 따른 변화가 교육에 따라 다르다는 증거가 거의 없습니다. 결론 결혼의 경제적 상관관계는 성별에 따라 덜 차별화되었습니다. 이러한 변화는 주로 여성 생계와 관련된 결혼 처벌 감소에 의해 주도되는 반면, 맞벌이 부부는 남성 생계 부부와 대체로 유사합니다. 시사점 성평등을 향한 진전이 정체된 상황에서, 이러한 연구 결과는 결혼의 성별에 따른 경제적 기초에 의미가 있지만 불완전한 변화가 있음을 지적하며, 여성의 생계와 관련된 결혼 처벌에 대한 지속적인 교육 격차도 지적합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -663,8 +663,8 @@
    "doi": "10.1111/jomf.70126",
    "url": "https://doi.org/10.1111/jomf.70126",
    "abstract": "Objective This study explores how job applicant telework preferences interact with family caregiving responsibilities and gender to influence hiring decisions and employer perceptions in the post‐pandemic labor market. Background Traditionally, teleworkers faced employment penalties like lower salary growth and fewer promotion opportunities than in‐office employees. Despite widespread adoption of telework since the COVID‐19 pandemic, little is known about how employers evaluate telework requests from job applicants with varying family care responsibilities. Method In an original conjoint survey experiment, 2031 hiring decision makers in telework‐feasible positions evaluated hypothetical job applicants with randomly assigned attributes including telework preferences and family care responsibilities. Results Applicants requesting telework faced hiring penalties and negative perceptions of availability, commitment, and reliability. More frequent telework requests received greater hiring penalties. Telework requests were perceived more favorably for applicants with child or adult care responsibilities than those without care responsibilities, though caregivers to adults were penalized regardless of telework requests. Gender did not moderate these relationships. Conclusion Despite widespread adoption, employers continue to view telework less favorably than in‐office work. However, modest telework requests from employees with family care responsibilities, especially parents of young children, may be more acceptable to employers during the hiring process. Implications These findings highlight the persistence of stigma toward workplace flexibility in US workplaces, especially for those without clear family caregiving roles.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "자녀 없음, 돌봄 없음, 재택근무 없음: 재택근무 요청 시 벌금 부과",
+   "ko_abstract": "목표 이 연구는 취업 지원자의 원격 근무 선호도가 가족 간병 책임 및 성별과 어떻게 상호작용하여 팬데믹 이후 노동 시장에서 고용 결정 및 고용주 인식에 영향을 미치는지 탐구합니다. 배경 전통적으로 원격 근무자는 사무실 직원보다 급여 인상이 적고 승진 기회가 적다는 등 고용 불이익을 받았습니다. 코로나19 팬데믹 이후 원격근무가 널리 채택되었음에도 불구하고, 고용주가 다양한 가족 돌봄 책임이 있는 구직자의 원격근무 요청을 평가하는 방법에 대해서는 알려진 바가 거의 없습니다. 방법 원래의 공동 조사 실험에서 2031년 원격 근무 가능 직위 채용 의사 결정자는 원격 근무 선호도 및 가족 돌봄 책임을 포함하여 무작위로 할당된 속성을 가진 가상의 입사 지원자를 평가했습니다. 결과 재택근무를 요청한 지원자는 고용 불이익과 가용성, 헌신 및 신뢰성에 대한 부정적인 인식에 직면했습니다. 재택근무 요청 빈도가 높을수록 고용 처벌이 더 커졌습니다. 원격근무 요청은 돌봄 책임이 없는 지원자보다 아동 또는 성인 돌봄 책임이 있는 지원자에게 더 호의적으로 인식되었지만, 성인 간병인은 원격근무 요청과 관계없이 처벌을 받았습니다. 성별은 이러한 관계를 조절하지 않았습니다. 결론 광범위한 채택에도 불구하고 고용주는 여전히 원격근무를 사내근무보다 덜 호의적으로 보고 있습니다. 그러나 가족 돌봄 책임이 있는 직원, 특히 어린 자녀를 둔 부모의 적당한 원격 근무 요청은 고용 과정에서 고용주가 더 수용할 수 있습니다. 시사점 이러한 결과는 미국 직장, 특히 명확한 가족 간병 역할이 없는 직장의 유연성에 대한 낙인이 지속된다는 점을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -679,8 +679,8 @@
    "doi": "10.1111/jomf.70127",
    "url": "https://doi.org/10.1111/jomf.70127",
    "abstract": "Objective This study examines how parenthood influences women's occupational status in China and how spousal occupational pairings shape motherhood penalties across occupational groups. Background Existing studies on the motherhood penalty have predominantly focused on wage outcomes, providing limited insight into how motherhood affects women's occupational status, particularly in labor markets where employment extends beyond stable wage work. In addition, research has paid relatively little attention to how women's occupational trajectories are shaped by their occupational positions and the dynamics within the couple. Method This study analyzed a nationally representative longitudinal sample of 6814 married women of reproductive age (15–49) in China, drawing on data from the China Family Panel Studies (2012–2022), yielding 19,091 person‐years of observation. Fixed‐effects regression models were estimated to examine within‐individual changes in occupational status associated with parenthood and to test how these effects are conditioned by spousal occupational pairings. Results The motherhood penalty on occupational status varies substantially across occupational groups. High‐status women experience the largest occupational status penalties, particularly when married to low‐status husbands. Middle‐status women face modest but statistically nonsignificant penalties. Low‐status women experience upward shifts in occupational status. Spousal occupational resources attenuate but do not eliminate the penalty, even among the most advantaged couples. Conclusion The motherhood penalty is both occupationally stratified and relationally embedded. Policies should address the distinct constraints faced by mothers at different occupational positions by reducing workplace rigidity for high‐status women and extending social protections and childcare access for low‐status women.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "모성 처벌에 대한 재고: 중국의 직업 계층화, 배우자 결합, 여성의 직업 궤적",
+   "ko_abstract": "목적 이 연구는 중국에서 부모 역할이 여성의 직업적 지위에 어떻게 영향을 미치는지, 그리고 배우자 직업 조합이 직업 그룹 전반에 걸쳐 모성 처벌을 어떻게 형성하는지 조사합니다. 배경 모성 처벌에 대한 기존 연구는 주로 임금 결과에 초점을 맞춰 왔으며, 특히 고용이 안정적인 임금 노동을 넘어서는 노동 시장에서 모성이 여성의 직업 상태에 어떻게 영향을 미치는지에 대한 제한된 통찰력을 제공했습니다. 게다가, 연구에서는 여성의 직업 궤도가 직업적 지위와 부부 내 역동성에 의해 어떻게 형성되는지에 대해 상대적으로 거의 관심을 기울이지 않았습니다. 방법 이 연구는 중국 가족 패널 연구(2012~2022)의 데이터를 바탕으로 중국에서 가임기(15~49세) 기혼 여성 6,814명의 전국 대표 종단 표본을 분석하여 19,091인년 관찰 결과를 산출했습니다. 고정 효과 회귀 모델은 부모 역할과 관련된 직업 상태의 개인 내 변화를 조사하고 이러한 효과가 배우자 직업 조합에 의해 어떻게 조절되는지 테스트하기 위해 추정되었습니다. 결과 직업 상태에 대한 모성 처벌은 직업 그룹에 따라 상당히 다양합니다. 높은 지위의 여성은 특히 낮은 지위의 남편과 결혼했을 때 가장 큰 직업적 지위의 불이익을 경험합니다. 중간 지위의 여성은 적당하지만 통계적으로 유의미하지 않은 처벌을 받습니다. 낮은 지위의 여성은 직업적 지위의 상승을 경험한다. 배우자 직업 자원은 가장 유리한 부부 사이에서도 페널티를 약화시키지만 제거하지는 않습니다. 결론 모성애에 대한 처벌은 직업적으로 계층화되고 관계적으로 내재되어 있습니다. 정책은 높은 지위의 여성에 대한 직장의 경직성을 줄이고 낮은 지위의 여성에 대한 사회 보호 및 보육 접근성을 확대함으로써 다양한 직업 위치에 있는 어머니가 직면하는 뚜렷한 제약을 해결해야 합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -694,8 +694,8 @@
    "doi": "10.1111/jomf.70128",
    "url": "https://doi.org/10.1111/jomf.70128",
    "abstract": "Objective This study examined the associations between childhood exposure to parental depression (ages 0–17) and individuals' depressive symptoms in mid‐ and later life (ages 50–80). Additionally, it investigated the mediating role of adult family trajectories (ages 18–49) and the conditioning role of respondent gender. Background Life course pathways connecting early adversity to later‐life mental health remain underexplored in non‐Western contexts. Elucidating these patterns informs understanding of intergenerational health disparities within families. Method Using data from the China Health and Retirement Longitudinal Study (N = 13,015), sequence and cluster analyses identified family trajectories, while regression and decomposition models examined associative pathways. Results First, childhood parental depression was associated with elevated later‐life depressive symptoms; maternal‐only and paternal‐only depression showed comparable associations, whereas dual‐parental depression was associated with greater symptom burden than either parent‐specific exposure alone. Second, family trajectories represented a modest associative pathway: childhood parental depression was associated with a higher likelihood of high‐fertility trajectories, which were associated with higher symptoms, and a lower likelihood of moderate‐ or low‐fertility trajectories, which were associated with lower symptoms. Third, the lower symptoms associated with low‐fertility relative to high‐fertility trajectories were more pronounced among women than among men. Conclusion Childhood parental depression marks enduring mental health disparities into later life. Adult family trajectories provide a limited but detectable associative link, highlighting the need to examine additional life course processes.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "부모가 어려움을 겪을 때: 부모의 우울증, 성인 가족 역학, 중년 및 노년기의 우울증 증상",
+   "ko_abstract": "목적 이 연구는 어린 시절 부모의 우울증 노출(0~17세)과 개인의 중년 및 후기(50~80세) 우울증 증상 사이의 연관성을 조사했습니다. 또한 성인 가족 궤적(18~49세)의 중재 역할과 응답자 성별의 조건화 역할을 조사했습니다. 배경 초기의 역경과 노년의 정신 건강을 연결하는 인생 과정 경로는 비서구적 맥락에서 여전히 탐구가 부족합니다. 이러한 패턴을 밝히는 것은 가족 내에서 세대 간 건강 격차를 이해하는 데 도움이 됩니다. 방법 중국 건강 및 은퇴 종단 연구(N = 13,015)의 데이터를 사용하여 서열 및 클러스터 분석을 통해 가족 궤적을 식별하고 회귀 및 분해 모델을 통해 연관 경로를 조사했습니다. 결과 첫째, 어린 시절 부모의 우울증은 노년기 우울증 증상의 증가와 관련이 있었습니다. 산모 단독 우울증과 아버지 단독 우울증은 비슷한 연관성을 보인 반면, 이중 부모 우울증은 부모 특정 노출 단독보다 더 큰 증상 부담과 관련이 있었습니다. 둘째, 가족 궤적은 적당한 연관 경로를 나타냈습니다. 어린 시절 부모의 우울증은 높은 증상과 관련된 고출산 궤적의 가능성이 높았고, 낮은 증상과 관련된 중등도 또는 저출산 궤적의 가능성은 낮았습니다. 셋째, 고출산 궤적에 비해 저출산과 관련된 낮은 증상은 남성보다 여성에게서 더 두드러졌습니다. 결론 어린 시절 부모의 우울증은 노년기까지 정신 건강 격차가 지속된다는 것을 의미합니다. 성인 가족 궤적은 제한적이지만 감지 가능한 연관 링크를 제공하여 추가 생활 과정 프로세스를 조사할 필요성을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -711,8 +711,8 @@
    "doi": "10.1111/jomf.70123",
    "url": "https://doi.org/10.1111/jomf.70123",
    "abstract": "Objective Guided by life course and linked lives perspectives, this study examines how intergenerational relationships develop as patterns of solidarity, ambivalence, and conflict through negotiation across generational positions within three‐generation Hong Kong Chinese families. Background Longer shared lifetimes extend the influence of linked lives on intergenerational relationships. Single‐generation perspectives, dyadic frameworks, and static indicators categorize relationships as supportive, mixed, or strained, but they cannot explain how relationship dynamics emerge and evolve through changing needs, roles, and expectations. Crucially, how cultural‐structural realities, often treated as contextual background, operate within this process remains less clear. Method In‐depth triadic interviews were conducted separately with grandparents, parents, and adult children from 40 families (N = 120). Transcripts were analyzed abductively through constant comparison at within‐family dyadic and triadic levels and across families. Results The analysis developed a triadic relational framework in which alignment and misalignment served as the processual relational mechanism linking family members' recognition, interpretation, and response to patterns of solidarity, ambivalence, and conflict. Across care, obligation, reciprocity, resources, authority, and communication, workable alignment generated solidarity, containable misalignment sustained ambivalence, and intensified misalignment developed into conflict. Relational grounding and cultural‐structural realities infused this mechanism with emotional, historical, moral, and practical weight, driving family members into continuous relational negotiation across linked lives. Conclusion Intergenerational relationships are dynamic processes continually negotiated and revised across linked lives over the life course.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "연결된 삶의 정렬과 불일치 탐색: 홍콩 중국인 3세대 가족의 세대 간 관계",
+   "ko_abstract": "목적 인생 과정과 연계된 삶의 관점을 바탕으로 본 연구는 홍콩 화교 3세대 가족 내에서 세대 간 입장에 따른 협상을 통해 세대 간 관계가 연대, 양면성, 갈등의 패턴으로 어떻게 발전하는지 살펴봅니다. 배경 공유된 수명이 길어지면 연결된 삶이 세대 간 관계에 미치는 영향이 확대됩니다. 단일 세대 관점, 이중 프레임워크 및 정적 지표는 관계를 지지적, 혼합적 또는 긴장된 것으로 분류하지만 변화하는 요구, 역할 및 기대를 통해 관계 역학이 어떻게 나타나고 진화하는지 설명할 수 없습니다. 결정적으로, 종종 맥락적 배경으로 취급되는 문화적 구조적 현실이 이 과정에서 어떻게 작동하는지는 아직 명확하지 않습니다. 방법 심층 3자 인터뷰는 40가족(N=120)의 조부모, 부모, 성인 자녀를 대상으로 별도로 진행되었습니다. 성적표는 가족 내 쌍쌍 및 삼중 수준과 가족 간 지속적인 비교를 통해 귀추적으로 분석되었습니다. 결과 분석은 정렬과 불일치가 가족 구성원의 인식, 해석, 연대, 양가감정, 갈등의 패턴에 대한 반응을 연결하는 과정적 관계 메커니즘으로 작용하는 삼원적 관계 프레임워크를 개발했습니다. 배려, 의무, 호혜성, 자원, 권위 및 의사소통 전반에 걸쳐 실행 가능한 정렬은 연대를 생성하고, 억제 가능한 정렬은 양가성을 유지하며, 강화된 정렬은 갈등으로 발전했습니다. 관계 기반 및 문화적 구조적 현실은 이 메커니즘에 감정적, 역사적, 도덕적, 실제적 비중을 부여하여 가족 구성원을 연결된 삶에 걸쳐 지속적인 관계 협상으로 몰아갔습니다. 결론 세대 간 관계는 전 생애에 걸쳐 연결된 삶을 통해 지속적으로 협상되고 수정되는 역동적인 프로세스입니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -729,8 +729,8 @@
    "doi": "10.1111/jomf.70121",
    "url": "https://doi.org/10.1111/jomf.70121",
    "abstract": "Objective This study aimed to broaden the understanding of how parental exhaustion evolves during war, and how war exposure and social support are associated with these changes within individuals and between partners. Background Wars exert strain on parents. The Balance Between Risks and Resources Model posits that without sufficient resources, parents may experience parental exhaustion. The Conservation of Resources theory further suggests that fluctuations in stress and resources can trigger changes to one's own and one's partner's parental exhaustion. Method A longitudinal study followed 106 Israeli parent pairs, starting two and a half weeks after the onset of the Israel‐Hamas war. Self‐report measures were collected five times across 10 weeks and analyzed via a longitudinal actor‐partner interdependence model. Results The parental exhaustion of both parents declined during the war. Temporal increases in mothers' war exposure were associated with both parents' concurrent increase in parental exhaustion. Overall and temporal perceived social support were associated with lower parental exhaustion in mothers. Moreover, temporal increases in social support perceived by either parent were associated with reduced concurrent parental exhaustion in the other parent. Conclusion Parental exhaustion during war is a dynamic and relational process, associated with fluctuating stress and social support within and between partners. Implications The findings emphasize the need for systemic interventions designed to strengthen sustained social support, with particular attention to mothers' needs during war.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "전시 중 스트레스, 지원 및 회복력: 부모의 피로에 대한 일대 종단 연구",
+   "ko_abstract": "목표 이 연구는 전쟁 중에 부모의 피로가 어떻게 전개되는지, 그리고 전쟁 노출과 사회적 지원이 개인 내에서 그리고 파트너 간의 이러한 변화와 어떻게 연관되어 있는지에 대한 이해를 넓히는 것을 목표로 했습니다. 배경 전쟁은 부모에게 부담을 줍니다. 위험과 자원 사이의 균형 모델은 충분한 자원이 없으면 부모가 부모의 피로를 경험할 수 있다고 가정합니다. 자원 보존 이론은 스트레스와 자원의 변동이 자신과 파트너의 부모 피로에 변화를 촉발할 수 있음을 더 암시합니다. 방법 종단적 연구는 이스라엘-하마스 전쟁이 시작된 지 2주 반 후에 시작된 106명의 이스라엘 부모 쌍을 추적했습니다. 자가 보고 측정값은 10주에 걸쳐 5회 수집되었으며 종단적 행위자-파트너 상호의존 모델을 통해 분석되었습니다. 결과 두 부모 모두 전쟁 중에 부모의 피로도가 감소했습니다. 어머니의 전쟁 노출의 일시적인 증가는 부모 모두의 부모 피로의 동시 증가와 관련이 있습니다. 전반적이고 시간적으로 인지된 사회적 지지는 어머니의 부모 피로도와 관련이 있었습니다. 더욱이, 한쪽 부모가 인식한 사회적 지지의 일시적인 증가는 다른 쪽 부모의 동시 부모 피로 감소와 관련이 있었습니다. 결론 전쟁 중 부모의 피로는 역동적이고 관계적인 과정으로, 파트너 내에서 그리고 파트너 간의 스트레스 및 사회적 지원의 변동과 관련이 있습니다. 시사점 연구 결과는 지속적인 사회적 지원을 강화하기 위해 고안된 체계적인 개입의 필요성을 강조하며, 특히 전쟁 중 어머니의 필요에 주의를 기울였습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -744,8 +744,8 @@
    "doi": "10.1111/jomf.70122",
    "url": "https://doi.org/10.1111/jomf.70122",
    "abstract": "Objective This study examines how residential arrangements and both parents' family statuses are associated with coparental relationship quality following separation. Background Shared residence has increased across Western societies and is associated with better coparental relationship quality than sole residence. Less is known about how this association is shaped by parents' post‐separation family situations. Methods Using Norwegian cross‐sectional data from the Children and Parents Visitation and Residence surveys conducted in 2002, 2004, 2012, and 2020 (N = 6342 separated parents; 3171 parental couples), this study analyzes interparental conflict and satisfaction with the residential arrangement. The analyses use multilevel models to compare shared‐residence, residential, and nonresidential parents and examine associations with both parents' post‐separation family statuses. Results Shared residence was associated with more favorable coparental quality, whereas own repartnering and former partners' new childbearing were associated with lower quality overall. Own repartnering was associated with less favorable coparental quality among shared‐residence and nonresidential fathers, but more favorable quality among shared‐residence and residential mothers. Former partners' repartnering mattered mainly among shared‐residence parents and showed the opposite gender pattern. Models combining both parents' repartnering statuses showed particularly favorable coparental quality among unpartnered shared‐residence fathers whose former partners had repartnered, but less favorable quality among comparable mothers. Conclusion Post‐separation coparental quality is shaped not only by residential arrangements but also by both parents' repartnering, emphasizing the importance of cross‐parent interdependencies.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "노르웨이의 이산 어머니와 아버지의 주거 형태, 재혼 관계 및 공동 부모의 질",
+   "ko_abstract": "목적 이 연구는 별거 후 주거 형태와 부모의 가족 상태가 공동부모 관계의 질과 어떻게 연관되어 있는지 조사합니다. 배경 공유 거주는 서구 사회 전반에 걸쳐 증가했으며 단독 거주보다 더 나은 친부모 관계 품질과 관련이 있습니다. 이 연관성이 부모의 별거 후 가족 상황에 의해 어떻게 형성되는지에 대해서는 알려진 바가 적습니다. 방법 본 연구는 2002년, 2004년, 2012년, 2020년에 실시된 아동 및 부모 방문 및 거주 조사(N = 6342명의 별거 부모, 3171쌍의 부모 커플)의 노르웨이 횡단면 데이터를 사용하여 부모 간 갈등과 주거 형태에 대한 만족도를 분석합니다. 분석에서는 다단계 모델을 사용하여 공유 거주, 거주 및 비거주 부모를 비교하고 부모의 별거 후 가족 상태와의 연관성을 조사합니다. 결과 공동 거주는 더 유리한 부모의 질과 관련이 있는 반면, 자신의 재혼과 이전 파트너의 새로운 출산은 전반적으로 낮은 질과 관련이 있었습니다. 자신의 재혼은 공유 거주 및 비거주 아버지 사이에서 덜 유리한 친부모의 질과 관련이 있었지만, 공유 거주 및 거주 어머니 사이에서는 더 우호적이었습니다. 이전 파트너의 재결합은 주로 공유 거주 부모 사이에서 중요했으며 반대 성별 패턴을 보여주었습니다. 두 부모의 재혼 상태를 결합한 모델은 이전 파트너가 재혼한 동거하지 않은 공동 거주 아버지들 사이에서 특히 호의적인 친부모의 질을 보여 주었지만 비슷한 어머니들 사이에서는 덜 호의적인 양부모의 질을 보여주었습니다. 결론 별거 후 친부모의 질은 주거 형태뿐만 아니라 부모의 재결합에 의해서도 형성되며, 이는 부모 간 상호의존성의 중요성을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -759,8 +759,8 @@
    "doi": "10.1111/jomf.70119",
    "url": "https://doi.org/10.1111/jomf.70119",
    "abstract": "Objective This study examines how variation in the U.S. long‐term care infrastructure shapes the likelihood that unmarried disabled older adults co‐reside with an adult child. Background Older adults with functional limitations often rely on care from their adult children, and co‐residence is one way families organize that care. While individual‐ and family‐level determinants of care‐related co‐residence are well documented, the role of policies and market factors that shape access to paid long‐term care is underexplored. Methods Using a novel dataset that merges individual‐level data from the American Community Survey (2012–2019; N = 906,674) with state Medicaid data and county‐level nursing home and home health availability data, this study estimates fixed effects models to assess the relationship between long‐term care infrastructure and co‐residence. It also tests whether this relationship differs by socioeconomic status and simulates implications for socioeconomic inequalities in co‐residence. Results More abundant long‐term care infrastructure is associated with a lower likelihood of co‐residence, particularly among older adults with lower levels of education. Simulation results suggest that a 25% improvement in long‐term care infrastructure corresponds to a 12% decrease in socioeconomic inequalities in co‐residence. Conclusion Findings suggest that intergenerational living arrangements are responsive to policy and provider availability factors shaping access to paid long‐term care. Insufficient long‐term care infrastructure environments may enforce family obligations to co‐reside, especially among lower socioeconomic‐status families.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "미국 장기 요양 인프라 및 미혼 노인의 부모-자녀 공동 거주",
+   "ko_abstract": "목적 이 연구는 미국 장기 요양 인프라의 변화가 미혼 장애 노인이 성인 자녀와 함께 거주할 가능성을 어떻게 형성하는지 조사합니다. 배경 기능적 제한이 있는 노인은 성인 자녀의 보살핌에 의존하는 경우가 많으며, 공동 거주는 가족이 그러한 보살핌을 조직하는 한 가지 방법입니다. 돌봄 관련 공동 거주의 개인 및 가족 수준 결정 요인은 잘 문서화되어 있지만, 유급 장기 돌봄에 대한 접근을 형성하는 정책 및 시장 요인의 역할은 충분히 탐구되지 않았습니다. 미국 지역사회 조사(2012~2019년, N = 906,674)의 개인 수준 데이터를 주 Medicaid 데이터 및 카운티 수준 요양원 및 가정 건강 가용성 데이터와 병합하는 새로운 데이터 세트를 사용하여 이 연구에서는 고정 효과 모델을 추정하여 장기 요양 인프라와 공동 거주 간의 관계를 평가합니다. 또한 이 관계가 사회 경제적 지위에 따라 다른지 여부를 테스트하고 공동 거주 시 사회 경제적 불평등에 대한 영향을 시뮬레이션합니다. 결과 더 풍부한 장기 요양 인프라는 특히 교육 수준이 낮은 노인들 사이에서 공동 거주 가능성이 낮아지는 것과 관련이 있습니다. 시뮬레이션 결과에 따르면 장기 요양 인프라가 25% 개선되면 공동 거주의 사회 경제적 불평등이 12% 감소하는 것으로 나타났습니다. 결론 조사 결과에 따르면 세대 간 생활 방식은 유급 장기 요양 서비스에 대한 접근을 형성하는 정책 및 제공자 가용성 요소에 반응합니다. 불충분한 장기 요양 인프라 환경은 특히 사회 경제적 지위가 낮은 가족 사이에서 가족의 공동 거주 의무를 강요할 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -782,8 +782,8 @@
    "doi": "10.1111/jomf.70100",
    "url": "https://doi.org/10.1111/jomf.70100",
    "abstract": "Objective This study examines the impacts of a monthly unconditional cash transfer on parenting behaviors among low‐income mothers of four‐year‐olds. Background Prior research has demonstrated that low income is negatively associated with the quality of parenting and the amount of time mothers spend engaging in enriching activities with their children. Yet, whether unconditional cash transfers to families with low incomes will improve these dimensions of parenting is unclear. Method Families in this study are participants in the Baby's First Years (BFY) study, an RCT in which mothers received either a monthly high‐cash gift ($333) or a monthly low‐cash gift ($20) for the first 76 months of their child's life. Analyses include intent‐to‐treat (ITT) estimates of the cash gift on pre‐registered parenting outcomes measured when the focal child was 4 years old, including observed quality of parent–child interactions during a video play task, maternal reports of child meal and sleep routines, time spent on mother–child activities, money spent on child‐specific goods ( = 886 mothers). Results Pre‐registered measures of parenting outcomes did not differ between mothers receiving the high‐cash gift and mothers receiving the low‐cash gift. Exploratory analyses showed that children of mothers who received the high‐cash gift were more likely to have regular sleep routines, to have spent more money on toys, and less money on electronics than children of mothers receiving the low‐cash gift. Conclusion A moderate, monthly unconditional cash transfer alone may be insufficient to make sustained and meaningful improvements in mothers' time spent in enriching activities, child‐specific expenditures, or in the quality of mother–child interactions with four‐year‐olds in families with low income.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "미국 저소득 가정의 4세 자녀 양육 행동에 대한 무조건적인 현금의 영향",
+   "ko_abstract": "목적 본 연구는 월간 무조건 현금 지급이 4세 자녀를 둔 저소득 어머니의 양육 행동에 미치는 영향을 조사합니다. 배경 이전 연구에 따르면 저소득은 양육의 질 및 어머니가 자녀와 함께 풍요로운 활동에 참여하는 데 소비하는 시간과 부정적인 관계가 있는 것으로 나타났습니다. 그러나 저소득 가정에 대한 무조건적인 현금 지원이 이러한 양육 측면을 개선할지는 불분명합니다. 이 연구에 참여한 방법 가족은 어머니가 자녀의 생애 첫 76개월 동안 매달 고액 선물($333) 또는 매월 저현금 선물($20)을 받는 RCT인 Baby's First Years(BFY) 연구의 참가자입니다. 분석에는 비디오 놀이 작업 중 부모-자녀 상호 작용의 관찰된 품질, 아이 식사 및 수면 루틴에 대한 산모 보고서, 엄마-아이 활동에 소비된 시간, 아이 특정 상품에 소비된 돈(= 886명의 어머니)을 포함하여 초점 아이가 4세일 때 측정된 사전 등록된 양육 결과에 대한 현금 선물에 대한 ITT(의도) 추정치가 포함됩니다. 결과 양육 결과에 대한 사전 등록된 측정은 높은 현금 선물을 받는 어머니와 낮은 현금 선물을 받는 어머니 사이에 차이가 없었습니다. 탐색적 분석에 따르면 높은 현금 선물을 받은 어머니의 자녀는 낮은 현금 선물을 받은 어머니의 자녀보다 규칙적인 수면 습관을 갖고 장난감에 더 많은 돈을 쓰고 전자 제품에 더 적은 돈을 지출할 가능성이 더 높았습니다. 결론 적당한 수준의 조건 없는 월별 현금 지급만으로는 어머니가 풍요로운 활동에 소비하는 시간, 아동별 지출 또는 저소득 가정의 4세 어린이와의 어머니-자녀 상호 작용의 질을 지속적이고 의미 있게 개선하는 데 충분하지 않을 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -799,8 +799,8 @@
    "doi": "10.1111/jomf.70117",
    "url": "https://doi.org/10.1111/jomf.70117",
    "abstract": "Objective This study examined longitudinal dyadic associations in marital satisfaction among Chinese couples and whether these associations differed between rural and urban couples. Background Longitudinal research using data from both spouses to distinguish stable between‐couple differences from within‐couple dynamics in marital satisfaction remains limited, particularly in non‐Western contexts. Method Analyses used four waves of data from the China Family Panel Studies collected between 2014 and 2022. The sample included 6915 married couples. At baseline, husbands averaged 49.0 years of age (SD = 13.14) and wives averaged 50.4 years of age (SD = 13.50). We estimated cross‐lagged panel models (CLPMs) and random intercept cross‐lagged panel models (RI‐CLPM, including multigroup models by rural–urban residence. Results RI‐CLPM results showed positive between‐couple concordance between husbands' and wives' marital satisfaction. Within‐couple partner associations were positive in the first interval but became more asymmetric in later intervals. CLPM results similarly showed time‐varying partner associations. Multigroup analyses indicated that dyadic marital satisfaction processes differed between rural and urban couples. Conclusion Marital satisfaction among Chinese couples reflects both stable couple‐level alignment and time‐varying within‐couple dynamics. The findings suggest that partner associations in marital satisfaction shift over time and are conditioned by rural–urban context.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "중국의 결혼 만족도: 양자 역학과 농촌-도시 차이에 대한 종단적 연구",
+   "ko_abstract": "목적 이 연구는 중국 부부의 결혼 만족도에 있어 종단적 일대일 연관성을 조사하고 이러한 연관성이 농촌과 도시 커플 사이에 다른지 여부를 조사했습니다. 배경 결혼 만족도에서 부부 간 역학과 부부 간 안정적인 차이를 구별하기 위해 두 배우자의 데이터를 사용하는 종단적 연구는 특히 비서구적 맥락에서 여전히 제한적입니다. 방법 분석에서는 2014년부터 2022년 사이에 수집된 중국 가족 패널 연구의 네 가지 데이터 파동을 사용했습니다. 표본에는 6915쌍의 결혼한 커플이 포함되었습니다. 기준시점에서 남편의 평균 연령은 49.0세(SD = 13.14), 아내의 평균 연령은 50.4세(SD = 13.50)였습니다. 우리는 농촌-도시 거주에 의한 다중 그룹 모델을 포함한 교차 지연 패널 모델(CLPM)과 무작위 절편 교차 지연 패널 모델(RI‐CLPM)을 추정했습니다. 결과 RI‐CLPM 결과는 남편과 아내의 결혼 만족도 사이에 긍정적인 부부 간 일치를 나타냈습니다. 부부 내 파트너 협회는 첫 번째 간격에서 긍정적이었지만 이후 간격에서 더욱 비대칭이 되었습니다. CLPM 결과도 유사하게 시변 파트너 협회를 보여주었습니다. 다중 그룹 분석은 부부 결혼 만족도를 나타냅니다. 결론 중국 부부의 결혼 만족도는 안정적인 부부 수준 일치와 시간에 따라 변하는 부부 내 역학을 모두 반영하며, 결혼 만족도의 파트너 관계는 시간이 지남에 따라 변하고 농촌-도시 상황에 따라 결정됩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -815,8 +815,8 @@
    "doi": "10.1177/00031224261503543",
    "url": "https://doi.org/10.1177/00031224261503543",
    "abstract": "How can movements harness the catalytic power of racial identity without amplifying racial division? This article revisits South Africa’s Black Consciousness Movement, drawing on in-depth interviews with former Black Consciousness Movement activists and archival research. Emphasizing the dialectical relation between domination and resistance, we develop the concept of racial autonomy politics: a form of struggle that revolves around the production of new racial categories. Under apartheid, racial domination operated through fragmentation and dehumanization. In response, Black Consciousness Movement activists articulated an expansive conception of Blackness that unified the racially oppressed—those identified by the apartheid state as “native” or “Bantu,” “Asian” or “Indian,” and “Coloured”—while simultaneously rehumanizing participants. This approach diverges from both a narrow identity politics that reifies existing racial categories, and a race avoidance politics that organizes around nonracial categories. Advancing a third model, the Black Consciousness Movement shows that the autonomous production of novel racial categories can help movements address the lived experience of racial domination, while also building solidarity across racial groups.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "흑인 의식과 인종 자율성의 정치",
+   "ko_abstract": "인종 분열을 증폭시키지 않고 어떻게 운동이 인종 정체성의 촉매적 힘을 활용할 수 있습니까? 이 기사는 이전 흑인 의식 운동 활동가와의 심층 인터뷰 및 기록 연구를 바탕으로 남아프리카의 흑인 의식 운동을 재검토합니다. 지배와 저항 사이의 변증법적 관계를 강조하면서 우리는 새로운 인종 범주의 생산을 중심으로 돌아가는 투쟁 형태인 인종 자율 정치의 개념을 발전시킵니다. 아파르트헤이트 하에서 인종 지배는 분열과 비인간화를 통해 작동되었습니다. 이에 대응하여 흑인 의식 운동 활동가들은 인종적으로 억압받는 사람들(인종차별 국가에 의해 \"원주민\" 또는 \"반투족\", \"아시아인\" 또는 \"인도인\" 및 \"유색 인종\"으로 식별됨)을 통합하는 동시에 참가자들을 인간화하는 광범위한 흑인 개념을 분명히 밝혔습니다. 이러한 접근 방식은 기존 인종 범주를 구체화하는 협소한 정체성 정치와 비인종 범주를 중심으로 조직하는 인종 회피 정치와는 다릅니다. 세 번째 모델을 발전시킨 흑인 의식 운동(Black Consciousness Movement)은 새로운 인종 범주의 자율적 생산이 운동이 인종 지배의 생생한 경험을 다루는 동시에 인종 그룹 전체에 걸쳐 연대를 구축하는 데 도움이 될 수 있음을 보여줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -831,8 +831,8 @@
    "doi": "10.1177/00031224261502253",
    "url": "https://doi.org/10.1177/00031224261502253",
    "abstract": "A lack of common support can threaten the validity of empirical results. This occurs when the joint distributions of the covariates in one’s data exhibit sparse regions. Regression models use parametric assumptions to extrapolate over sparse data spaces. If the data-generating process does not align with these assumptions, the results of the regression analysis will be invalid. Without common support, empirical claims rely more on untested modeling assumptions than on observed data. Awareness of this problem is underdeveloped in sociological research. In this comment, we demonstrate how sociological research could benefit from explicitly addressing potential violations of common support. To illustrate, we reanalyze a recently published article in this journal. Sendroiu, Álvarez-Benjumea, and Winter (2025) report that survey respondents are less likely to engage in climate mitigation efforts when they believe that others are concerned about climate change. However, our reanalysis shows that their data lack common support. Their core estimates depend on linear extrapolation. When alternative estimation strategies that do not rely on extrapolation are applied, other results are obtained.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "외삽을 넘어서: 사회학 연구의 공통 지원 부족 문제 해결",
+   "ko_abstract": "공통된 지지가 부족하면 실증적 결과의 타당성이 위협받을 수 있습니다. 이는 데이터에서 공변량의 결합 분포가 희박한 영역을 나타낼 때 발생합니다. 회귀 모델은 모수적 가정을 사용하여 희소한 데이터 공간에 대해 추정합니다. 데이터 생성 프로세스가 이러한 가정과 일치하지 않으면 회귀 분석 결과가 유효하지 않게 됩니다. 공통된 뒷받침이 없으면 경험적 주장은 관찰된 데이터보다 검증되지 않은 모델링 가정에 더 많이 의존합니다. 이 문제에 대한 인식은 사회학 연구에서 덜 발달되어 있습니다. 이 논평에서 우리는 공통 지지에 대한 잠재적 위반을 명시적으로 다루면 사회학적 연구가 어떻게 이익을 얻을 수 있는지 보여줍니다. 설명을 위해 우리는 최근 이 저널에 게재된 기사를 재분석했습니다. Sendroiu, Álvarez-Benjumea 및 Winter(2025)는 설문 조사 응답자들이 다른 사람들이 기후 변화에 대해 우려하고 있다고 믿을 때 기후 완화 노력에 참여할 가능성이 낮다고 보고했습니다. 그러나 우리의 재분석에 따르면 해당 데이터에는 공통된 지원이 부족합니다. 핵심 추정치는 선형 외삽법에 따라 달라집니다. 외삽에 의존하지 않는 대체 추정 전략을 적용하면 다른 결과를 얻을 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -847,8 +847,8 @@
    "doi": "10.1177/00031224261501373",
    "url": "https://doi.org/10.1177/00031224261501373",
    "abstract": "We agree with Auspurg and Brüderl’s (2026) recommendation that sociologists should pay more attention to the positivity assumption even outside of causal inference. Reassessing our original article, our main arguments nonetheless hold. Their comment ultimately speaks to an interpretation of an interaction, specifically concerning a sparsely populated corner of the data, which comes up in four sentences in our original article. Our reply instead considers, more broadly, the promise and difficulties involved in conceptualizing and modeling climate futurity.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "기후변화 시간지도에 얽힌 기대",
+   "ko_abstract": "우리는 사회학자들이 인과 추론 밖에서도 긍정성 가정에 더 많은 관심을 기울여야 한다는 Auspurg와 Brüderl(2026)의 권고에 동의합니다. 그럼에도 불구하고 원본 기사를 재평가하면 우리의 주요 주장은 그대로 유지됩니다. 그들의 의견은 궁극적으로 상호 작용의 해석, 특히 원본 기사에서 4개의 문장으로 나타나는 데이터의 인구 밀도가 낮은 구석에 관한 해석을 말합니다. 대신 우리의 답변은 기후 미래를 개념화하고 모델링하는 데 관련된 약속과 어려움을 보다 광범위하게 고려합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -862,8 +862,8 @@
    "doi": "10.1177/00031224261498245",
    "url": "https://doi.org/10.1177/00031224261498245",
    "abstract": "Preschools instill soft skills that are crucial to children’s life outcomes. As preschool access expands, research and policy often focus on improving teacher quality. This focus downplays how much teachers’ efforts may depend on children’s peers. Drawing on two years of ethnography, I highlight two important aspects of socialization: teachers’ capacity to deliver messages in the moment, and peers’ tendency to support those messages. I compare socialization processes at two race- and class-segregated preschools. Three interrelated classroom conditions—children’s enrollment, attendance, and challenging behaviors—mattered for socialization interactions. Teachers at both preschools pursued socialization goals of instilling safe and formal classroom behaviors. At the affluent, majority-White preschool, teachers had a greater capacity to coach children in the moment, and peers had a culture of supporting teacher messages. At the low-income, racially diverse preschool, children placed the authority to coach classroom behavior in their teachers, who were pressed for time. I argue that socialization agents jointly influence behavior. In segregated preschools, teachers may shape classroom behavior to unequal extents, preventing early learning settings from disrupting future inequalities.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "“앉으세요!”: 유치원의 또래 문화, 교사 역량 및 공동 사회화 노력",
+   "ko_abstract": "유치원은 아이들의 삶의 결과에 중요한 소프트 스킬을 심어줍니다. 유아원 접근성이 확대됨에 따라 연구와 정책은 교사의 질 향상에 초점을 맞추는 경우가 많습니다. 이 초점은 교사의 노력이 아이들의 또래들에게 얼마나 의존하는지를 경시합니다. 2년간의 민족지학을 바탕으로 나는 사회화의 두 가지 중요한 측면, 즉 순간에 메시지를 전달하는 교사의 역량과 그러한 메시지를 지지하는 동료의 경향을 강조합니다. 나는 인종과 학급으로 분리된 두 유치원의 사회화 과정을 비교합니다. 아이들의 등록, 출석, 도전적인 행동이라는 세 가지 상호 연관된 교실 조건이 사회화 상호 작용에 중요했습니다. 두 유치원의 교사는 안전하고 형식적인 교실 행동을 심어주는 사회화 목표를 추구했습니다. 백인이 대다수인 부유한 유치원에서는 교사가 현재 아이들을 지도할 수 있는 더 큰 역량을 갖고 있었고 동료들은 교사의 메시지를 지지하는 문화를 갖고 있었습니다. 저소득층, 인종적으로 다양한 유치원에서 아이들은 시간이 부족한 교사들에게 교실 행동을 지도할 권한을 부여했습니다. 나는 사회화 주체가 공동으로 행동에 영향을 미친다고 주장합니다. 분리된 유치원에서는 교사가 교실 행동을 불평등하게 형성하여 조기 학습 환경이 미래의 불평등을 방해하는 것을 방지할 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -879,8 +879,8 @@
    "doi": "10.1177/00031224261500693",
    "url": "https://doi.org/10.1177/00031224261500693",
    "abstract": "From 2014 to 2024, the share of U.S. hourly workers paid below $15 in real terms fell by two-thirds, from 38 percent to 13 percent. Why? We first distinguish the entry and exit of employers—wherein high-paying employers have supplanted low-paying ones—from organizational changes among incumbent employers. Organizational changes can be imposed on employers by external constraints, like labor market tightness, or emerge from the pursuit of new opportunities. Using panel data drawn from administrative records and job reviews, we bring this framework to bear on the recent wage gains at the bottom of the labor market. Contrary to predictions of creative destruction, we can trace only a small amount of these wage gains to the disappearance of low-wage organizations. Instead, the main driver of rising pay was low- and middle-paying incumbent employers of low-wage occupations increasing pay. These gains in low-wage occupations were associated with tightening labor markets and increased minimum wages. But over and above these external constraints, employers also pursued new opportunities for reorganizing work in low-skill jobs. Notwithstanding organizational inertia, major gains for workers’ pay can come from changes in existing workplaces.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "임금 상승과 저임금 노동 감소",
+   "ko_abstract": "2014년부터 2024년까지 미국 시간당 근로자의 실질 임금이 15달러 미만인 비율은 38%에서 13%로 3분의 2 감소했습니다. 왜? 먼저, 고임금 고용주가 저임금 고용주를 대체하는 고용주의 진입과 퇴출을 기존 고용주 간의 조직 변화와 구별합니다. 조직 변화는 노동 시장의 경색과 같은 외부 제약으로 인해 고용주에게 부과되거나 새로운 기회를 추구하면서 나타날 수 있습니다. 행정 기록 및 직무 검토에서 얻은 패널 데이터를 사용하여 우리는 이 프레임워크를 노동 시장 최하위의 최근 임금 인상과 연관시킵니다. 창조적 파괴에 대한 예측과는 달리, 우리는 이러한 임금 상승 중 극히 일부만이 저임금 조직의 소멸로 추적할 수 있습니다. 대신, 임금 인상의 주요 동인은 저임금 직종의 저임금 및 중간 임금 현 고용주가 임금을 인상한 것이었습니다. 저임금 직종의 이러한 증가는 노동 시장의 긴축 및 최저 임금 인상과 관련이 있습니다. 그러나 이러한 외부 제약 외에도 고용주는 저숙련 직업에서 업무를 재구성하기 위한 새로운 기회도 추구했습니다. 조직의 관성에도 불구하고 기존 작업장의 변화로 인해 근로자의 급여가 크게 향상될 수 있습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -896,8 +896,8 @@
    "doi": "10.1177/00031224261489725",
    "url": "https://doi.org/10.1177/00031224261489725",
    "abstract": "Citizenship acquisition is widely viewed as a mechanism for improving economic outcomes, yet little is known about whether its benefits are distributed evenly. This article examines the varied returns to naturalization in the early-twentieth-century United States, assessing whether naturalization uniformly benefits all immigrants or is especially impactful for those already positioned to profit. Using naturalization records from New York City’s Southern District in the early 1900s, we construct a novel historical dataset for 1,947 immigrants who declared their intent to naturalize. By linking these records to U.S. census data from 1920, 1930, and 1940, we are able to observe immigrants’ characteristics at the point when they make naturalization decisions and to track their outcomes over time. Our findings reveal that immigrants who completed the naturalization process attained significantly higher occupational status than those who initiated but did not complete naturalization. In addition, citizenship is most transformative for those facing the greatest disadvantages. Additional analyses corroborate these findings in linked full-count census data for the entire United States. Citizenship confers occupational advantages not only through formal rights but as a resource that enables claims-making in the labor market, with greater returns to less advantaged immigrants.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "시민권으로 누가 혜택을 받나요? 20세기 초 미국에서 귀화 결정의 다양한 효과",
+   "ko_abstract": "시민권 취득은 경제적 결과를 개선하기 위한 메커니즘으로 널리 알려져 있지만 그 혜택이 균등하게 분배되는지에 대해서는 알려진 바가 거의 없습니다. 이 기사는 20세기 초 미국의 귀화에 대한 다양한 귀화 수익을 조사하여 귀화가 모든 이민자에게 균일하게 혜택을 주는지 아니면 이미 이익을 얻을 수 있는 위치에 있는 이민자에게 특히 영향을 미치는지 평가합니다. 1900년대 초 뉴욕시 남부 지역의 귀화 기록을 사용하여 귀화 의사를 밝힌 1,947명의 이민자에 대한 새로운 역사적 데이터 세트를 구축했습니다. 이러한 기록을 1920년, 1930년, 1940년의 미국 인구 조사 데이터와 연결함으로써 우리는 이민자들이 귀화 결정을 내리는 시점의 특성을 관찰하고 시간에 따른 결과를 추적할 수 있습니다. 우리 연구 결과에 따르면 귀화 과정을 마친 이민자들은 귀화를 시작했지만 완료하지 않은 이민자들보다 훨씬 더 높은 직업 지위를 획득한 것으로 나타났습니다. 또한, 시민권은 가장 큰 불이익을 받는 사람들에게 가장 큰 변화를 가져옵니다. 추가 분석은 미국 전체에 대한 연결된 전체 인구 조사 데이터에서 이러한 결과를 확증합니다. 시민권은 공식적인 권리뿐만 아니라 노동 시장에서 청구권을 청구할 수 있는 자원으로서 직업상의 이점을 부여하며, 혜택이 덜한 이민자에게 더 큰 수익을 안겨줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -912,8 +912,8 @@
    "doi": "10.1177/00031224261489790",
    "url": "https://doi.org/10.1177/00031224261489790",
    "abstract": "Work-family policies are theorized to shape the division of paid labor after parenthood, but recent studies have cast doubt on their importance. Leveraging harmonized longitudinal data spanning 27 countries and an analytic focus on couples and couple dynamics, our study shows that work-family policies do shape how divisions of paid labor change with parenthood, and that they also moderate the importance of couples’ relative resources as a determinant of the division of labor. We find that moderate-length paid maternal leave and greater childcare availability reduce parenthood penalties in couples’ division of paid work time, while prolonged leave exacerbates penalties. Furthermore, by focusing on couples, we provide novel evidence that partners’ relative resources do not operate uniformly across work-family policy contexts, showing that policies can incentivize couples to divide paid work in ways their relative resource profiles would not otherwise predict. We find that moderate-length paid leave and greater childcare availability encourage egalitarianism among male-breadwinner couples, although extended leave encourages greater gender traditionalism among female-breadwinner couples. These findings reveal that classic theories of household specialization and bargaining are not universal, and highlight the need for greater theoretical attention to how country- and couple-level forces interact to shape gender inequality.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "평등을 장려하는가? 27개국에서 직장-가정 정책이 부모 처벌에 미치는 영향",
+   "ko_abstract": "일-가정 정책은 부모가 된 후 유급 노동의 구분을 형성하는 것으로 이론화되었지만 최근 연구에서는 그 중요성에 대해 의문을 제기했습니다. 27개국에 걸친 조화로운 종단적 데이터와 부부 및 부부 역학에 초점을 맞춘 분석을 활용한 우리의 연구는 일-가정 정책이 부모 역할에 따라 유급 노동 분업이 어떻게 변화하는지 형성하고 노동 분업을 결정하는 요인으로서 부부의 상대적 자원의 중요성을 조절한다는 것을 보여줍니다. 우리는 적당한 기간의 유급 출산 휴가와 더 많은 보육 가용성이 부부의 유급 근무 시간 분배에 있어 부모로서의 처벌을 줄이는 반면, 장기간의 휴가는 처벌을 강화한다는 것을 발견했습니다. 더욱이, 우리는 커플에 초점을 맞춤으로써 파트너의 상대적 자원이 일-가정 정책 맥락에서 균일하게 작동하지 않는다는 새로운 증거를 제공하며, 정책이 커플의 상대적 자원 프로필이 예측하지 못하는 방식으로 유급 업무를 나누도록 장려할 수 있음을 보여줍니다. 우리는 적당한 기간의 유급 휴가와 더 큰 보육 가용성이 남성 가장이 많은 부부 사이의 평등주의를 장려하는 반면, 연장된 휴가는 여성 가장이 많은 부부 사이에서 더 큰 성 전통주의를 장려한다는 것을 발견했습니다. 이러한 연구 결과는 가구 전문화와 교섭에 관한 고전적인 이론이 보편적이지 않다는 점을 보여주며, 국가 및 부부 수준의 세력이 상호 작용하여 성 불평등을 형성하는 방식에 대한 이론적 관심이 더 커져야 함을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -932,8 +932,8 @@
    "doi": "10.1177/00031224261486015",
    "url": "https://doi.org/10.1177/00031224261486015",
    "abstract": "How do local governments symbolically manage the diversity of their residents? Drawing from an original representative sample of local government officials, we use a novel survey experiment with open-ended survey responses to examine preferences for cultural objects that symbolically manage religious diversity, an axis of difference that is increasingly salient to social conflict. Our experiment randomly varies the content of holiday displays on government property to measure diversity management strategies. Results show that government officials prefer the assimilationist strategy of a Christmas tree—by itself—over multiculturalist and exclusivist strategies, which both include sectarian religious content. Officials also evaluate Christmas trees as the content least likely to signal government endorsement of religion, compared to other holiday displays. We argue that these patterns can be explained by conceiving of a Christmas tree as a cultural cipher, a well-known cultural object that affords a range of meanings and resonates across social identities as innocuous. We argue that cultural ciphers are useful for an assimilationist approach to managing diversity because their ambiguity allows them to act as a vehicle of symbolic inclusion while also sustaining the meanings of majority groups. We also consider how cultural ciphers may lose their power for civic solidarity.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "단순히 계절의 징조일까요? 지방정부의 다양성 관리에 있어 문화적 암호로서의 크리스마스 트리",
+   "ko_abstract": "지방자치단체는 주민의 다양성을 어떻게 상징적으로 관리하는가? 지방 정부 공무원의 원래 대표 표본을 바탕으로 우리는 사회적 갈등에 점점 더 두드러지고 있는 차이의 축인 종교적 다양성을 상징적으로 관리하는 문화 개체에 대한 선호도를 조사하기 위해 개방형 설문 조사 응답이 포함된 새로운 설문 조사 실험을 사용합니다. 우리의 실험은 다양성 관리 전략을 측정하기 위해 정부 자산의 휴일 디스플레이 내용을 무작위로 변경합니다. 결과에 따르면 정부 관리들은 종파적 종교적 내용을 포함하는 다문화주의 및 배타주의 전략보다 크리스마스 트리 자체의 동화주의 전략을 선호하는 것으로 나타났습니다. 관계자들은 또한 크리스마스 트리를 다른 휴일 디스플레이에 비해 정부의 종교 지지를 가장 적게 나타내는 콘텐츠로 평가합니다. 우리는 이러한 패턴이 크리스마스 트리를 다양한 의미를 제공하고 사회적 정체성 전반에 걸쳐 무해하게 공명하는 잘 알려진 문화적 대상인 문화적 암호로 생각함으로써 설명될 수 있다고 주장합니다. 우리는 문화적 암호가 다양성 관리에 대한 동화주의적 접근 방식에 유용하다고 주장합니다. 왜냐하면 문화적 암호의 모호함은 다수 집단의 의미를 유지하면서 상징적 포함의 수단으로 작용할 수 있기 때문입니다. 우리는 또한 문화적 암호가 어떻게 시민 연대를 위한 힘을 잃을 수 있는지 고려합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -950,8 +950,8 @@
    "doi": "10.1177/00031224261495117",
    "url": "https://doi.org/10.1177/00031224261495117",
    "abstract": "When people form beliefs in social life, they often calibrate their own thinking against what they anticipate “most people” think. Although prior research demonstrates the importance of these inferences, scholars have yet to examine who is best proxied by “most people.” Given persistent inequalities in U.S. society that advantage White men, as well as theories of cultural hegemony, we hypothesize that “most people’s” imagined beliefs are closely proxied by those of White men. We test these ideas using an original survey experiment conducted with a nationally representative sample of U.S. adults (N = 2,089) in which we adapt 64 core items from the General Social Survey. Respondents were randomly assigned to answer these questions either from the perspective of most people, or from the perspective of designated race-gender groups. Contrary to our hypothesis, we find strong and consistent evidence that White men are not seen as standard-bearers for most social issues. Instead, perceptions of what most people believe are highly aligned with the imagined beliefs of White women. Importantly, this pattern emerges not because White women are seen as influential, but because White women are perceived as less extreme than other groups. We also observe variation across respondents, such that respondents tend to center their own race-gender group in conceptualizing most people’s beliefs (with White women typically close behind).",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "“대부분의 사람들”은 무엇을 믿는가? 인종, 젠더, 그리고 일반화된 타자",
+   "ko_abstract": "사람들이 사회 생활에 대한 신념을 형성할 때, 그들은 종종 \"대부분의 사람들\"이 생각할 것이라고 예상하는 것과 자신의 생각을 조정합니다. 이전 연구에서 이러한 추론의 중요성이 입증되었지만 학자들은 아직 \"대부분의 사람들\"이 누가 가장 잘 대표하는지 조사하지 않았습니다. 백인 남성에게 유리한 미국 사회의 지속적인 불평등과 문화적 헤게모니 이론을 고려할 때, 우리는 \"대부분의 사람들\"이 상상하는 신념이 백인 남성의 신념과 밀접하게 연관되어 있다고 가정합니다. 우리는 일반 사회 조사(General Social Survey)의 64개 핵심 항목을 적용한 미국 성인의 전국 대표 표본(N = 2,089)을 대상으로 수행된 독창적인 조사 실험을 사용하여 이러한 아이디어를 테스트합니다. 응답자들은 대부분의 사람들의 관점이나 지정된 인종-성별 그룹의 관점에서 이러한 질문에 답하도록 무작위로 배정되었습니다. 우리의 가설과는 반대로, 우리는 백인 남성이 대부분의 사회 문제에 대한 표준 보유자로 간주되지 않는다는 강력하고 일관된 증거를 발견했습니다. 대신, 대부분의 사람들이 믿는 것에 대한 인식은 백인 여성이 상상하는 신념과 매우 일치합니다. 중요한 것은 이러한 패턴이 나타나는 이유는 백인 여성이 영향력 있는 사람으로 여겨지기 때문이 아니라 백인 여성이 다른 집단에 비해 덜 극단적인 사람으로 인식되기 때문입니다. 우리는 또한 응답자들 사이에 차이가 있음을 관찰했습니다. 응답자들은 대부분의 사람들의 신념을 개념화하는 데 자신의 인종-성별 그룹을 중심으로 하는 경향이 있습니다(일반적으로 백인 여성이 뒤처져 있음).",
    "first_seen": "2026-12-19"
   },
   {
@@ -965,8 +965,8 @@
    "doi": "10.1177/00031224261480143",
    "url": "https://doi.org/10.1177/00031224261480143",
    "abstract": "How do socioeconomically advantaged individuals maintain their health advantage? Prior work shows how high socioeconomic status (SES) individuals secure advantages in areas such as housing or the labor market and provides longstanding evidence of health inequalities across SES. However, we have a more limited understanding of the mechanisms behind how high-SES individuals leverage structural advantage to improve their own health. This article draws on in-depth interviews with people diagnosed with gestational diabetes mellitus (GDM), a high-risk pregnancy condition that requires an intensive treatment regimen over a short timeframe, to reveal how socioeconomic advantage translates into health advantage. Socioeconomic advantage creates inequalities in health through multiple pathways, including excess financial resources that can be used to acquire health-relevant resources and access to flexible time to dedicate toward strict GDM management. Socioeconomically advantaged participants can thus respond to a diagnosis with GDM more quickly and efficiently than can disadvantaged participants. The divergent approaches to managing GDM that I uncover support advantaged individuals’ hyper-compliance with treatment guidelines, what I call going “above and beyond,” that translate into qualitatively different interactions with healthcare professionals than those of low-SES individuals, compounding structural (dis)advantage. Explicating the mechanisms through which high-SES individuals maintain health advantage identifies new directions for studying the production of inequality.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "고위험 임신의 불평등 생산",
+   "ko_abstract": "사회 경제적으로 유리한 개인은 어떻게 건강상의 이점을 유지합니까? 이전 연구에서는 높은 사회경제적 지위(SES) 개인이 주택이나 노동 시장과 같은 분야에서 어떻게 이점을 확보하는지 보여주고 SES 전반에 걸친 건강 불평등에 대한 오랜 증거를 제공합니다. 그러나 우리는 SES가 높은 개인이 구조적 이점을 활용하여 자신의 건강을 개선하는 방법 뒤에 있는 메커니즘에 대해 더 제한적으로 이해하고 있습니다. 이 기사에서는 사회 경제적 이점이 어떻게 건강상의 이점으로 전환되는지 밝히기 위해 단기간에 집중적인 치료 요법이 필요한 고위험 임신 상태인 임신성 당뇨병(GDM) 진단을 받은 사람들과의 심층 인터뷰를 활용합니다. 사회 경제적 이점은 건강 관련 자원을 확보하는 데 사용할 수 있는 과도한 재정 자원과 엄격한 GDM 관리에 전념할 수 있는 유연한 시간에 대한 접근을 포함하여 다양한 경로를 통해 건강의 불평등을 만듭니다. 따라서 사회 경제적으로 유리한 참가자는 불리한 참가자보다 GDM 진단에 더 빠르고 효율적으로 대응할 수 있습니다. 내가 발견한 GDM 관리에 대한 다양한 접근 방식은 유리한 개인의 치료 지침에 대한 과도한 준수를 지원합니다. 이는 제가 \"이상\"이라고 부르는 것입니다. 이는 낮은 SES 개인과 질적으로 다른 의료 전문가와의 상호 작용으로 해석되어 구조적(불)리점을 가중시킵니다. SES가 높은 개인이 건강상의 이점을 유지하는 메커니즘을 설명하면 불평등 생산을 연구하는 새로운 방향이 식별됩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -980,8 +980,8 @@
    "doi": "10.1177/00031224261475572",
    "url": "https://doi.org/10.1177/00031224261475572",
    "abstract": "Social movement studies have long centered social movement organizations (SMOs) as the primary vehicles of mobilization. Yet contemporary movements are increasingly decentralized and digitally mediated, challenging SMO-centric frameworks such as resource mobilization theory (RMT). As contention becomes more individualized and non-conventional, organization- and event-centered approaches struggle to explain how movements persist, evolve, or dissolve under shifting conditions. Drawing on RMT and economic sociology, this article advances a relational resource mobilization framework through four propositions: resource mobilization (1) is historically contingent; (2) translates into tactics differently across organizational configurations; (3) is relational; and (4) provides an analytic for examining movement continuity across time and space. Within this framework, I introduce the model of connective resource mobilization to theorize how digitally mediated movements generate strategic capacity through personalized earmarking practices across borders and phases of contention. Based on 179 interviews and observation at 187 events in Hong Kong and Canada, I trace how the Hong Kong Pro-Democracy Movement evolved from its 2019 protest peak through its subsequent downturn across domestic and diasporic contexts. The analysis demonstrates how a relational approach to resource mobilization can illuminate divergent trajectories of movement continuity across historical, geographic, political, and socio-technological contexts.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "연결적 자원 동원: 초국가적 행동주의의 운동 연속성에 대한 관계적 접근",
+   "ko_abstract": "사회운동 연구는 오랫동안 사회운동조직(SMO)을 동원의 주요 수단으로 삼았습니다. 그러나 현대 운동은 점점 더 분산화되고 디지털 방식으로 중재되어 자원 동원 이론(RMT)과 같은 SMO 중심 프레임워크에 도전하고 있습니다. 논쟁이 더욱 개인화되고 비전통적이 되면서 조직 중심 및 사건 중심 접근 방식은 변화하는 조건에서 운동이 어떻게 지속되고, 진화하고, 해체되는지 설명하는 데 어려움을 겪고 있습니다. RMT와 경제 사회학을 바탕으로 이 기사는 네 가지 명제를 통해 관계형 자원 동원 프레임워크를 발전시킵니다. 자원 동원(1)은 역사적으로 불확실합니다. (2) 조직 구성에 따라 전술이 다르게 해석됩니다. (3) 관계적이다. (4) 시간과 공간에 따른 움직임 연속성을 조사하기 위한 분석을 제공합니다. 이 프레임워크 내에서 나는 디지털 방식으로 매개되는 움직임이 국경과 경쟁 단계를 넘어 개인화된 할당 관행을 통해 전략적 역량을 생성하는 방법을 이론화하기 위해 연결 자원 동원 모델을 소개합니다. 나는 홍콩과 캐나다에서 열린 187개 행사에 대한 179개의 인터뷰와 관찰을 바탕으로 홍콩 민주화 운동이 2019년 항의 정점에서 국내 및 디아스포라적 맥락에 걸쳐 이후 하락세까지 어떻게 진화했는지 추적합니다. 이 분석은 자원 동원에 대한 관계형 접근 방식이 역사적, 지리적, 정치적, 사회 기술적 맥락에 걸쳐 운동 연속성의 다양한 궤적을 조명할 수 있는 방법을 보여줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -996,8 +996,8 @@
    "doi": "10.1177/00031224261475238",
    "url": "https://doi.org/10.1177/00031224261475238",
    "abstract": "To understand how organizations distribute resources, we need to understand how they come to evaluate their members as worthy. This article introduces “organizational consolidation”: the degree to which ascriptive statuses—race, gender, class—align with the context-specific criteria that actors use when evaluating one another. Building on relational inequality theory and inhabited institutionalism, we argue that organizational consolidation shapes which attributes stand out, how actors categorize one another, and how combinations of attributes yield recognition or marginalization. When consolidation is high, local meaning-making is more likely to reproduce patterns of recognition that track ascriptive statuses; when it is low, alternative patterns become possible. We develop a concept-methods package that turns this framework into a roadmap for observing local patterns of recognition: association rule mining, latent class analysis, and partial order set modeling. We illustrate the value of these tools in a small, racially diverse U.S. high school where consolidation is low: teachers evaluate students through combinations of race, gender, and organizationally relevant characteristics, rather than any single attribute. By formalizing organizational consolidation as a measurable structural condition, we provide a diagnostic for comparing how organizations reflect or refract broader social hierarchies—shifting focus to how and under what organizational conditions inequality takes the specific forms it does.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "조직 통합: 조직이 사회 계층을 반영하거나 굴절하는 방법",
+   "ko_abstract": "조직이 자원을 분배하는 방식을 이해하려면 조직이 구성원을 합당하다고 평가하는 방법을 이해해야 합니다. 이 기사에서는 \"조직 통합\"을 소개합니다. 즉, 귀속적 지위(인종, 성별, 계급)가 행위자가 서로를 평가할 때 사용하는 상황별 기준과 일치하는 정도입니다. 관계적 불평등 이론과 제도주의에 기초하여, 우리는 조직의 통합이 어떤 속성이 두드러지고, 행위자가 서로를 분류하는 방법, 그리고 속성의 조합이 어떻게 인식 또는 소외를 가져오는지를 형성한다고 주장합니다. 통합이 높을 때 지역적 의미 형성은 귀속 상태를 추적하는 인식 패턴을 재현할 가능성이 더 높습니다. 낮으면 대체 패턴이 가능해집니다. 우리는 이 프레임워크를 로컬 인식 패턴(연관 규칙 마이닝, 잠재 클래스 분석 및 부분 주문 세트 모델링)을 관찰하기 위한 로드맵으로 바꾸는 개념 방법 패키지를 개발합니다. 우리는 통합이 낮은 소규모의 인종적으로 다양한 미국 고등학교에서 이러한 도구의 가치를 설명합니다. 교사는 단일 속성이 아닌 인종, 성별 및 조직적으로 관련된 특성의 조합을 통해 학생들을 평가합니다. 조직 통합을 측정 가능한 구조적 조건으로 공식화함으로써 우리는 조직이 더 넓은 사회적 계층을 어떻게 반영하거나 굴절하는지 비교하기 위한 진단을 제공합니다. 즉, 불평등이 어떤 조직 조건에서 어떻게 특정한 형태를 취하는지에 초점을 맞춥니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1013,8 +1013,8 @@
    "doi": "10.1177/00031224261476317",
    "url": "https://doi.org/10.1177/00031224261476317",
    "abstract": "What does everyday resistance look like among dominated populations experiencing paternalistic care rather than extraction? Research on everyday resistance emerged from contexts where power extracts surplus from the oppressed. In this scholarship, the backstage is a space where the dominated cultivate hidden transcripts to cope with oppression, while the frontstage, where performances are enacted to those in power, is primary. Inversions of this order, when they occur, are momentary. Using ethnographic fieldwork in two Tanzanian refugee camps, we show that under benevolent oppression-control justified by paternalistic care rather than extraction-dominated populations respond through \"strategic inversion\": a reordering of dramaturgical space where the backstage is primary and the frontstage remains tactical. Refugees moved the center of social life backstage, into a thriving underground economy, and kept up frontstage displays of helplessness to shield it. Within this alternative social order, competition and cooperation operated as two routes to heshima (dignity/deference). Competition resisted the uniformity of the refugee label, and cooperation rejected the helplessness it presumed. Refugees sustained this inversion through compliance flooding, rule-following performances so dense that officials could not tell forbidden from permitted activity; embedded enforcement, as guards became accomplices in maintaining the clandestine economy they policed; and collective coordination, where communities maintained alert systems and consistent performances to shield backstage activities. Our analysis extends research on everyday resistance by demonstrating that under benevolent oppression, subordinates actively build and experience empowerment, rather than merely imagining alternative moral orders or experiencing them briefly in bounded rituals.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "전략적 반전: 자비로운 억압 속에서 난민들이 일상적인 저항을 재구성하는 방법",
+   "ko_abstract": "추출보다는 가부장적 돌봄을 경험하는 피지배 인구 사이에서 일상적인 저항은 어떤 모습일까요? 일상적인 저항에 대한 연구는 권력이 억압받는 사람들로부터 잉여를 추출하는 맥락에서 나타났습니다. 본 연구에서 백스테이지는 피지배자들이 억압에 대처하기 위해 은밀한 기록을 배양하는 공간인 반면, 권력자들에 대한 퍼포먼스가 연출되는 프론트스테이지가 일차적이다. 이 순서의 역전이 발생하면 순간적입니다. 두 개의 탄자니아 난민 캠프에서 민족지학적 현장 조사를 통해 우리는 추출이 지배하는 인구가 아닌 가부장적 돌봄으로 정당화되는 자비로운 억압 통제 하에서 \"전략적 반전\"을 통해 반응한다는 것을 보여줍니다. 무대 뒤가 기본이고 앞 무대가 전술적으로 유지되는 극적 공간의 재정렬입니다. 난민들은 사회 생활의 중심을 무대 뒤에서 번성하는 지하 경제로 옮겼고, 그것을 보호하기 위해 무대 앞에서 무력함을 계속해서 보여주었습니다. 이러한 대안적인 사회 질서 내에서 경쟁과 협력은 헤시마(존엄/존중)를 향한 두 가지 경로로 작용했습니다. 경쟁은 난민이라는 딱지가 붙은 획일성에 저항했고, 협력은 예상했던 무력감을 거부했습니다. 난민들은 규정 준수의 범람, 너무 촘촘한 규칙 준수 행위를 통해 공무원들이 허용된 활동이 금지된 것을 알 수 없었기 때문에 이러한 반전을 지속했습니다. 경비원이 비밀 경제를 유지하는 데 공범이 되면서 임베디드 집행; 그리고 커뮤니티가 무대 뒤 활동을 보호하기 위해 경보 시스템과 일관된 성능을 유지하는 집단적 조정이 포함됩니다. 우리의 분석은 자비로운 억압 하에서 부하 직원이 단순히 대안적인 도덕적 질서를 상상하거나 제한된 의식에서 일시적으로 경험하는 것이 아니라 적극적으로 권한 부여를 구축하고 경험한다는 것을 보여줌으로써 일상적인 저항에 대한 연구를 확장합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1127,8 +1127,8 @@
    "doi": "10.1177/00031224261464586",
    "url": "https://doi.org/10.1177/00031224261464586",
    "abstract": "Norms are fundamental to social life, but basic questions about how they are affected by social context remain. Specifically, how do normative constraints depend on the presence and status of observers, and how do such relational contingencies vary across cultures? Using data from more than 25,000 individuals across 90 societies, we test several hypotheses linking normative constraints on everyday behaviors (like arguing, laughing, cursing, kissing, and crying), to the presence and status of observers. We find that behaviors widely viewed as appropriate in private become more constrained in the presence of others (an observer effect), and even more so when those others are higher in status (a status effect). Both observer and status effects are culturally universal, but the observer effect shows more variation across cultures. In particular, we find that observer effects are larger in societies that emphasize individualizing moral foundations, that is, avoiding harm and unfairness to others, because these societies are more permissive of actions when others are not around. The relative stability of status effects across cultural contexts suggests a universal tendency to defer in social hierarchies. These findings shed light on the relational contingency of everyday norms and underscore the role of such norms in the maintenance of social order and reproduction of inequality.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "규범이 관찰자의 존재와 지위에 어떻게 의존하는가: 90개 사회에서 일상 행동의 관계적 우발성",
+   "ko_abstract": "규범은 사회생활의 기본이지만 규범이 사회적 맥락에 의해 어떻게 영향을 받는지에 대한 기본적인 질문은 남아 있습니다. 구체적으로, 규범적 제약은 관찰자의 존재와 지위에 어떻게 의존하며, 그러한 관계적 우연성은 문화에 따라 어떻게 달라지나요? 우리는 90개 사회에 걸쳐 25,000명이 넘는 개인의 데이터를 사용하여 일상적인 행동(말다툼, 웃음, 저주, 키스, 울음 등)에 대한 규범적 제약을 관찰자의 존재 및 상태와 연결하는 몇 가지 가설을 테스트합니다. 우리는 개인적으로 적절하다고 널리 알려진 행동이 다른 사람이 있을 때 더 제약을 받고(관찰자 효과), 다른 사람의 지위가 더 높을 때(상태 효과) 더욱 제약을 받는다는 것을 발견했습니다. 관찰자 효과와 상태 효과는 모두 문화적으로 보편적이지만 관찰자 효과는 문화에 따라 더 많은 차이를 보입니다. 특히 우리는 도덕적 기반의 개인화, 즉 타인에 대한 해악과 불공평을 피하는 것을 강조하는 사회에서 관찰자 효과가 더 크다는 것을 발견했습니다. 왜냐하면 이러한 사회는 타인이 주변에 없을 때의 행동을 더 관대하기 때문입니다. 문화적 맥락에 따른 지위 효과의 상대적인 안정성은 사회 계층에서 연기되는 보편적인 경향을 시사합니다. 이러한 발견은 일상 규범의 관계적 우연성을 조명하고 사회 질서 유지와 불평등 재생산에서 그러한 규범의 역할을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1143,8 +1143,8 @@
    "doi": "10.1177/00221465261509311",
    "url": "https://doi.org/10.1177/00221465261509311",
    "abstract": "Although regarded colloquially as a route to upward social mobility, numerous sociological investigations reveal that educational institutions contribute to the reproduction of class status-and pathways to medical training are no exception. This article extends research on horizontal stratification processes by examining how college employment experiences shape students' preparation for medical school application and their ultimate admissions outcomes. Drawing on life history interviews with 43 premedical students from the United States, we characterize two approaches to paid employment, self-cultivation and financial sustainability, demonstrating the implications of family economic capital for job type, hours worked, and orientation to work. Focusing on students who were ultimately admitted to medical school, we also show that applicants with greater access to family economic capital are admitted to more highly ranked medical schools. Our findings contribute to recent efforts in medical sociology to understand medical career trajectories by characterizing how social inequalities shape pathways into medicine.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "보이지 않는 비용: 재정적 불평등과 유급 고용에 대한 의예과 학생의 접근 방식",
+   "ko_abstract": "구어체에서는 사회적 계층 상승을 위한 경로로 간주되지만, 수많은 사회학적 조사에 따르면 교육 기관은 계급 상태 재현에 기여하며 의료 훈련 경로도 예외는 아닙니다. 이 기사는 대학 취업 경험이 학생들의 의과대학 지원 준비와 최종 입학 결과에 어떻게 영향을 미치는지 조사함으로써 수평적 계층화 과정에 대한 연구를 확장합니다. 미국의 의예과 학생 43명과의 생애사 인터뷰를 바탕으로 우리는 유급 고용, 자기 계발 및 재정적 지속 가능성에 대한 두 가지 접근 방식을 특성화하여 직업 유형, 근무 시간 및 업무 방향에 대한 가족 경제 자본의 의미를 보여줍니다. 최종적으로 의과대학에 입학한 학생들에 초점을 맞춰, 우리는 또한 가족 경제적 자본에 대한 접근성이 더 높은 지원자가 더 높은 순위의 의과대학에 입학한다는 것을 보여줍니다. 우리의 연구 결과는 사회적 불평등이 의학으로의 경로를 형성하는 방식을 특성화함으로써 의료 사회학의 최근 노력에 기여합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1164,8 +1164,8 @@
    "doi": "10.1177/00221465261509395",
    "url": "https://doi.org/10.1177/00221465261509395",
    "abstract": "Adults' cognitive test performance is associated with their highest level of schooling completed. Previous research has hypothesized that (a) the attributes of paid work and (b) various health conditions mediate effects of educational attainment on adults' cognitive test performance. A different hypothesis is that the association between degree attainment and adults' cognitive test performance is confounded by factors observable prior to degree attainment. We evaluate these hypotheses using data from 13,980 members of the High School and Beyond cohort study. Conditional associations between most dimensions of education and cognitive test performance at ≈60 are not accounted for by attributes of people's occupations or health. Among Americans in this cohort, the association between degree attainment and cognitive test performance at age ≈60 is primarily driven by early life socioeconomic resources, the social and academic attributes of schools, and adolescent school performance.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "교육수준과 성인인지의 연관성: 학업 경험, 직업적 특성 및 중년 건강의 역할",
+   "ko_abstract": "성인의 인지 테스트 성과는 이수한 최고 수준의 학교 교육과 관련이 있습니다. 이전 연구에서는 (a) 유급 노동의 속성과 (b) 다양한 건강 상태가 교육 수준이 성인의 인지 테스트 성과에 미치는 영향을 중재한다는 가설을 세웠습니다. 다른 가설은 학위 취득과 성인의 인지 테스트 수행 사이의 연관성이 학위 취득 이전에 관찰 가능한 요인에 의해 혼동된다는 것입니다. 우리는 High School and Beyond 코호트 연구에 참여한 13,980명의 데이터를 사용하여 이러한 가설을 평가했습니다. 대부분의 교육 차원과 60세의 인지 테스트 성과 사이의 조건부 연관성은 사람들의 직업이나 건강 속성으로 설명되지 않습니다. 이 집단에 속한 미국인들 사이에서 60세의 학위 취득과 인지 테스트 성과 사이의 연관성은 주로 초기 사회경제적 자원, 학교의 사회적 및 학문적 특성, 청소년 학교 성과에 의해 주도됩니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1183,8 +1183,8 @@
    "doi": "10.1177/00221465261499966",
    "url": "https://doi.org/10.1177/00221465261499966",
    "abstract": "Gender expression's relationship to health in older adulthood remains underexplored despite strong evidence of its connection to health in adolescents and young adults. To address this gap, we measured gender expression (i.e., masculinity and femininity, self- and reflected appraisal) in a nationally representative survey of U.S. older adults (Foresight 50+ Omnibus Survey, N = 1,018) to (1) assess variation in gender expression among older adults and (2) evaluate relationships between gender nonconformity and common indicators of health (i.e., Self-Rated Physical Health, Patient Health Questionnaire-2). Over half of males and females reported some degree of nonconforming gender expression, and that nonconformity, specifically, lower masculinity in males and higher masculinity in females, was associated with fair/poor physical health status and depressive disorder. Results of this study point to the utility of assessing gender expression among older adults as an important and meaningful form of diversity with implications for health and well-being.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "노년기의 성별 표현과 건강과의 관계",
+   "ko_abstract": "성별 표현과 노년기 건강의 관계는 청소년 및 젊은 성인의 건강과 관련이 있다는 강력한 증거에도 불구하고 여전히 연구가 부족합니다. 이러한 격차를 해소하기 위해 우리는 미국 노인을 대상으로 한 전국 대표 설문조사(Foresight 50+ Omnibus Survey, N = 1,018)에서 성별 표현(예: 남성다움과 여성다움, 자기 평가 및 반영 평가)을 측정하여 (1) 노인의 성별 표현 차이를 평가하고 (2) 성별 비순응과 일반적인 건강 지표(예: 자기 평가 신체 건강, 환자 건강) 사이의 관계를 평가했습니다. 설문지-2). 남성과 여성의 절반 이상이 어느 정도 비순응적인 성별 표현을 보고했으며, 비순응, 특히 남성의 남성성이 낮고 여성의 남성성이 높은 것은 신체 건강 상태가 보통/낮음 및 우울 장애와 관련이 있었습니다. 이 연구 결과는 노인의 성별 표현을 건강과 복지에 영향을 미치는 중요하고 의미 있는 다양성의 형태로 평가하는 유용성을 지적합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1198,8 +1198,8 @@
    "doi": "10.1177/00221465261497696",
    "url": "https://doi.org/10.1177/00221465261497696",
    "abstract": "Health behaviors often co-occur within individuals, yet research on health stigma typically evaluates behaviors in isolation. I reconceptualize stigma as a configurational process, asking whether social penalties accumulate additively or follow a patterned logic when behaviors co-occur. Using a large factorial experiment (N = 1,792; 10,744 vignette evaluations), I measure stigma through stereotypes (warmth and competence), devaluation, and social distance. Results indicate that stigma increases as stigmatized behaviors accumulate but not indefinitely. Once a profile includes strongly disapproved behaviors, additional negative behaviors add relatively little to judgments of competence, devaluation, and social distance. Analyses of health lifestyle ideal types reveal a clear moral hierarchy: Health-conscious lifestyles receive the most favorable evaluations, mixed profiles fall in between, and substance-oriented or consistently health-compromising lifestyles are most stigmatized. Together, these findings show that people evaluate behavioral constellations as coherent lifestyles, producing consequential stigma around recognizable patterns of \"healthy\" and \"unhealthy\" living.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "건강 행동이 결합되어 낙인을 만드는 방법: 사회적 판단에 대한 건강 생활 방식의 관점",
+   "ko_abstract": "건강 행동은 종종 개인 내에서 동시에 발생하지만 건강 낙인에 대한 연구는 일반적으로 행동을 개별적으로 평가합니다. 나는 낙인을 구성 과정으로 재개념화하여 사회적 처벌이 추가로 누적되는지 아니면 행동이 동시에 발생할 때 패턴화된 논리를 따르는지 묻습니다. 대규모 요인 실험(N = 1,792; 비네트 평가 10,744개)을 사용하여 고정관념(따뜻함과 능력), 평가 절하, 사회적 거리를 통해 낙인을 측정합니다. 결과는 낙인이 찍힌 행동이 축적됨에 따라 낙인이 증가하지만 무한정은 아니라는 것을 나타냅니다. 프로필에 강력하게 반대되는 행동이 포함되면 추가적인 부정적인 행동은 역량 판단, 평가 절하 및 사회적 거리에 상대적으로 거의 추가되지 않습니다. 건강 생활 방식 이상형에 대한 분석은 명확한 도덕적 계층 구조를 보여줍니다. 즉, 건강을 의식하는 생활 방식이 가장 호의적인 평가를 받고, 혼합 프로필이 그 사이에 속하며, 물질 지향적이거나 지속적으로 건강을 손상시키는 생활 방식이 가장 낙인 찍혀 있습니다. 종합적으로, 이러한 발견은 사람들이 행동 별자리를 일관된 생활 방식으로 평가하여 \"건강한\" 생활과 \"건강에 해로운\" 생활의 인식 가능한 패턴에 대한 결과적인 낙인을 생성한다는 것을 보여줍니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1213,8 +1213,8 @@
    "doi": "10.1177/00221465261492703",
    "url": "https://doi.org/10.1177/00221465261492703",
    "abstract": "Burden frameworks document what dementia caregiving extracts but offer limited vocabulary for how care holds together over time. This article develops flourishing, sustainable capacity under conditions, as a complementary framework. Drawing on 20 in-depth interviews with family caregivers in Emilia-Romagna, Italy, and the rural Midwest United States alongside 12 months of fieldwork, I describe four domains where caregivers performed ongoing work: connection (mobilizing actionable support), mastery (building routines and lay expertise), identity (preserving selfhood beyond care), and meaning (locating difficulty within purpose). The comparative design examines whether these domains appear across differently organized contexts; they appeared in both, although each took form according to local logics of obligation and selfhood. Caregivers sometimes reported profound strain while demonstrating expertise that had sustained care over years-a pattern suggesting burden and capability may operate as distinct dimensions. The framework offers vocabulary for describing not only what caregiving costs but also what caregivers build.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "간병인의 번영을 향하여: 치매 치료의 지속 가능한 역량을 위한 프레임워크",
+   "ko_abstract": "부담 프레임워크는 치매 간병이 추출하는 내용을 문서화하지만 시간이 지남에 따라 간병이 어떻게 유지되는지에 대한 제한된 어휘를 제공합니다. 이 기사는 보완적인 프레임워크로서 조건 하에서 번창하고 지속 가능한 역량을 개발합니다. 이탈리아 에밀리아-로마냐와 미국 중서부 시골 지역의 가족 간병인과 20명의 심층 인터뷰를 바탕으로 12개월 간의 현장 조사를 통해 간병인이 지속적인 작업을 수행한 네 가지 영역, 즉 연결(실행 가능한 지원 동원), 숙달(일과 및 일반 전문 지식 구축), 정체성(돌봄을 넘어서는 자아 보존), 의미(목적 내에서 어려움 찾기)를 설명합니다. 비교 설계에서는 이러한 영역이 다르게 구성된 컨텍스트에 걸쳐 나타나는지 여부를 조사합니다. 비록 각각은 의무와 자아의 지역적 논리에 따라 형태를 취했지만 그들은 둘 다에 나타났습니다. 간병인은 수년에 걸쳐 지속적인 치료를 받아온 전문 지식을 입증하면서 심각한 부담을 호소하는 경우가 있었습니다. 이는 부담과 능력이 별개의 차원으로 작용할 수 있음을 시사하는 패턴입니다. 프레임워크는 간병 비용뿐만 아니라 간병인이 무엇을 구축하는지 설명하기 위한 어휘를 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1229,8 +1229,8 @@
    "doi": "10.1177/00221465261491302",
    "url": "https://doi.org/10.1177/00221465261491302",
    "abstract": "Despite evidence of immigrants' mental health advantage over natives, it remains unclear how this advantage evolves over the life course and what mechanisms underlie it. Using 28 years of longitudinal data from the Health and Retirement Study (1992-2020), this study shows that immigrants report lower levels of depression than natives in their 50s; however, this advantage declines with age and reverses around the mid-60s, when immigrants exhibit higher levels of depression. The pattern holds across ethnoracial and gender groups. Analyses of premigration and postmigration factors suggest that childhood environments-such as trauma, family structure, parental warmth, and financial conditions-play little role. Instead, vulnerability to joblessness and financial insecurity, discrimination, reduced social support, and neighborhood alienation account for about 80% of immigrants' steeper increase in depression. Notably, the erosion of immigrants' mental health advantage appears unrelated to their declining physical health advantage, indicating distinct mechanisms behind these trajectories.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "이민자의 노년기 우울증상 불리한 점 증가: 패턴 및 메커니즘",
+   "ko_abstract": "원주민에 비해 이민자의 정신 건강상의 이점이 있다는 증거에도 불구하고 이러한 이점이 삶의 과정에 걸쳐 어떻게 진화하고 그 기반이 되는 메커니즘은 무엇인지는 여전히 불분명합니다. 건강 및 은퇴 연구(1992-2020)의 28년간의 종단적 데이터를 사용한 이 연구는 이민자들이 50대 원주민보다 우울증 수준이 낮다는 것을 보여줍니다. 그러나 이러한 이점은 나이가 들수록 감소하고 이민자들이 더 높은 수준의 우울증을 보이는 60대 중반쯤에는 역전됩니다. 이 패턴은 인종 및 성별 그룹 전반에 걸쳐 적용됩니다. 이주 전 및 이주 후 요인에 대한 분석에 따르면 트라우마, 가족 구조, 부모의 따뜻함, 재정적 조건과 같은 어린 시절 환경은 거의 역할을 하지 않는 것으로 나타났습니다. 대신, 실업과 재정적 불안, 차별, 사회적 지원 감소, 이웃 소외에 대한 취약성은 이민자의 우울증 증가의 약 80%를 차지합니다. 특히, 이민자들의 정신 건강 이점의 침식은 신체 건강 이점의 감소와 관련이 없는 것으로 보이며, 이는 이러한 궤적 뒤에 있는 뚜렷한 메커니즘을 나타냅니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1249,8 +1249,8 @@
    "doi": "10.1177/00221465261487099",
    "url": "https://doi.org/10.1177/00221465261487099",
    "abstract": "A rich literature explores connections between the criminal-legal and health care systems, yet little is known about how law enforcement gathers information in medical settings or how these practices shape criminal-legal outcomes for patients. We address these gaps through a thematic analysis of criminal court files from 31 cases involving pregnancy loss from 2022 to 2024. Our analysis identifies three overlapping, informal \"gates\" through which information moves from health care settings to investigators: (1) investigatory initiations by health care workers, (2) disclosures of protected health information, and (3) law enforcement's physical access to patients in clinical spaces. These data reveal a porous boundary between the health care and the criminal-legal systems that reflects the deep entwinement of state power, medical practice, and social control in reproductive health care. In identifying these gates, our findings indicate that formal criminalization in cases involving pregnancy loss frequently depends on informal information sharing across institutional boundaries.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "임신 손실을 범죄화: 의료 서비스와 법 집행 사이의 다공성 경계",
+   "ko_abstract": "풍부한 문헌에서는 형사법과 의료 시스템 사이의 연관성을 탐구하지만, 법 집행 기관이 의료 환경에서 정보를 수집하는 방법이나 이러한 관행이 환자의 형사법적 결과를 어떻게 형성하는지에 대해서는 알려진 바가 거의 없습니다. 우리는 2022년부터 2024년까지 임신 손실과 관련된 31개 사건의 형사 법원 파일에 대한 주제별 분석을 통해 이러한 격차를 해결합니다. 우리의 분석은 정보가 의료 환경에서 조사관으로 이동하는 세 가지 중복되고 비공식적인 \"게이트\"를 식별합니다. (1) 의료 종사자의 조사 시작, (2) 보호된 건강 정보 공개, (3) 임상 공간에서 환자에 대한 법 집행 기관의 물리적 접근. 이러한 데이터는 생식 건강 관리에 있어서 국가 권력, 의료 행위, 사회적 통제의 깊은 얽힘을 반영하는 의료와 형법 시스템 사이의 다공성 경계를 드러냅니다. 이러한 관문을 식별하면서 우리의 연구 결과에 따르면 임신 손실과 관련된 사건의 공식적인 범죄화는 기관 경계를 넘어 비공식적인 정보 공유에 달려 있는 경우가 많습니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1285,8 +1285,8 @@
    "doi": "10.1177/00221465261478082",
    "url": "https://doi.org/10.1177/00221465261478082",
    "abstract": "Gendered racism, rooted in the interlocking injustices of racism and sexism, is a contributor to poor mental health; its association with physical health outcomes, however, is not well understood. This study investigates whether gendered racism is associated with disease activity among Black women living with systemic lupus erythematosus (SLE). Data are from the Vascular Aging, Inflammation, and Stress in African American Women's Health Research Study (VISTA; 2017-2023). Analyses were restricted to Black women with SLE (N = 201). Results revealed more frequent gendered racism experiences were associated with greater disease activity; this association was attenuated yet remained significant after adjustment for depressive symptoms. Gendered racism experiences linked to Assumptions of Beauty and Sexual Objectification were most consistently associated with disease activity. Study results underscore the importance of examining intersectional injustice (e.g., gendered racism) as a social determinant of health.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "루푸스를 앓고 있는 흑인 여성의 성별에 따른 인종차별과 질병 활동 사이의 종단적 연관성",
+   "ko_abstract": "인종 차별과 성 차별이 서로 얽힌 불의에 뿌리를 둔 젠더 인종 차별은 정신 건강을 악화시키는 원인입니다. 그러나 신체 건강 결과와의 연관성은 잘 이해되지 않았습니다. 이 연구는 성별에 따른 인종차별이 전신홍반루푸스(SLE)를 앓고 있는 흑인 여성의 질병 활동과 연관되어 있는지 조사합니다. 데이터는 아프리카계 미국인 여성 건강 연구 연구(VISTA, 2017-2023)의 혈관 노화, 염증 및 스트레스에서 나온 것입니다. 분석은 SLE가 있는 흑인 여성(N = 201)으로 제한되었습니다. 결과에 따르면 성별에 따른 인종차별 경험이 더 빈번할수록 질병 활동이 더 활발해지는 것으로 나타났습니다. 이 연관성은 약화되었지만 우울 증상을 조정한 후에도 유의미한 수준으로 유지되었습니다. 아름다움에 대한 가정 및 성적 대상화와 관련된 성별 인종 차별 경험은 질병 활동과 가장 일관되게 연관되어 있습니다. 연구 결과는 건강의 사회적 결정 요인으로서 교차적 불의(예: 성별에 따른 인종 차별)를 조사하는 것이 중요하다는 점을 강조합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1301,8 +1301,8 @@
    "doi": "10.1177/00221465261470771",
    "url": "https://doi.org/10.1177/00221465261470771",
    "abstract": "The commercialization and corporatization of U.S. health care have intensified bureaucratic and economic constraints on clinical decision-making. Drawing on data from a 21-month ethnography of hospital-based clinicians, we introduce clinical advocacy as the often invisible work clinicians undertake to secure care that they judge medically appropriate when third parties external to the patient-provider relationship restrict medical practice. We identify four recurrent strategies of clinical advocacy: directly appealing to decision makers, altering medical records, manipulating hospital stays, and changing medical treatment. While these tactics can unlock lifesaving medical resources, they also come with negative consequences for patients in terms of medical risks and widening inequalities; for providers in terms of administrative burden, burnout, stress, and interprofessional conflict; and for the health care system in terms of inefficiencies and waste. We argue that clinical advocacy reflects a shift in institutional arrangements in which physicians increasingly function as frontline safeguards against third-party profit maximization.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "임상 옹호: 의사들이 관료적, 재정적 압박에 맞서 싸우는 방법",
+   "ko_abstract": "미국 의료의 상업화 및 기업화로 인해 임상 의사 결정에 대한 관료적, 경제적 제약이 강화되었습니다. 병원 기반 임상의의 21개월 간의 민족지학 데이터를 바탕으로, 환자-제공자 관계 외부의 제3자가 의료 행위를 제한할 때 종종 눈에 띄지 않는 업무 임상의가 의학적으로 적절하다고 판단하는 진료를 확보하기 위해 수행하는 임상 옹호를 소개합니다. 우리는 임상 옹호의 네 가지 반복 전략을 식별합니다: 의사 결정자에게 직접 호소, 의료 기록 변경, 입원 기간 조작 및 치료 변경. 이러한 전술은 생명을 구하는 의료 자원을 확보할 수 있지만, 의료 위험과 불평등 확대 측면에서 환자에게 부정적인 결과를 가져오기도 합니다. 행정적 부담, 소진, 스트레스, 전문가 간 갈등 측면에서 제공자를 위한 것입니다. 비효율성과 낭비 측면에서 의료 시스템의 경우. 우리는 임상 옹호가 의사가 점점 더 제3자의 이익 극대화에 대한 최전선 보호 장치 역할을 하는 제도적 장치의 변화를 반영한다고 주장합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1316,8 +1316,8 @@
    "doi": "10.1177/00221465261467884",
    "url": "https://doi.org/10.1177/00221465261467884",
    "abstract": "There is a broader tendency to understand research on minority mental health using a \"they\" versus \"us\" historical backdrop. Across time, the \"minority paradox\" emerged as a contemporary example of the way othering has positioned research to better understand why minorities have the same or better mental health rather than why non-Latino whites have poor mental health. I examined the association between racioethnicity and the lifetime prevalence of mental disorder using data from the Collaborative Psychiatric Epidemiology Studies (N = 19,840). Most racioethnic minorities had lower prevalence of mood, anxiety, and substance use disorder than non-Latino whites, a pattern consistent with decades of past and contemporary research. I argue a more appropriate label of these research findings would be a \"white mental disorder paradox\" rather than a minority paradox and provide recommendations for future research that could help explain poor mental health reported by non-Latino whites and adults of Puerto Rican descent.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "그들은 우리를 좋아하지 않습니다: 인종차별과 심리적 웰빙에 관한 이야기",
+   "ko_abstract": "\"그들\" 대 \"우리\"라는 역사적 배경을 사용하여 소수 정신 건강에 대한 연구를 이해하는 경향이 더 넓습니다. 시간이 지남에 따라 \"소수자 역설\"은 라틴계가 아닌 백인이 정신 건강이 좋지 않은 이유보다 소수자가 정신 건강이 동일하거나 더 나은 이유를 더 잘 이해하기 위해 연구를 배치한 방식의 현대적인 예로 나타났습니다. 나는 Collaborative Psychiatric Epidemiology Studies(N = 19,840)의 데이터를 사용하여 인종과 정신 장애의 평생 유병률 사이의 연관성을 조사했습니다. 대부분의 인종 소수민족은 비라틴계 백인에 비해 기분, 불안, 약물 사용 장애의 유병률이 낮았는데, 이는 수십 년 간의 과거 및 현대 연구와 일치하는 패턴입니다. 나는 이러한 연구 결과에 대해 소수 역설보다는 \"백인 정신 장애 역설\"이 더 적절하다고 주장하며, 비라틴계 백인과 푸에르토리코계 성인이 보고한 열악한 정신 건강을 설명하는 데 도움이 될 수 있는 향후 연구에 대한 권장 사항을 제공합니다.",
    "first_seen": "2026-12-19"
   },
   {
@@ -1334,8 +1334,8 @@
    "doi": "10.1177/00221465261475141",
    "url": "https://doi.org/10.1177/00221465261475141",
    "abstract": "Both pre- and post-Dobbs research has found that policies restricting abortion access are associated with an increased risk of adverse maternal and fetal outcomes. Previous research demonstrates stigma within reproductive health as a fundamental cause of health inequalities. In this study, we differentiate between state-level policies that restrict access to care compared to policies that foster uncertainty, stigmatize, or induce shame among abortion seekers through mandated counseling. Using data from the Pregnancy Risk Assessment Monitoring System survey (2011-2019), we estimate general linear models (N = 307,692) showing that for each additional shame-inducing abortion policy in a state's mandated counseling laws, birthing people were 3% more likely to have a preterm birth (risk ratio [RR] = 1.03; p < 0.01) and to give birth to a low-birth-weight baby (RR = 1.03; p < 0.001). We argue that the association between shame-inducing policy measures and adverse birth outcomes reflects an understudied feature of structural sexism that shapes reproductive health outcomes.",
-   "ko_title": null,
-   "ko_abstract": null,
+   "ko_title": "구조적 성차별로서의 낙태 정책: 수치심을 유발하는 상담법과 출산 결과 분석",
+   "ko_abstract": "Dobbs 전후 연구에 따르면 낙태 접근을 제한하는 정책은 산모 및 태아에게 불리한 결과를 가져올 위험이 증가하는 것으로 나타났습니다. 이전 연구에서는 생식 건강에 대한 낙인이 건강 불평등의 근본적인 원인임을 입증했습니다. 본 연구에서는 의무 상담을 통해 낙태 희망자들에게 불확실성을 조장하고 낙인을 찍거나 수치심을 유발하는 정책과 치료에 대한 접근을 제한하는 국가 차원의 정책을 구별합니다. 임신 위험 평가 모니터링 시스템(Pregnancy Risk Assessment Monitoring System) 조사(2011~2019)의 데이터를 사용하여 우리는 일반 선형 모델(N = 307,692)을 추정하여 주에서 의무화한 상담법에 수치심을 유발하는 낙태 정책을 추가할 때마다 출산하는 사람들이 조산(위험비 [RR] = 1.03; p < 0.01)할 가능성이 3% 더 높고 저체중아를 출산할 가능성(RR = 1.03; p<0.001). 우리는 수치심을 유발하는 정책 조치와 불리한 출산 결과 사이의 연관성이 생식 건강 결과를 형성하는 구조적 성차별주의의 제대로 연구되지 않은 특징을 반영한다고 주장합니다.",
    "first_seen": "2026-12-19"
   }
  ]
