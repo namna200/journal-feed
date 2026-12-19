@@ -36,6 +36,8 @@
   .btn:hover { border-color:var(--accent); color:var(--accent); }
   .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
   .btn.primary:hover { color:#fff; opacity:.9; }
+  .lang.mini { margin-left:auto; }
+  .lang.mini button { padding:5px 11px; font-size:13px; }
   .abs { margin-top:12px; padding:14px 16px; background:#fff; border-radius:10px; font-size:14.5px; white-space:pre-wrap; }
   .note { font-size:12.5px; color:var(--sub); margin-top:6px; }
   .empty { text-align:center; color:var(--sub); padding:60px 0; }
@@ -109,25 +111,50 @@
     if (isNew(p)) m.appendChild(el('span', 'new', 'NEW'));
     c.appendChild(m);
 
-    var ko = state.lang === 'ko';
-    var showKo = ko && p.ko_title;
-    c.appendChild(el('div', 'title', showKo ? p.ko_title : p.title));
-    if (showKo) c.appendChild(el('p', 'orig', p.title));
+    var lang = state.lang;  // 이 카드만의 언어 (전체 토글을 누르면 모든 카드가 다시 이 값으로 맞춰짐)
+    var titleEl = el('div', 'title', '');
+    var origEl = el('p', 'orig', '');
+    c.appendChild(titleEl);
+    c.appendChild(origEl);
     var au = p.authors || [];
     c.appendChild(el('div', 'authors', au.slice(0, 6).join(', ') + (au.length > 6 ? ' 외 ' + (au.length - 6) + '명' : '')));
 
     var actions = el('div', 'actions');
     var absBox = null;
+    var tb = null;
+
+    function paintAbs() {
+      if (!absBox) return;
+      var useKo = lang === 'ko' && p.ko_abstract;
+      absBox.textContent = useKo ? p.ko_abstract : p.abstract;
+      if (lang === 'ko' && !p.ko_abstract) absBox.appendChild(el('div', 'note', '※ 한글 번역이 아직 없어 원문(영어)을 보여드립니다.'));
+      else if (useKo) absBox.appendChild(el('div', 'note', '※ 자동 번역입니다. 중요한 내용은 원문을 확인하세요.'));
+    }
+    function paint() {
+      var showKo = lang === 'ko' && p.ko_title;
+      titleEl.textContent = showKo ? p.ko_title : p.title;
+      origEl.textContent = showKo ? p.title : '';
+      origEl.style.display = showKo ? '' : 'none';
+      enB.setAttribute('aria-pressed', String(lang === 'en'));
+      koB.setAttribute('aria-pressed', String(lang === 'ko'));
+      paintAbs();
+    }
+
+    var sw = el('div', 'lang mini');
+    var enB = el('button', '', 'EN');
+    var koB = el('button', '', '한');
+    enB.onclick = function () { lang = 'en'; paint(); };
+    koB.onclick = function () { lang = 'ko'; paint(); };
+    sw.appendChild(enB); sw.appendChild(koB);
+
     if (p.abstract) {
-      var tb = el('button', 'btn', '초록 보기');
+      tb = el('button', 'btn', '초록 보기');
       tb.onclick = function () {
         if (absBox) { absBox.remove(); absBox = null; tb.textContent = '초록 보기'; return; }
-        var useKo = state.lang === 'ko' && p.ko_abstract;
-        absBox = el('div', 'abs', useKo ? p.ko_abstract : p.abstract);
-        if (state.lang === 'ko' && !p.ko_abstract) absBox.appendChild(el('div', 'note', '※ 한글 번역이 아직 없어 원문(영어)을 보여드립니다.'));
-        else if (useKo) absBox.appendChild(el('div', 'note', '※ 자동 번역입니다. 중요한 내용은 원문을 확인하세요.'));
+        absBox = el('div', 'abs', '');
         c.insertBefore(absBox, actions.nextSibling);
         tb.textContent = '초록 닫기';
+        paintAbs();
       };
       actions.appendChild(tb);
     } else {
@@ -136,7 +163,9 @@
     var a = el('a', 'btn primary', '원문 보기 ↗');
     a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
     actions.appendChild(a);
+    actions.appendChild(sw);
     c.appendChild(actions);
+    paint();
     return c;
   }
 
