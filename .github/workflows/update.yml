@@ -1,0 +1,29 @@
+name: Update papers
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 매일 한국시간 오전 6시
+  workflow_dispatch:        # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/update.py
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/papers.json
+          git diff --staged --quiet || git commit -m "Update papers $(date -u +%F)"
+          git push
