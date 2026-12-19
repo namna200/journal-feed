@@ -1,1 +1,1342 @@
-{"updated": null, "journals": [], "papers": []}
+{
+ "updated": "2026-12-19T14:11:49+00:00",
+ "journals": [
+  {
+   "key": "demography",
+   "short": "Demography",
+   "name": "Demography"
+  },
+  {
+   "key": "jmf",
+   "short": "JMF",
+   "name": "Journal of Marriage and Family"
+  },
+  {
+   "key": "asr",
+   "short": "ASR",
+   "name": "American Sociological Review"
+  },
+  {
+   "key": "jhsb",
+   "short": "JHSB",
+   "name": "Journal of Health and Social Behavior"
+  }
+ ],
+ "papers": [
+  {
+   "id": "10.1215/00703370-12879669",
+   "journal": "demography",
+   "title": "Evidence on the Robustness of the Links Between Social Relationships and Mortality",
+   "authors": [
+    "Rosanne Freak‐Poli",
+    "Stephen P. Jenkins",
+    "Michael A. Shields",
+    "Trong‐Anh Trinh"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12879669",
+   "url": "https://doi.org/10.1215/00703370-12879669",
+   "abstract": "New evidence is provided on the robust links between social relationships and mortality. Analysis uses 19 waves of Australian longitudinal data for individuals aged 50+. Functional and structural social relationships each independently predict mortality. Loneliness is most strongly associated with a higher mortality risk. Investing in social relationships would help protect against mortality risks.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12901523",
+   "journal": "demography",
+   "title": "Net Migration By Age: The Flow-Difference Approach for Estimation and Forecasting",
+   "authors": [
+    "Hana Ševčíková",
+    "James Raymer",
+    "Adrian E. Raftery"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12901523",
+   "url": "https://doi.org/10.1215/00703370-12901523",
+   "abstract": "We present the flow-difference method to disaggregate total net migration by age. It models the age-specific flows of in-migration and out-migration to derive age-specific net migration, even in the absence of data on such flows. We show that the resulting net migration predictions are greatly improved over existing methods that model only the net migration totals.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12871113",
+   "journal": "demography",
+   "title": "Families, Households, Networks: Rethinking the Relational Structure of Families Through Large-Scale Network Data",
+   "authors": [
+    "Nicolás Soler",
+    "Tom Emery",
+    "Agnieszka Kanas"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12871113",
+   "url": "https://doi.org/10.1215/00703370-12871113",
+   "abstract": "Register data enable researchers to study support availability in country-wide family networks. Survey data can be linked to the register networks to study actual support. Network structure is associated with self-reported availability of family support. Family networks extensively overlap because relatives are present in multiple families.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12912843",
+   "journal": "demography",
+   "title": "DNA, Self-reported Ancestry, and Social Scientific Inquiry",
+   "authors": [
+    "Luyin Zhang",
+    "Sam Trejo"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12912843",
+   "url": "https://doi.org/10.1215/00703370-12912843",
+   "abstract": "All humans share one vast family tree, and our place in it leaves a partial imprint on our DNA. Genetic similarity proportions estimate how closely one's DNA resembles that of various reference groups. Our framework estimates genetic similarity while limiting bias from researchers' cultural schemas. Within ancestry groups, genetic similarity varies widely and indexes racialized physical traits. Genetic data offer researchers a lens for studying, not disputing, the social construction of race.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12877885",
+   "journal": "demography",
+   "title": "Wealth Inequality Among Families in a Changing Demographic Landscape: Evidence From Germany, 1988–2017",
+   "authors": [
+    "Lisa Klein",
+    "Maximilian Longmuir",
+    "Philipp M. Lersch"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12877885",
+   "url": "https://doi.org/10.1215/00703370-12877885",
+   "abstract": "Demographic change plays an important role in shaping wealth inequality in Germany. Aggregate measures of inequality can hide offsetting effects of demographic change. These offsetting effects are especially pronounced for households with children.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12908775",
+   "journal": "demography",
+   "title": "When It Rains: The Dual Impact of Rainfall on Child Survival in Rural Senegal",
+   "authors": [
+    "Hamidou Diallo",
+    "Anne-Sophie Robilliard"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12908775",
+   "url": "https://doi.org/10.1215/00703370-12908775",
+   "abstract": "We analyze how rainfall anomalies affect child survival in semiarid rural Senegal. The study uses 50,000 child records over four decades from the Niakhar HDSS, the oldest in Africa. Past rain shortfalls raise child mortality while current rainfall shocks matter less. Rainfall seasonality shapes children's vulnerability to rainfall anomalies. Food scarcity and disease exposure jointly drive these mortality effects.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12868797",
+   "journal": "demography",
+   "title": "Parental Separation and the Quality of Ties to Extended Kin",
+   "authors": [
+    "Kateryna Sytkina",
+    "Thomas Léopold"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12868797",
+   "url": "https://doi.org/10.1215/00703370-12868797",
+   "abstract": "Parental separation involves reorganization at all levels of the family system. Young adults who experienced parental separation have weaker ties to extended kin. These ties are especially weaker on the paternal side. The gaps are smaller in cases of joint physical custody after parental separation.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12863652",
+   "journal": "demography",
+   "title": "U.S. State Policy Contexts, County Economic Contexts, and Working-Age Mortality",
+   "authors": [
+    "Iliya Gutin",
+    "Jennifer Karas Montez",
+    "Shannon M. Monnat",
+    "Emily E. Wiemers",
+    "Douglas A. Wolf"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12863652",
+   "url": "https://doi.org/10.1215/00703370-12863652",
+   "abstract": "Jointly modeling state and county contexts reveals synergistic, not independent, mortality associations. Lowest mortality is observed in economically secure counties within liberal-policy states. For males, extreme county economic insecurity yields high mortality regardless of state policy. For males, high labor force participation raises mortality in conservative state contexts. For females, liberal state policies buffer both county economic and labor disadvantages.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12901668",
+   "journal": "demography",
+   "title": "Transforming Manhood: Women's Employment and Other Sociodemographic Predictors of Testosterone in American Men",
+   "authors": [
+    "Andrew Francis‐Tan"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12901668",
+   "url": "https://doi.org/10.1215/00703370-12901668",
+   "abstract": "This investigation of the predictors of testosterone in American men focuses on the integration of women in the labor market. Men's exposure to women in the workplace is inversely associated with testosterone levels. Other variables significantly predict testosterone, for example, age, race and ethnicity, and marriage. Our results shed light on population-level declines in testosterone worldwide.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12861165",
+   "journal": "demography",
+   "title": "Is There a Democratization of Joint Physical Custody? Evidence From Europe",
+   "authors": [
+    "Anne Solaz",
+    "Eija Lindroos",
+    "Carole Bonnet",
+    "Mia Hakovirta",
+    "Daniel R. Meyer",
+    "Milla Salin"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12861165",
+   "url": "https://doi.org/10.1215/00703370-12861165",
+   "abstract": "Joint physical custody remains strongly stratified by education, even in European countries where JPC is widespread. Medium-educated parents catch up with highly educated parents where JPC prevalence is high. Low-educated parents remain less likely to use JPC, regardless of its prevalence across countries. JPC use with young children remains lower, even in countries where shared care is widespread. Flexible forms of JPC (unequal share) are more common in low-prevalence countries.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12879760",
+   "journal": "demography",
+   "title": "Marriage and Premarital Cohabitation Timing for LGB Adults in the United States: A Research Note",
+   "authors": [
+    "Jessica Noblitt",
+    "Miles G. Taylor",
+    "Wendy D. Manning",
+    "Claire M. Kamp Dush"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12879760",
+   "url": "https://doi.org/10.1215/00703370-12879760",
+   "abstract": "Gay and lesbian adults cohabit longer before marriage and marry at older ages than heterosexual adults. Bisexual women in same-sex relationships marry nearly six years later and cohabit about 1.5 years longer before marriage than bisexual women in different-sex relationships, who marry younger than any other group. Age at cohabitation varies little across groups, and differences by partner sex among bisexual men are not statistically significant.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12904529",
+   "journal": "demography",
+   "title": "Trends and Patterns in Childlessness by Age, Race and Ethnicity, and Education in the United States: A Research Note",
+   "authors": [
+    "Benjamin-Samuel Schlüter",
+    "Leslie Root",
+    "Monica J. Alexander"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12904529",
+   "url": "https://doi.org/10.1215/00703370-12904529",
+   "abstract": "We present a Bayesian parametric model to estimate the percentage of childless U.S. women across age. There have been substantial changes to childbearing trajectories for women born in 1950‒1999. The share of women who are childless has increased across most ages in younger cohorts. This increase has not yet had substantial effects on the share of women without children at age 45. Young cohorts would need to experience significant rises in births in the 30s to match earlier cohorts' low childlessness at age 45.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12886422",
+   "journal": "demography",
+   "title": "The Short-Term Fertility Impact of Abortion Law Restrictions: A Research Note",
+   "authors": [
+    "Anna Matysiak",
+    "Lucas Augusto van der Velde"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12886422",
+   "url": "https://doi.org/10.1215/00703370-12886422",
+   "abstract": "Poland's 2020 abortion ruling led to a sharp 6% drop in births 37 weeks later. The decline exceeded the number of legal abortions previously performed. The decline was strongest among younger and childless women. Abortion bans may reduce fertility when they heighten risks of childbearing.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12908491",
+   "journal": "demography",
+   "title": "The Early Origins of Biological Aging: Maternal Income, Education, and DNA Methylation Patterns at Ages 9–15",
+   "authors": [
+    "Beza A Taddess"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12908491",
+   "url": "https://doi.org/10.1215/00703370-12908491",
+   "abstract": "Maternal income at birth predicts children's epigenetic aging more strongly than later income. Children of college-educated mothers show lower epigenetic age acceleration at ages 9 and 15. Socioeconomic gaps differ by epigenetic clock: PhenoAge attenuates, DunedinPACE holds, and GrimAge grows by 15. Girls with faster epigenetic aging at age 9 experience menarche earlier. Higher GrimAge at age 9 predicts slower height growth between 9 and 15.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12908899",
+   "journal": "demography",
+   "title": "Racial Inequalities in Health and Social Policy: Examining the Relationship Between Medicaid Spending and Self-assessed Health Among Poor Single Mothers",
+   "authors": [
+    "Amie Bostic"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12908899",
+   "url": "https://doi.org/10.1215/00703370-12908899",
+   "abstract": "Greater average state Medicaid spending is associated with better self-rated health for poor single mothers. This relationship is stronger for poor, Black single mothers than poor, White or Latina single mothers. Spending variation by state generates substantial spatial inequalities in health. States with larger Black populations spend less, creating a mismatch between effectiveness and implementation.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12902176",
+   "journal": "demography",
+   "title": "Racial Disparities in Infant Drug Testing: A Research Note",
+   "authors": [
+    "Mallory Dreyer",
+    "Cydney M. McGuire",
+    "Jennifer Silva",
+    "Kosali Ilayperuma Simon",
+    "Coady Wing",
+    "Engy Ziedan"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12902176",
+   "url": "https://doi.org/10.1215/00703370-12902176",
+   "abstract": "Black infants were tested for drug exposure at more than twice the rate of White infants. Among those tested, both groups had similar positive rates-approximately 20%. Clinical risk factors explain only 38% of the racial disparity in testing rates. The remaining 61% may reflect differential treatment or unmeasured clinician observations. These findings raise concerns about fairness and trust in clinical decision-making.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1215/00703370-12916203",
+   "journal": "demography",
+   "title": "Citizenship and Immigrant Longevity: Evidence From U.S. Census–Linked Social Security Administration Death Records",
+   "authors": [
+    "Jiaxin Shi",
+    "Jason M. Fletcher"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1215/00703370-12916203",
+   "url": "https://doi.org/10.1215/00703370-12916203",
+   "abstract": "We link full-count 1920-1940 U.S. censuses to death records to study citizenship and longevity. Immigrant men who were citizens by 1930 lived 7.6 months longer than those without first papers. Sons whose fathers were citizens by 1920 lived 4.1 months longer than sons of noncitizens. Earlier naturalization is associated with greater longevity gains in both generations. Adjusting for fathers' SES and sons' early-adult SES reduces the fathers' citizenship effect.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70147",
+   "journal": "jmf",
+   "title": "Parent–Child Disconnectedness and Older Adults' Depressive Symptoms: Do Associations Differ Across European Regions?",
+   "authors": [
+    "Lisa Jessee",
+    "Deborah Carr"
+   ],
+   "date": "2026-12-14",
+   "doi": "10.1111/jomf.70147",
+   "url": "https://doi.org/10.1111/jomf.70147",
+   "abstract": "Objective We examine how parent–child disconnectedness relates to depressive symptoms among older Europeans, and how this association varies by region, gender, and marital history. Background Negative family dynamics, such as parent–child disconnectedness, may be stigmatized in sociocultural contexts in which it conflicts with values like familism and intergenerational solidarity. While disconnectedness has been linked to compromised well‐being among older adults, its psychological consequences may be more pronounced where strained or absent ties are rare and thus more stigmatized. Method We use eight waves (2004–2022) of Survey of Health and Retirement in Europe (SHARE; n = 159,768 observations) and pooled OLS models to examine whether European region (North, East, South, West) moderates the disconnectedness‐depression association, and whether this varies by gender and marital history. Results Disconnectedness rates range from 1% in Southern Europe to 6% in Western Europe. Men report higher levels of disconnectedness than women across regions, except Southern Europe. Disconnectedness is linked to depressive symptoms in all four regions, with the largest effects in Southern Europe. These associations do not differ significantly by gender, although we detect variation by marital history. Conclusions Disconnectedness has especially severe consequences in contexts with strong familistic norms. In such contexts, disconnected parents may experience feelings of stigmatization, shame, or guilt which render them vulnerable to depression. Structural supports for disconnected parents should consider the broader sociocultural context.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70148",
+   "journal": "jmf",
+   "title": "Motives Matter: A Dyadic Examination of Daily Approach and Avoidance Motives and Perceived Partner Responsiveness",
+   "authors": [
+    "Jenna L. Kilian",
+    "Judith Gere",
+    "Jessica E. LaBuda"
+   ],
+   "date": "2026-12-03",
+   "doi": "10.1111/jomf.70148",
+   "url": "https://doi.org/10.1111/jomf.70148",
+   "abstract": "Objective In the current study, we focus on perceived partner responsiveness and use a dyadic approach to examine motives and responsiveness simultaneously. Background Perceived partner responsiveness is an important predictor of relationship outcomes such as satisfaction. One predictor of enacted responsiveness is a person's own approach and avoidance motives. Method We used a sample of community couples (N = 214) to examine both partners' approach and avoidance motives as a predictor of both partners' perceived partner responsiveness and relationship satisfaction. Results Results showed that people who had higher approach and avoidance motives were seen as more responsive, and people who saw their partner as more responsive had higher relationship satisfaction. Also, people who had higher approach and avoidance motives saw their partners as more responsive and were more satisfied with their relationship. Finally, people who had higher approach and avoidance motives were more satisfied after accounting for perceptions of partner responsiveness, but this was not true for their partner's satisfaction. Conclusion These results suggest that both partners' approach and avoidance motives influence perceived partner responsiveness and consequently relationship satisfaction.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70145",
+   "journal": "jmf",
+   "title": "Childcare, Device Use, and Parental Well‐Being During the COVID ‐19 Pandemic",
+   "authors": [
+    "Emma Goldstein",
+    "Ann Meier",
+    "Alexandra M. VanBergen",
+    "Claire M. Kamp Dush"
+   ],
+   "date": "2026-12-02",
+   "doi": "10.1111/jomf.70145",
+   "url": "https://doi.org/10.1111/jomf.70145",
+   "abstract": "Objective The objectives of this study were to examine: (1) how much time parents spent in childcare and device use during the pandemic, and (2) how device use during childcare was associated with parental well‐being. Background The pandemic brought dramatic shifts to how people spent their days. Childcare, school, and work moved into family homes, and non‐family connections were facilitated via phones and computers. Parents spent more time both with their children and on devices. Method This study leveraged population‐representative time diary data from 670 parents collected between September 2020 and April 2021 from the National Couples' Health and Time Study. Random intercept models estimated associations between features of childcare and parental well‐being. Results Parents spent 42% of childcare time on a device, and device use during childcare was associated with less happiness and engagement and more stress than childcare without a device. Device use was more common during essential care and backdrop parenting than during enrichment care. Proportionally, more childcare time with adolescent children was concurrent with device use than with younger children. However, the negative association between parents' engagement in childcare and concurrent device use was weaker when care was with adolescents compared to younger children. Conclusion This study suggests that parents' device use may be relevant to understanding the national crisis in parental stress and well‐being. We found that device use has permeated parenting time and device use concurrent with childcare was associated with more stress and less happiness and engagement.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70143",
+   "journal": "jmf",
+   "title": "Multi‐Partnered Fertility and Parent–Child Relationship Quality in Early Adulthood: Evidence From the Future of Families and Child Wellbeing Study",
+   "authors": [
+    "Youngjin Stephanie Hong",
+    "Marcia J. Carlson",
+    "Bijoyetri Samaddar"
+   ],
+   "date": "2026-12-01",
+   "doi": "10.1111/jomf.70143",
+   "url": "https://doi.org/10.1111/jomf.70143",
+   "abstract": "Objective This study examined how mothers' and fathers' cumulative multi‐partnered fertility (MPF) trajectories from the focal child's birth to age 15 are associated with parent–child relationship quality in young adulthood and the extent to which these associations are accounted for by parental union dissolution. Background MPF—when parents have children with more than one partner—creates complex family dynamics as compared to traditional nuclear families. Parental financial and emotional support is crucial for young adults to successfully navigate their transitions into adult roles. Yet, prior studies of MPF have focused on outcomes in early and middle childhood. Method Data come from Waves 1–7 of the Future of Families and Child Wellbeing Study (N = 2157 mother–child pairs; N = 1873 father–child pairs). Multivariate OLS and logit models assessed associations between MPF that occurred before versus after the focal child's birth and the child's contact frequency and emotional closeness with each parent, controlling for extensive socioeconomic, demographic, and psychosocial factors. Results MPF—particularly when occurring after the focal child's birth—was consistently linked to weaker parent–young adult relationships, more strongly for father–child contact and closeness. After accounting for union dissolution, these associations were substantially reduced in magnitude but remained statistically significant in many cases, suggesting the unique role of MPF in shaping family dynamics. Conclusion This study provides the first longitudinal evidence linking cumulative maternal and paternal MPF trajectories to diminished parent–young adult relationships.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70142",
+   "journal": "jmf",
+   "title": "A 16‐Country Study of Differences in Union Dissolution Risk Between Same‐Gender and Different‐Gender Couples",
+   "authors": [
+    "Yuxuan Jin",
+    "Diederik Boertien"
+   ],
+   "date": "2026-11-27",
+   "doi": "10.1111/jomf.70142",
+   "url": "https://doi.org/10.1111/jomf.70142",
+   "abstract": "Objective This study examines differences in union dissolution risk between same‐gender and different‐gender relationships across 16 countries/territories. Background Previous single‐country studies come to distinct conclusions about whether same‐gender relationships are more likely to dissolve than different‐gender relationships. However, it is unclear whether these differences in findings indicate actual cross‐country variation or differences in data and methods. Methods The analysis relies on harmonized data from the second round of the Generations and Gender Survey, covering 16 countries/territories. Event‐history models based on 97,154 co‐residential unions, including 2952 same‐gender unions, are used to estimate differences in union dissolution risk. Results We find that same‐gender relationships are more likely to dissolve than different‐gender relationships in all 16 countries/territories. Effect sizes are stronger in countries with relatively unfavorable laws and attitudes, but they are also relatively strong in some of the most favorable country contexts. Differences are more pronounced among marriages than among cohabiting unions. Conclusion Same‐gender relationships are more likely to dissolve than different‐gender relationships across all countries and territories, and there is modest cross‐national variation in the strength of this association.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70139",
+   "journal": "jmf",
+   "title": "Net Worth Poverty and Parental Wellbeing",
+   "authors": [
+    "Christina M. Gibson‐Davis",
+    "Xinyi Zhang"
+   ],
+   "date": "2026-11-25",
+   "doi": "10.1111/jomf.70139",
+   "url": "https://doi.org/10.1111/jomf.70139",
+   "abstract": "Objective Using a sample of US parents, this study analyzes how wealth deprivation, as measured through net worth poverty, is associated with parental psychosocial health, including measures of distress, self‐esteem, aggravation, and disagreement. Background Net worth poverty refers to households whose wealth (assets minus debts) is less than one‐fourth of the federal poverty line. As a type of economic distress, net worth poverty likely has negative effects on parental psychosocial wellbeing. These effects likely complement, but are not a substitute for the negative effects of income poverty. Method Data come from the Panel Study of Income Dynamics on 5507 parents observed between 2001 and 2021. Multilevel (mixed‐effects) models assessed the association between poverty status and outcomes. Poverty status included considerations of both income and net worth, with additional models measuring whether net worth poverty status reflected the absence of assets (asset poverty) or the presence of debts (debt poverty). Results Relative to not being poor, parents who experienced net worth poverty had higher predicted levels of psychological distress and lower levels of self‐esteem. Effects were statistically comparable to those of income poverty. Parents who were most at risk were those who experienced asset poverty; debt poverty was associated only with lower self‐esteem. Conclusion Net worth poverty, the modal form of poverty in the US, is an important component of economic distress and was associated with poorer parental wellbeing.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70144",
+   "journal": "jmf",
+   "title": "Young Adults as Family Caregivers: Gender Differences in the Association Between Informal Care and Depressive Symptoms in Seoul, South Korea",
+   "authors": [
+    "Keun Young Kwon",
+    "Nakyung Nam",
+    "Jinho Kim"
+   ],
+   "date": "2026-11-25",
+   "doi": "10.1111/jomf.70144",
+   "url": "https://doi.org/10.1111/jomf.70144",
+   "abstract": "Objective This study examines the association between informal caregiving and depressive symptoms among young adults in South Korea, with attention to gender differences and care target heterogeneity. Background Research on informal caregiving and caregivers' well‐being has largely focused on caregivers who assume this role at a normatively expected stage of the life course. In South Korea, rapid population aging and continued reliance on family‐based care have made caregiving during young adulthood an increasingly important social issue. Yet little is known about how caregiving is associated with young adults' mental health or whether these associations differ by gender. Method Data come from three waves (2022–2024) of the Seoul Young Adult Panel Study (N = 12,485 person‐waves from 5106 individuals aged 18–35). Individual fixed effects models are estimated to use within‐person variation and control for time‐invariant characteristics. Gender‐stratified models, interaction analyses, and care target‐specific models are employed. Results Caregiving is associated with a significant increase in depressive symptoms. This association is significantly stronger among women than men. Care target analyses reveal that grandparent and parent care are linked to elevated depressive symptoms among women, whereas no care target is significantly associated with men's mental health. Conclusion Mental health costs of early family care may fall disproportionately on women, contributing to gender inequality in health during the transition to adulthood. These findings underscore the need for formal care provisions and gender‐sensitive support policies that address the disproportionate burden borne by young women in rapidly aging societies.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70141",
+   "journal": "jmf",
+   "title": "Are Income and Parental Leave Duration Associated With Trajectories of Relationship and Sexual Satisfaction in First‐Time Parent Couples?",
+   "authors": [
+    "Noémie Viens",
+    "Noémie Beaulieu",
+    "Katherine Péloquin",
+    "Patrick Gosselin",
+    "Marie‐France Lafontaine",
+    "Audrey Brassard"
+   ],
+   "date": "2026-11-24",
+   "doi": "10.1111/jomf.70141",
+   "url": "https://doi.org/10.1111/jomf.70141",
+   "abstract": "Objective This study investigated whether parental leave duration and personal income predict trajectories of postpartum relationship and sexual satisfaction in first‐time parent couples. Background The transition to parenthood disrupts couples' functioning due to personal, relational, and economic changes. Yet, to our knowledge, no study has investigated how income and parental leave policies could simultaneously contribute to trajectories of relationship and sexual satisfaction, particularly among first‐time parent couples. Method A convenience sample of 211 Canadian primiparous couples participated in a dyadic prospective study, completing validated questionnaires from pregnancy to 24 months postpartum. Results Dyadic latent growth curve analyses revealed that bearing mothers' higher income and partners' longer parental leave were associated with mothers' higher relationship satisfaction at 4 months postpartum, whereas partners' higher income predicted lower relationship satisfaction for mothers at 4 months postpartum. Both parents' income was associated with slower declines in partners' relationship satisfaction over time, whereas partners' leave duration was associated with mothers' faster decline in relationship satisfaction over time, with a quicker decline from 4 to 12 months postpartum. For sexual satisfaction, mothers' longer leave predicted lower satisfaction in their partners at 4 months postpartum, whereas higher income showed mixed associations. Conclusion Parental leave and income appear to play both protective and detrimental roles in first‐time parents' postpartum relationship and sexual satisfaction. Implications Findings offer valuable insights for perinatal professionals and policymakers supporting new parents.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70138",
+   "journal": "jmf",
+   "title": "Grandparent Coresidence and Children's Cognitive Achievement in India",
+   "authors": [
+    "Hope Xu Yan",
+    "Feinian Chen",
+    "Arun Balachandran"
+   ],
+   "date": "2026-11-19",
+   "doi": "10.1111/jomf.70138",
+   "url": "https://doi.org/10.1111/jomf.70138",
+   "abstract": "Objective This research examines how children's living arrangements with grandparents, alongside their living arrangements with parents, are associated with cognitive achievement. It also investigates whether these associations are confounded and moderated by household environments and coresiding parents' characteristics. Background The critical role of parents and their living arrangements with children in shaping developmental outcomes is well‐documented. Despite growing attention to the role of grandparents in social mobility and the prevalence of multigenerational coresidence in India, little is known about how grandparent coresidence influences children's cognitive achievement. Method Probit and ordered probit models were used to analyze data from the India Human Development Survey (n = 30,460 children). To address potential confounding, Inverse Probability of Treatment Weighting was applied. Results Among children aged 8–11 who have coresiding mothers, living with grandparents is associated with higher cognitive test scores, particularly among those without coresiding fathers. However, this association is substantially attenuated after adjusting for the higher household socioeconomic status and parental education levels typically observed in multigenerational households. The cognitive advantages associated with grandparent coresidence are concentrated in rural households. Conclusion Grandparent coresidence largely mirrors and reproduces existing social inequalities, but may also serve to mitigate inequalities by providing additional developmental support to children in resource‐constrained households.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70137",
+   "journal": "jmf",
+   "title": "(Mis)matches Between Actual and Preferred Work Hours: A Dynamic Analysis of Post‐Birth Trajectories Among Parents in Germany",
+   "authors": [
+    "Sophia Fauser",
+    "Emanuela Struffolino"
+   ],
+   "date": "2026-11-13",
+   "doi": "10.1111/jomf.70137",
+   "url": "https://doi.org/10.1111/jomf.70137",
+   "abstract": "Objective This study examines German parents' post‐birth employment trajectories, highlighting gender differences in (mis)matches between work‐hour preferences and actual employment. Background Previous studies on post‐birth employment rarely considered work‐hour preferences, whereas research on such preferences seldom takes a longitudinal perspective. We bridge these two literature streams by using a dynamic approach, illustrating how actual‐to‐preferred work‐hour mismatches evolve when the youngest child is aged 0–3. Method We applied multichannel sequence and fuzzy clustering analysis on data from the German Socio‐Economic Panel (SOEP, 2008–2025), restricting our sample to 525 cohabitating couples. Next, we used Dirichlet regression to link the identified (fuzzy) patterns to individual, household, and contextual characteristics. Results Among mothers, many were satisfied with their current work hours, but mismatches between actual and preferred working hours increased for some as children grew older, with mothers employed in short part‐time jobs being more likely to wish to work more hours (i.e., underemployment), whereas full‐time working mothers preferred to reduce their hours (i.e., overemployment). Among full‐time working fathers, a substantial share felt either consistently overemployed or satisfied with their current hours. Dirichlet regression revealed that among fathers, especially job characteristics were associated with overemployment, whereas individual characteristics and constraints were associated with longer‐term preferences for inactivity among mothers. Conclusion Results highlight that overemployment and employment matched with preferences were much more common among parents than underemployment, leaving little room for reallocation of paid and unpaid work within couples.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70140",
+   "journal": "jmf",
+   "title": "The Role of Child Support in Shaping High School Outcomes Among Youth in Single‐Parent Families",
+   "authors": [
+    "Ilyar Heydari Barardehi",
+    "Patryk Babiarz"
+   ],
+   "date": "2026-11-10",
+   "doi": "10.1111/jomf.70140",
+   "url": "https://doi.org/10.1111/jomf.70140",
+   "abstract": "Objective This study investigates whether the receipt of child support is associated with adolescents' likelihood of completing high school and doing so on time among youth raised in single‐parent households. Background Children growing up in single‐parent families, particularly, those headed by single mothers, face elevated risks of economic and educational disadvantages. Prior research shows that child support improves children's cognitive and socioemotional development in early and middle childhood, yet evidence on its association with longer‐term educational attainment remains limited. Methods Using data from the 1997 cohort of the National Longitudinal Survey of Youth, we analyze a sample of 1931 youth who either received child support or were eligible to receive it. Outcomes include timely high school graduation and high school diploma attainment. We estimate logistic regression models and augmented inverse probability weighted models to compare educational outcomes between child support recipients and eligible nonrecipients. Additional heterogeneity analyses by parental education and sensitivity checks are conducted. Results Youth who received child support were both more likely to graduate from high school on time and to eventually earn a high school diploma compared to nonrecipients. These differences were not observed among adolescents in socioeconomically disadvantaged single‐parent households. Conclusion Child support receipt is associated with more favorable educational trajectories for some adolescents in single‐parent families, particularly with respect to timely and conventional high school completion.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70135",
+   "journal": "jmf",
+   "title": "From Dating to Marriage: Changes in Short‐Term Fertility Intentions Across Partnership Transitions",
+   "authors": [
+    "Philipp Dierker",
+    "Ariane Ophir",
+    "Nicole Hiekel"
+   ],
+   "date": "2026-11-08",
+   "doi": "10.1111/jomf.70135",
+   "url": "https://doi.org/10.1111/jomf.70135",
+   "abstract": "Objective This study examines how short‐term fertility intentions evolve before and after transitions between relationship stages. Background Prior research has primarily compared fertility intentions across partnership statuses, while giving less attention to within‐person dynamics surrounding partnership transitions and the question of whether shifts reflect anticipatory selection or post‐transition changes. Method Using longitudinal data from the German Family Panel (waves 2008–2022), we apply an event‐centered fixed effects design to estimate changes in fertility intentions up to 2 years before and after transitions to dating, cohabitation, and marriage. Stratified analyses assess variation by gender, age, and subsequent relationship stability. Results Entry into dating from singlehood is followed by a modest within‐person increase in fertility intentions. Entry into cohabitation is associated with rising intentions before the transition and sustained increases thereafter. Marriage transitions are characterized by anticipatory increases. Intentions increase after dating only in relationships that persist, underscoring the role of stability. Men and older individuals enter marriage with high fertility intentions, while women report higher intentions before cohabitation. Conclusions Different partnership stages act as distinct mechanisms for the evolution of fertility intentions over the life course. Dating is an early stage at which intentions begin to respond to new relational circumstances, while intentions increase ahead of cohabitation and are already high before marriage.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70132",
+   "journal": "jmf",
+   "title": "“They're Not Actively Malicious, They're Not Supportive Actively Either”: Mixed Family Support and Ambiguous Belonging Among Transgender and Gender Diverse Youth",
+   "authors": [
+    "Haiden Hice",
+    "Jenifer K. McGuire",
+    "Jessica N. Fish"
+   ],
+   "date": "2026-11-08",
+   "doi": "10.1111/jomf.70132",
+   "url": "https://doi.org/10.1111/jomf.70132",
+   "abstract": "Background Family research on TGD youth has largely framed parental responses as affirming or rejecting, obscuring the ambiguous relational space where support and doubt coexist. Ambiguous Loss Theory and the Minority Family Stress Model (MFSM) offer complementary frameworks for understanding how unclear, inconsistent, or fragmented family responses may function as a distinct form of minority stress. Centering youths' perspectives is critical for clarifying how these dynamics shape well‐being. Method Using a qualitative design, semi‐structured interviews were conducted with a convenience sample of TGD adolescents who had disclosed their gender identity to at least one family member. Interviews focused on family reactions to disclosure and subsequent relational dynamics. Data were analyzed using reflexive thematic analysis to identify patterns of ambiguity in parental and family responses. Results Analysis identified multiple forms of family response ambiguity, including partial affirmation, misalignment between verbal support and behavior, emotional unpreparedness, and divided responses across family members. Participants described relational climates marked by instability and uncertainty, in which caregivers were physically present yet emotionally inconsistent. These ambiguous responses were experienced as ongoing stressors rather than transitional stages toward acceptance. Conclusion Ambiguous parental responses constitute a distinct relational process that produces conditions of ambiguous loss for TGD adolescents, with caregivers present in form but not emotional substance. Implications Findings highlight the need for family‐level interventions that promote clarity, consistency, and integrated affirmation to reduce minority family stress and support TGD youths' well‐being.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70124",
+   "journal": "jmf",
+   "title": "Why Get Married? Understanding Marriage Persistence in a Changing Relationship Landscape",
+   "authors": [
+    "Zehra Yildirim"
+   ],
+   "date": "2026-11-05",
+   "doi": "10.1111/jomf.70124",
+   "url": "https://doi.org/10.1111/jomf.70124",
+   "abstract": "Objective Drawing on in‐depth interviews, this study explores why different‐sex couples choose marriage over nonmarital cohabitation. Background Studies find that nonmarital cohabitation and other alternatives to marriage have become increasingly common and widely accepted in the United States, yet marriage remains prevalent and aspirational, particularly among college‐educated adults. Existing accounts emphasize marriage's symbolic value as a marker of status and adulthood, its legal and financial benefits, and its normative force as a taken‐for‐granted next step in a committed relationship. We know less about whether and how partners subscribe to these meanings, how they negotiate them in a relationship, or how the decision to marry unfolds as a dyadic process. Methods I conducted 34 in‐depth separate interviews with 17 economically advantaged US couples ages 25–40, some married and others in nonmarital cohabitation, to examine how respondents perceived differences between nonmarital cohabitation and marriage. Results Partners experienced marriage and nonmarital cohabitation as substantively similar and their relationship as already complete without marriage. They still described marriage as necessary to secure legibility, that is, to make their relationship easily and readily understandable and recognizable to others. This concern was less about judgment from loved ones than about misrecognition by strangers and institutional gatekeepers. Interviewing both partners shows that legibility is a relational property, with its burdens traveling across the dyad and concentrating unevenly between partners. Conclusion This study highlights the continuing importance of marriage as an institution in contemporary American society, even amid widely accepted alternatives. The continuity couples experience between nonmarital cohabitation and marriage lends some support to deinstitutionalization accounts. The persistence of legibility concerns, however, suggests that marriage has not lost its institutional force so much as shifted where that force operates, from inside the relationship to the social world surrounding it. As long as marriage remains the most legible form of partnership, opting out carries costs that even the most secure and committed couples feel compelled to avoid.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70136",
+   "journal": "jmf",
+   "title": "Family Socioeconomic Disadvantages, Psycho‐Behavioral Family Processes, and Korean Parents' and Adolescents' Physical Health",
+   "authors": [
+    "Seo Woo Lee",
+    "Tae Kyoung Lee",
+    "Tricia K. Neppl",
+    "Catherine Walker O’Neal",
+    "Kandauda A. S. Wickrama"
+   ],
+   "date": "2026-11-05",
+   "doi": "10.1111/jomf.70136",
+   "url": "https://doi.org/10.1111/jomf.70136",
+   "abstract": "Objective The present study examined multilevel family processes involving individual‐level psychological functioning (i.e., low life satisfaction) and dyad‐level behavioral functioning (i.e., shared breakfast skipping) underlying the associations between family socioeconomic disadvantages and physical health outcomes (i.e., overweight/obesity and poor self‐rated health) among Korean parents and adolescents. Background Family socioeconomic disadvantages are associated with physical health outcomes. However, few studies have examined psychological and behavioral pathways underlying these associations and how such dynamics unfold through individual‐, dyad‐, and cross‐level continuities within Korean families. Method Data were from 2387 Korean parent‐adolescent dyads (89% mothers; M age = 43.44, SD = 3.78; 45.8% adolescent girls; M age = 12.99, SD = 0.13) participating in Waves 1, 2, and 3 (2018–2020) of the Korean Children and Youth Panel Survey. Longitudinal structural equation modeling was used. Results Longitudinal associations between family socioeconomic disadvantages and parent and adolescent physical health outcomes were mediated by multilevel family processes. For example, cross‐level continuities emerged such that parents' low life satisfaction (individual‐level) influenced by family socioeconomic disadvantages positively predicted shared breakfast‐skipping behavior (dyad‐level). In turn, this shared breakfast‐skipping predicted poor physical health outcomes among both parents and adolescents. Conclusion Findings suggested that family socioeconomic disadvantage shapes multilevel family stress processes, which contribute to less favorable physical health outcomes among Korean parents and adolescents. Addressing poor parental psychological functioning may help reduce its downstream effects on shared behavioral and physical health risks within Korean families.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70133",
+   "journal": "jmf",
+   "title": "The Empty Nest Syndrome in the United Kingdom",
+   "authors": [
+    "Louis MacPherson",
+    "Dirk Witteveen"
+   ],
+   "date": "2026-11-02",
+   "doi": "10.1111/jomf.70133",
+   "url": "https://doi.org/10.1111/jomf.70133",
+   "abstract": "Objective This study examines the extent to which the “Empty Nest Syndrome” (ENS) is experienced in the United Kingdom—the phenomenon whereby parents experience adverse mental and physical health following their final child leaving home. Background Although the ENS has previously been explored in cross‐sectional data, such analyses cannot determine whether effects develop following this life course event or account for time‐variant heterogeneities. Method We employ within‐effects, two‐way fixed effects (TWFE), and fixed‐effects individual slopes (FEIS) models on 13 waves of the UK Household Longitudinal Study (N = 12,530). Results Using within‐effects regressions we find that parents suffer negligible negative health outcomes following a transition to the empty nest, irrespective of sex, age, or social class. Two‐way fixed effects models indicate no significant associations between becoming an empty‐nester and health. However, women experience a significant decrease in physical health, potentially reflecting reciprocity in mother–child relations—a mechanism previously unconsidered, warranting further investigation. Conclusion This study provides a necessary longitudinal perspective on the existence of empty nest syndrome, examining both its mental and physical components.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70131",
+   "journal": "jmf",
+   "title": "Parent–Child Closeness and Child Behavior: The Strengths of Lower‐Socioeconomic Status Family Life",
+   "authors": [
+    "Annaliese Grant",
+    "Marcia J. Carlson"
+   ],
+   "date": "2026-10-31",
+   "doi": "10.1111/jomf.70131",
+   "url": "https://doi.org/10.1111/jomf.70131",
+   "abstract": "Objective This study investigates how parent–child closeness is linked with children's outcomes and whether the association is moderated by family socioeconomic status (SES). Background Much of the prior research on parenting and child wellbeing centers around “investments” that parents make in children, including intensive educational and engagement activities. These investments differ by parental SES, with higher economic status enabling parents to invest more resources in their children's development. Yet, close parent–child relationships are another key aspect of family life which are beneficial for youth outcomes and may have less variation by SES. Method We use data from the Future of Families and Child Wellbeing Study (n = 1563) to investigate the association between parent–child closeness, child activities, and youth behavioral problems at ages 9 and 15. We test how these associations differ by family SES and we consider the association between child activities and parent–child closeness. Results We find a significant association between parent–child closeness and youth behavioral problems at Years 9 and 15, net of covariates and child activities. We also find some evidence that the association is stronger among low‐income youth, particularly, at age 9. Conclusion These findings suggest that parent–child closeness may be an especially important source of support for youth in lower‐income families, where access to resource‐intensive activities and other forms of parental investment is more limited. Implications Future research on family dynamics and child wellbeing should take parent–child closeness into account and should explore the role of SES in shaping family dynamics.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70134",
+   "journal": "jmf",
+   "title": "Sibling Relationship Profiles and Their Associations With Socio‐Emotional Adjustment",
+   "authors": [
+    "Elena Wittmann",
+    "Ilka Wolter"
+   ],
+   "date": "2026-10-29",
+   "doi": "10.1111/jomf.70134",
+   "url": "https://doi.org/10.1111/jomf.70134",
+   "abstract": "Objective This study sought to identify sibling relationship profiles based on warmth, hostility, rivalry, and conflict resolution, and examines their associations with socio‐emotional adjustment. We addressed two main questions: (1) Do distinct profiles emerge when incorporating rivalry and conflict resolution? and (2) How do these profiles differ in their associations with prosocial behavior, conduct problems, and self‐esteem? Background Sibling research often overlooks rivalry and conflict resolution. These dimensions are critical during middle childhood and adolescence as peer and identity dynamics intensify. Method Using data from 657 German children (M age = 11.25, SD = 2.14; 49.2% female), we employed latent profile analysis (LPA). Associations with adjustment (prosocial behavior, conduct problems, and self‐esteem) were examined using the R3‐step and BCH methods to account for classification uncertainty. Results Five profiles were identified: harmonious, hostile, rival, affect‐intense, and uninvolved. Harmonious profiles were associated with higher prosocial behavior and self‐esteem and lower conduct problems. Hostile and rival profiles showed less favorable adjustment, characterized by lower self‐esteem and higher conduct problems. Affect‐intense and uninvolved profiles displayed intermediate patterns of adjustment. Conclusion Sibling relationship profiles were meaningfully associated with children's socio‐emotional adjustment. Including rivalry and conflict resolution reveals previously overlooked dynamics, such as the rival profile. Implications Findings highlight the importance of considering sibling dynamics in family‐based interventions aimed at fostering children's emotional and social well‐being.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70129",
+   "journal": "jmf",
+   "title": "Stress and Health Disparities in Multiracial Families: The Differential Impact of Emotional and Financial Family Support on Perceived and Physiological Stress",
+   "authors": [
+    "Christina Rowley",
+    "Alexandrea L. Craft",
+    "Diego I. Barcala‐Delgado",
+    "Ciara S. Venter",
+    "Holly B. Laws",
+    "Lindiwe N. Sibeko",
+    "Maureen Perry‐Jenkins"
+   ],
+   "date": "2026-10-28",
+   "doi": "10.1111/jomf.70129",
+   "url": "https://doi.org/10.1111/jomf.70129",
+   "abstract": "Objective The current paper examines the relationship between the racial composition of parent dyads and stress, with family support as a potential mediator. Background Multiracial families have increased dramatically in the United States over the last several decades. Research indicates that parents in multiracial families face more stress and family conflict than their monoracial counterparts, resulting in increased rates of relationship dissolution. Little research, however, addresses the key determinants of stress that may lead to greater relational distress for parents in multiracial families. Moreover, during major life transitions, such as the early years of parenthood, parents in multiracial families may face unique, and potentially more frequent challenges, than parents in monoracial families as they attempt to mesh differing cultural values and norms, exacerbating their experiences of stress. Moreover, the challenges multiracial families face must be situated within the present‐day, sociopolitical context in the United States where racial tensions and immigration policies have heightened the stress experienced by families of color. In the face of these challenges, the current study examines how family support may serve as a key resilience factor during new parenthood for multiracial families. Method Analyses were conducted using data from Wave IV of the National Longitudinal Study of Adolescent to Adult Health, which included 3831 parents during early parenthood (3132 Monoracial; 699 Multiracial) between 25 and 34 years old (M = 29.24; 58% Female; child age range: 0–3 years old). The analyses are not dyadic; the data includes measurements from one parent only. Results Parents in multiracial families experienced more general stress than parents in monoracial families. Furthermore, parents in White partner/partner of color (White‐POC) dyads reported higher stress compared to all other racial compositions. Financial family support, but not emotional support, partially mediated the relationship between racial composition and stress; such that parents in multiracial families reported more financial family support, which then predicted greater stress. Conclusion Parents in certain types of multiracial families (i.e., White‐POC) may be at heightened risk of experiencing stress. In addition, receiving financial support from family members was a significant predictor of stress for parents in multiracial families. Future analysis should continue to explore the diversity of multiracial dyads to understand the specific risks within different racial compositions.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70130",
+   "journal": "jmf",
+   "title": "Shifts in the Gendered Economic Foundations of Marriage Among Cohabiting Couples in the United States, 1983–2019",
+   "authors": [
+    "Patrick Ishizuka",
+    "Kelly Musick"
+   ],
+   "date": "2026-10-26",
+   "doi": "10.1111/jomf.70130",
+   "url": "https://doi.org/10.1111/jomf.70130",
+   "abstract": "Objective This study examines historical change in the gendered economic foundations of marriage among U.S. cohabiting couples from 1983 to 2019. Background Men's economic prospects have long been central to marriage formation, and women's have become more important over time. Less is known about historical change in associations between partners' relative earnings and marriage and whether these patterns differ by education. Method This study analyzes 16 panels of the nationally representative Survey of Income and Program Participation (https://www.census.gov/programs‐surveys/sipp/data.html), following 19,014 different‐sex cohabiting couples prospectively from observed cohabitation onset (183,710 couple‐months; 2647 marriages). Cox proportional hazards models estimate associations between couples' relative earnings and marriage across cohabitation‐onset cohorts and by couple education. Results Dual‐earner and male‐breadwinner couples have similar marriage hazards. Female‐breadwinner couples have lower marriage hazards, particularly in earlier cohabitation‐onset cohorts, but this negative association attenuates over time. The female‐breadwinner association is substantially more negative among couples in which neither partner has a college degree than among couples in which either partner has a college degree, with little evidence that its change over time differs by education. Conclusion The economic correlates of marriage have become less differentiated by gender. This change is driven primarily by a declining marriage penalty associated with female breadwinning, while dual‐earner couples remain broadly similar to male‐breadwinner couples. Implications In the context of stalled progress toward gender equality, these findings point to meaningful but incomplete change in the gendered economic foundations of marriage, alongside persistent educational disparities in the marriage penalty associated with female breadwinning.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70126",
+   "journal": "jmf",
+   "title": "No Kids, No Care, No Telework: Hiring Penalties When Requesting Telework",
+   "authors": [
+    "Samantha Brady",
+    "Lauren C. Cerino",
+    "Kathryn Warren"
+   ],
+   "date": "2026-10-21",
+   "doi": "10.1111/jomf.70126",
+   "url": "https://doi.org/10.1111/jomf.70126",
+   "abstract": "Objective This study explores how job applicant telework preferences interact with family caregiving responsibilities and gender to influence hiring decisions and employer perceptions in the post‐pandemic labor market. Background Traditionally, teleworkers faced employment penalties like lower salary growth and fewer promotion opportunities than in‐office employees. Despite widespread adoption of telework since the COVID‐19 pandemic, little is known about how employers evaluate telework requests from job applicants with varying family care responsibilities. Method In an original conjoint survey experiment, 2031 hiring decision makers in telework‐feasible positions evaluated hypothetical job applicants with randomly assigned attributes including telework preferences and family care responsibilities. Results Applicants requesting telework faced hiring penalties and negative perceptions of availability, commitment, and reliability. More frequent telework requests received greater hiring penalties. Telework requests were perceived more favorably for applicants with child or adult care responsibilities than those without care responsibilities, though caregivers to adults were penalized regardless of telework requests. Gender did not moderate these relationships. Conclusion Despite widespread adoption, employers continue to view telework less favorably than in‐office work. However, modest telework requests from employees with family care responsibilities, especially parents of young children, may be more acceptable to employers during the hiring process. Implications These findings highlight the persistence of stigma toward workplace flexibility in US workplaces, especially for those without clear family caregiving roles.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70127",
+   "journal": "jmf",
+   "title": "Rethinking the Motherhood Penalty: Occupational Stratification, Spousal Pairings, and Women's Occupational Trajectories in China",
+   "authors": [
+    "Yuqi Zhong",
+    "Yang Shen"
+   ],
+   "date": "2026-10-19",
+   "doi": "10.1111/jomf.70127",
+   "url": "https://doi.org/10.1111/jomf.70127",
+   "abstract": "Objective This study examines how parenthood influences women's occupational status in China and how spousal occupational pairings shape motherhood penalties across occupational groups. Background Existing studies on the motherhood penalty have predominantly focused on wage outcomes, providing limited insight into how motherhood affects women's occupational status, particularly in labor markets where employment extends beyond stable wage work. In addition, research has paid relatively little attention to how women's occupational trajectories are shaped by their occupational positions and the dynamics within the couple. Method This study analyzed a nationally representative longitudinal sample of 6814 married women of reproductive age (15–49) in China, drawing on data from the China Family Panel Studies (2012–2022), yielding 19,091 person‐years of observation. Fixed‐effects regression models were estimated to examine within‐individual changes in occupational status associated with parenthood and to test how these effects are conditioned by spousal occupational pairings. Results The motherhood penalty on occupational status varies substantially across occupational groups. High‐status women experience the largest occupational status penalties, particularly when married to low‐status husbands. Middle‐status women face modest but statistically nonsignificant penalties. Low‐status women experience upward shifts in occupational status. Spousal occupational resources attenuate but do not eliminate the penalty, even among the most advantaged couples. Conclusion The motherhood penalty is both occupationally stratified and relationally embedded. Policies should address the distinct constraints faced by mothers at different occupational positions by reducing workplace rigidity for high‐status women and extending social protections and childcare access for low‐status women.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70128",
+   "journal": "jmf",
+   "title": "When Parents Struggle: Parental Depression, Adult Family Dynamics, and Depressive Symptoms in Mid‐ and Later Life",
+   "authors": [
+    "Mengsha Luo"
+   ],
+   "date": "2026-10-15",
+   "doi": "10.1111/jomf.70128",
+   "url": "https://doi.org/10.1111/jomf.70128",
+   "abstract": "Objective This study examined the associations between childhood exposure to parental depression (ages 0–17) and individuals' depressive symptoms in mid‐ and later life (ages 50–80). Additionally, it investigated the mediating role of adult family trajectories (ages 18–49) and the conditioning role of respondent gender. Background Life course pathways connecting early adversity to later‐life mental health remain underexplored in non‐Western contexts. Elucidating these patterns informs understanding of intergenerational health disparities within families. Method Using data from the China Health and Retirement Longitudinal Study (N = 13,015), sequence and cluster analyses identified family trajectories, while regression and decomposition models examined associative pathways. Results First, childhood parental depression was associated with elevated later‐life depressive symptoms; maternal‐only and paternal‐only depression showed comparable associations, whereas dual‐parental depression was associated with greater symptom burden than either parent‐specific exposure alone. Second, family trajectories represented a modest associative pathway: childhood parental depression was associated with a higher likelihood of high‐fertility trajectories, which were associated with higher symptoms, and a lower likelihood of moderate‐ or low‐fertility trajectories, which were associated with lower symptoms. Third, the lower symptoms associated with low‐fertility relative to high‐fertility trajectories were more pronounced among women than among men. Conclusion Childhood parental depression marks enduring mental health disparities into later life. Adult family trajectories provide a limited but detectable associative link, highlighting the need to examine additional life course processes.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70123",
+   "journal": "jmf",
+   "title": "Navigating Alignment and Misalignment Across Linked Lives: Intergenerational Relationships in Three‐Generation Hong Kong Chinese Families",
+   "authors": [
+    "Ke Ma",
+    "Rui Kang",
+    "Xue Bai"
+   ],
+   "date": "2026-10-07",
+   "doi": "10.1111/jomf.70123",
+   "url": "https://doi.org/10.1111/jomf.70123",
+   "abstract": "Objective Guided by life course and linked lives perspectives, this study examines how intergenerational relationships develop as patterns of solidarity, ambivalence, and conflict through negotiation across generational positions within three‐generation Hong Kong Chinese families. Background Longer shared lifetimes extend the influence of linked lives on intergenerational relationships. Single‐generation perspectives, dyadic frameworks, and static indicators categorize relationships as supportive, mixed, or strained, but they cannot explain how relationship dynamics emerge and evolve through changing needs, roles, and expectations. Crucially, how cultural‐structural realities, often treated as contextual background, operate within this process remains less clear. Method In‐depth triadic interviews were conducted separately with grandparents, parents, and adult children from 40 families (N = 120). Transcripts were analyzed abductively through constant comparison at within‐family dyadic and triadic levels and across families. Results The analysis developed a triadic relational framework in which alignment and misalignment served as the processual relational mechanism linking family members' recognition, interpretation, and response to patterns of solidarity, ambivalence, and conflict. Across care, obligation, reciprocity, resources, authority, and communication, workable alignment generated solidarity, containable misalignment sustained ambivalence, and intensified misalignment developed into conflict. Relational grounding and cultural‐structural realities infused this mechanism with emotional, historical, moral, and practical weight, driving family members into continuous relational negotiation across linked lives. Conclusion Intergenerational relationships are dynamic processes continually negotiated and revised across linked lives over the life course.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70121",
+   "journal": "jmf",
+   "title": "Stress, Support, and Resilience During Wartime: A Dyadic Longitudinal Study of Parental Exhaustion",
+   "authors": [
+    "Osnat Zamir",
+    "Ohad Szepsenwol",
+    "Tair Tager-Shafrir",
+    "Jessica L. Borelli"
+   ],
+   "date": "2026-10-04",
+   "doi": "10.1111/jomf.70121",
+   "url": "https://doi.org/10.1111/jomf.70121",
+   "abstract": "Objective This study aimed to broaden the understanding of how parental exhaustion evolves during war, and how war exposure and social support are associated with these changes within individuals and between partners. Background Wars exert strain on parents. The Balance Between Risks and Resources Model posits that without sufficient resources, parents may experience parental exhaustion. The Conservation of Resources theory further suggests that fluctuations in stress and resources can trigger changes to one's own and one's partner's parental exhaustion. Method A longitudinal study followed 106 Israeli parent pairs, starting two and a half weeks after the onset of the Israel‐Hamas war. Self‐report measures were collected five times across 10 weeks and analyzed via a longitudinal actor‐partner interdependence model. Results The parental exhaustion of both parents declined during the war. Temporal increases in mothers' war exposure were associated with both parents' concurrent increase in parental exhaustion. Overall and temporal perceived social support were associated with lower parental exhaustion in mothers. Moreover, temporal increases in social support perceived by either parent were associated with reduced concurrent parental exhaustion in the other parent. Conclusion Parental exhaustion during war is a dynamic and relational process, associated with fluctuating stress and social support within and between partners. Implications The findings emphasize the need for systemic interventions designed to strengthen sustained social support, with particular attention to mothers' needs during war.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70122",
+   "journal": "jmf",
+   "title": "Residential Arrangements, Repartnering, and Coparental Quality Among Separated Mothers and Fathers in Norway",
+   "authors": [
+    "Kenneth Aarskaug Wiik"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1111/jomf.70122",
+   "url": "https://doi.org/10.1111/jomf.70122",
+   "abstract": "Objective This study examines how residential arrangements and both parents' family statuses are associated with coparental relationship quality following separation. Background Shared residence has increased across Western societies and is associated with better coparental relationship quality than sole residence. Less is known about how this association is shaped by parents' post‐separation family situations. Methods Using Norwegian cross‐sectional data from the Children and Parents Visitation and Residence surveys conducted in 2002, 2004, 2012, and 2020 (N = 6342 separated parents; 3171 parental couples), this study analyzes interparental conflict and satisfaction with the residential arrangement. The analyses use multilevel models to compare shared‐residence, residential, and nonresidential parents and examine associations with both parents' post‐separation family statuses. Results Shared residence was associated with more favorable coparental quality, whereas own repartnering and former partners' new childbearing were associated with lower quality overall. Own repartnering was associated with less favorable coparental quality among shared‐residence and nonresidential fathers, but more favorable quality among shared‐residence and residential mothers. Former partners' repartnering mattered mainly among shared‐residence parents and showed the opposite gender pattern. Models combining both parents' repartnering statuses showed particularly favorable coparental quality among unpartnered shared‐residence fathers whose former partners had repartnered, but less favorable quality among comparable mothers. Conclusion Post‐separation coparental quality is shaped not only by residential arrangements but also by both parents' repartnering, emphasizing the importance of cross‐parent interdependencies.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70119",
+   "journal": "jmf",
+   "title": "U.S. Long‐Term Care Infrastructure and Parent‐Child Co‐Residence Among Unmarried Older Adults",
+   "authors": [
+    "Elise M Parrish"
+   ],
+   "date": "2026-09-21",
+   "doi": "10.1111/jomf.70119",
+   "url": "https://doi.org/10.1111/jomf.70119",
+   "abstract": "Objective This study examines how variation in the U.S. long‐term care infrastructure shapes the likelihood that unmarried disabled older adults co‐reside with an adult child. Background Older adults with functional limitations often rely on care from their adult children, and co‐residence is one way families organize that care. While individual‐ and family‐level determinants of care‐related co‐residence are well documented, the role of policies and market factors that shape access to paid long‐term care is underexplored. Methods Using a novel dataset that merges individual‐level data from the American Community Survey (2012–2019; N = 906,674) with state Medicaid data and county‐level nursing home and home health availability data, this study estimates fixed effects models to assess the relationship between long‐term care infrastructure and co‐residence. It also tests whether this relationship differs by socioeconomic status and simulates implications for socioeconomic inequalities in co‐residence. Results More abundant long‐term care infrastructure is associated with a lower likelihood of co‐residence, particularly among older adults with lower levels of education. Simulation results suggest that a 25% improvement in long‐term care infrastructure corresponds to a 12% decrease in socioeconomic inequalities in co‐residence. Conclusion Findings suggest that intergenerational living arrangements are responsive to policy and provider availability factors shaping access to paid long‐term care. Insufficient long‐term care infrastructure environments may enforce family obligations to co‐reside, especially among lower socioeconomic‐status families.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70100",
+   "journal": "jmf",
+   "title": "The Impact of Unconditional Cash on Parenting Behaviors Among 4‐Year‐Old Children From Families With Low Incomes in the US",
+   "authors": [
+    "Diana Flores",
+    "Shannon Egan-Dailey",
+    "Leah Awkward-Rich",
+    "Lisa A. Gennetian",
+    "Katherine Magnuson",
+    "Greg J. Duncan",
+    "Hirokazu Yoshikawa",
+    "Nathan A. Fox",
+    "Kimberly G. Noble"
+   ],
+   "date": "2026-08-21",
+   "doi": "10.1111/jomf.70100",
+   "url": "https://doi.org/10.1111/jomf.70100",
+   "abstract": "Objective This study examines the impacts of a monthly unconditional cash transfer on parenting behaviors among low‐income mothers of four‐year‐olds. Background Prior research has demonstrated that low income is negatively associated with the quality of parenting and the amount of time mothers spend engaging in enriching activities with their children. Yet, whether unconditional cash transfers to families with low incomes will improve these dimensions of parenting is unclear. Method Families in this study are participants in the Baby's First Years (BFY) study, an RCT in which mothers received either a monthly high‐cash gift ($333) or a monthly low‐cash gift ($20) for the first 76 months of their child's life. Analyses include intent‐to‐treat (ITT) estimates of the cash gift on pre‐registered parenting outcomes measured when the focal child was 4 years old, including observed quality of parent–child interactions during a video play task, maternal reports of child meal and sleep routines, time spent on mother–child activities, money spent on child‐specific goods ( = 886 mothers). Results Pre‐registered measures of parenting outcomes did not differ between mothers receiving the high‐cash gift and mothers receiving the low‐cash gift. Exploratory analyses showed that children of mothers who received the high‐cash gift were more likely to have regular sleep routines, to have spent more money on toys, and less money on electronics than children of mothers receiving the low‐cash gift. Conclusion A moderate, monthly unconditional cash transfer alone may be insufficient to make sustained and meaningful improvements in mothers' time spent in enriching activities, child‐specific expenditures, or in the quality of mother–child interactions with four‐year‐olds in families with low income.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70117",
+   "journal": "jmf",
+   "title": "Marital Satisfaction in China: A Longitudinal Study of Dyadic Dynamics and Rural–Urban Differences",
+   "authors": [
+    "Jeong Jin Yu",
+    "Xuyan Meng",
+    "Sun-A Lee"
+   ],
+   "date": "2026-08-21",
+   "doi": "10.1111/jomf.70117",
+   "url": "https://doi.org/10.1111/jomf.70117",
+   "abstract": "Objective This study examined longitudinal dyadic associations in marital satisfaction among Chinese couples and whether these associations differed between rural and urban couples. Background Longitudinal research using data from both spouses to distinguish stable between‐couple differences from within‐couple dynamics in marital satisfaction remains limited, particularly in non‐Western contexts. Method Analyses used four waves of data from the China Family Panel Studies collected between 2014 and 2022. The sample included 6915 married couples. At baseline, husbands averaged 49.0 years of age (SD = 13.14) and wives averaged 50.4 years of age (SD = 13.50). We estimated cross‐lagged panel models (CLPMs) and random intercept cross‐lagged panel models (RI‐CLPM, including multigroup models by rural–urban residence. Results RI‐CLPM results showed positive between‐couple concordance between husbands' and wives' marital satisfaction. Within‐couple partner associations were positive in the first interval but became more asymmetric in later intervals. CLPM results similarly showed time‐varying partner associations. Multigroup analyses indicated that dyadic marital satisfaction processes differed between rural and urban couples. Conclusion Marital satisfaction among Chinese couples reflects both stable couple‐level alignment and time‐varying within‐couple dynamics. The findings suggest that partner associations in marital satisfaction shift over time and are conditioned by rural–urban context.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261503543",
+   "journal": "asr",
+   "title": "Black Consciousness and the Politics of Racial Autonomy",
+   "authors": [
+    "Marcel Paret",
+    "Zachary Levenson"
+   ],
+   "date": "2026-12-09",
+   "doi": "10.1177/00031224261503543",
+   "url": "https://doi.org/10.1177/00031224261503543",
+   "abstract": "How can movements harness the catalytic power of racial identity without amplifying racial division? This article revisits South Africa’s Black Consciousness Movement, drawing on in-depth interviews with former Black Consciousness Movement activists and archival research. Emphasizing the dialectical relation between domination and resistance, we develop the concept of racial autonomy politics: a form of struggle that revolves around the production of new racial categories. Under apartheid, racial domination operated through fragmentation and dehumanization. In response, Black Consciousness Movement activists articulated an expansive conception of Blackness that unified the racially oppressed—those identified by the apartheid state as “native” or “Bantu,” “Asian” or “Indian,” and “Coloured”—while simultaneously rehumanizing participants. This approach diverges from both a narrow identity politics that reifies existing racial categories, and a race avoidance politics that organizes around nonracial categories. Advancing a third model, the Black Consciousness Movement shows that the autonomous production of novel racial categories can help movements address the lived experience of racial domination, while also building solidarity across racial groups.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261502253",
+   "journal": "asr",
+   "title": "Beyond Extrapolation: Addressing Lack of Common Support in Sociological Research",
+   "authors": [
+    "Katrin Auspurg",
+    "Josef Brüderl"
+   ],
+   "date": "2026-12-01",
+   "doi": "10.1177/00031224261502253",
+   "url": "https://doi.org/10.1177/00031224261502253",
+   "abstract": "A lack of common support can threaten the validity of empirical results. This occurs when the joint distributions of the covariates in one’s data exhibit sparse regions. Regression models use parametric assumptions to extrapolate over sparse data spaces. If the data-generating process does not align with these assumptions, the results of the regression analysis will be invalid. Without common support, empirical claims rely more on untested modeling assumptions than on observed data. Awareness of this problem is underdeveloped in sociological research. In this comment, we demonstrate how sociological research could benefit from explicitly addressing potential violations of common support. To illustrate, we reanalyze a recently published article in this journal. Sendroiu, Álvarez-Benjumea, and Winter (2025) report that survey respondents are less likely to engage in climate mitigation efforts when they believe that others are concerned about climate change. However, our reanalysis shows that their data lack common support. Their core estimates depend on linear extrapolation. When alternative estimation strategies that do not rely on extrapolation are applied, other results are obtained.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261501373",
+   "journal": "asr",
+   "title": "Entangled Expectations in Temporal Maps of Climate Change",
+   "authors": [
+    "Amalia Álvarez-Benjumea",
+    "Ioana Sendroiu"
+   ],
+   "date": "2026-12-01",
+   "doi": "10.1177/00031224261501373",
+   "url": "https://doi.org/10.1177/00031224261501373",
+   "abstract": "We agree with Auspurg and Brüderl’s (2026) recommendation that sociologists should pay more attention to the positivity assumption even outside of causal inference. Reassessing our original article, our main arguments nonetheless hold. Their comment ultimately speaks to an interpretation of an interaction, specifically concerning a sparsely populated corner of the data, which comes up in four sentences in our original article. Our reply instead considers, more broadly, the promise and difficulties involved in conceptualizing and modeling climate futurity.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261498245",
+   "journal": "asr",
+   "title": "“Sit Nice!”: Peer Culture, Teacher Capacity, and Joint Socialization Efforts in Preschool",
+   "authors": [
+    "Casey Stockstill"
+   ],
+   "date": "2026-11-21",
+   "doi": "10.1177/00031224261498245",
+   "url": "https://doi.org/10.1177/00031224261498245",
+   "abstract": "Preschools instill soft skills that are crucial to children’s life outcomes. As preschool access expands, research and policy often focus on improving teacher quality. This focus downplays how much teachers’ efforts may depend on children’s peers. Drawing on two years of ethnography, I highlight two important aspects of socialization: teachers’ capacity to deliver messages in the moment, and peers’ tendency to support those messages. I compare socialization processes at two race- and class-segregated preschools. Three interrelated classroom conditions—children’s enrollment, attendance, and challenging behaviors—mattered for socialization interactions. Teachers at both preschools pursued socialization goals of instilling safe and formal classroom behaviors. At the affluent, majority-White preschool, teachers had a greater capacity to coach children in the moment, and peers had a culture of supporting teacher messages. At the low-income, racially diverse preschool, children placed the authority to coach classroom behavior in their teachers, who were pressed for time. I argue that socialization agents jointly influence behavior. In segregated preschools, teachers may shape classroom behavior to unequal extents, preventing early learning settings from disrupting future inequalities.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261500693",
+   "journal": "asr",
+   "title": "Rising Wages and the Decline of Low-Wage Work",
+   "authors": [
+    "Clem Aeppli",
+    "Soohyun Roh",
+    "Nathan Wilmers"
+   ],
+   "date": "2026-11-19",
+   "doi": "10.1177/00031224261500693",
+   "url": "https://doi.org/10.1177/00031224261500693",
+   "abstract": "From 2014 to 2024, the share of U.S. hourly workers paid below $15 in real terms fell by two-thirds, from 38 percent to 13 percent. Why? We first distinguish the entry and exit of employers—wherein high-paying employers have supplanted low-paying ones—from organizational changes among incumbent employers. Organizational changes can be imposed on employers by external constraints, like labor market tightness, or emerge from the pursuit of new opportunities. Using panel data drawn from administrative records and job reviews, we bring this framework to bear on the recent wage gains at the bottom of the labor market. Contrary to predictions of creative destruction, we can trace only a small amount of these wage gains to the disappearance of low-wage organizations. Instead, the main driver of rising pay was low- and middle-paying incumbent employers of low-wage occupations increasing pay. These gains in low-wage occupations were associated with tightening labor markets and increased minimum wages. But over and above these external constraints, employers also pursued new opportunities for reorganizing work in low-skill jobs. Notwithstanding organizational inertia, major gains for workers’ pay can come from changes in existing workplaces.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261489725",
+   "journal": "asr",
+   "title": "Who Benefits from Citizenship? Varying Effects of Naturalization Decisions in the Early-Twentieth-Century United States",
+   "authors": [
+    "Peter Catron",
+    "Nathan Isaac Hoffmann",
+    "Mingze Li"
+   ],
+   "date": "2026-10-30",
+   "doi": "10.1177/00031224261489725",
+   "url": "https://doi.org/10.1177/00031224261489725",
+   "abstract": "Citizenship acquisition is widely viewed as a mechanism for improving economic outcomes, yet little is known about whether its benefits are distributed evenly. This article examines the varied returns to naturalization in the early-twentieth-century United States, assessing whether naturalization uniformly benefits all immigrants or is especially impactful for those already positioned to profit. Using naturalization records from New York City’s Southern District in the early 1900s, we construct a novel historical dataset for 1,947 immigrants who declared their intent to naturalize. By linking these records to U.S. census data from 1920, 1930, and 1940, we are able to observe immigrants’ characteristics at the point when they make naturalization decisions and to track their outcomes over time. Our findings reveal that immigrants who completed the naturalization process attained significantly higher occupational status than those who initiated but did not complete naturalization. In addition, citizenship is most transformative for those facing the greatest disadvantages. Additional analyses corroborate these findings in linked full-count census data for the entire United States. Citizenship confers occupational advantages not only through formal rights but as a resource that enables claims-making in the labor market, with greater returns to less advantaged immigrants.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261489790",
+   "journal": "asr",
+   "title": "Incentivizing Equality? How Work-Family Policies Affect Parenthood Penalties in 27 Countries",
+   "authors": [
+    "Allison Dunatchik",
+    "Pilar Goñalons-Pons"
+   ],
+   "date": "2026-10-26",
+   "doi": "10.1177/00031224261489790",
+   "url": "https://doi.org/10.1177/00031224261489790",
+   "abstract": "Work-family policies are theorized to shape the division of paid labor after parenthood, but recent studies have cast doubt on their importance. Leveraging harmonized longitudinal data spanning 27 countries and an analytic focus on couples and couple dynamics, our study shows that work-family policies do shape how divisions of paid labor change with parenthood, and that they also moderate the importance of couples’ relative resources as a determinant of the division of labor. We find that moderate-length paid maternal leave and greater childcare availability reduce parenthood penalties in couples’ division of paid work time, while prolonged leave exacerbates penalties. Furthermore, by focusing on couples, we provide novel evidence that partners’ relative resources do not operate uniformly across work-family policy contexts, showing that policies can incentivize couples to divide paid work in ways their relative resource profiles would not otherwise predict. We find that moderate-length paid leave and greater childcare availability encourage egalitarianism among male-breadwinner couples, although extended leave encourages greater gender traditionalism among female-breadwinner couples. These findings reveal that classic theories of household specialization and bargaining are not universal, and highlight the need for greater theoretical attention to how country- and couple-level forces interact to shape gender inequality.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261486015",
+   "journal": "asr",
+   "title": "Simply a Sign of the Season? Christmas Trees as Cultural Ciphers in Local Government Management of Diversity",
+   "authors": [
+    "Gary J. Adler",
+    "Damon Mayrl",
+    "Eric Plutzer",
+    "Jonathan S. Coley",
+    "Rebecca Sager",
+    "Elise Wolff"
+   ],
+   "date": "2026-10-26",
+   "doi": "10.1177/00031224261486015",
+   "url": "https://doi.org/10.1177/00031224261486015",
+   "abstract": "How do local governments symbolically manage the diversity of their residents? Drawing from an original representative sample of local government officials, we use a novel survey experiment with open-ended survey responses to examine preferences for cultural objects that symbolically manage religious diversity, an axis of difference that is increasingly salient to social conflict. Our experiment randomly varies the content of holiday displays on government property to measure diversity management strategies. Results show that government officials prefer the assimilationist strategy of a Christmas tree—by itself—over multiculturalist and exclusivist strategies, which both include sectarian religious content. Officials also evaluate Christmas trees as the content least likely to signal government endorsement of religion, compared to other holiday displays. We argue that these patterns can be explained by conceiving of a Christmas tree as a cultural cipher, a well-known cultural object that affords a range of meanings and resonates across social identities as innocuous. We argue that cultural ciphers are useful for an assimilationist approach to managing diversity because their ambiguity allows them to act as a vehicle of symbolic inclusion while also sustaining the meanings of majority groups. We also consider how cultural ciphers may lose their power for civic solidarity.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261495117",
+   "journal": "asr",
+   "title": "What Do “Most People” Believe? Race, Gender, and the Generalized Other",
+   "authors": [
+    "Natasha Yurk Quadlin",
+    "Trenton D. Mize",
+    "Long Doan",
+    "Bianca N. Manago"
+   ],
+   "date": "2026-10-24",
+   "doi": "10.1177/00031224261495117",
+   "url": "https://doi.org/10.1177/00031224261495117",
+   "abstract": "When people form beliefs in social life, they often calibrate their own thinking against what they anticipate “most people” think. Although prior research demonstrates the importance of these inferences, scholars have yet to examine who is best proxied by “most people.” Given persistent inequalities in U.S. society that advantage White men, as well as theories of cultural hegemony, we hypothesize that “most people’s” imagined beliefs are closely proxied by those of White men. We test these ideas using an original survey experiment conducted with a nationally representative sample of U.S. adults (N = 2,089) in which we adapt 64 core items from the General Social Survey. Respondents were randomly assigned to answer these questions either from the perspective of most people, or from the perspective of designated race-gender groups. Contrary to our hypothesis, we find strong and consistent evidence that White men are not seen as standard-bearers for most social issues. Instead, perceptions of what most people believe are highly aligned with the imagined beliefs of White women. Importantly, this pattern emerges not because White women are seen as influential, but because White women are perceived as less extreme than other groups. We also observe variation across respondents, such that respondents tend to center their own race-gender group in conceptualizing most people’s beliefs (with White women typically close behind).",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261480143",
+   "journal": "asr",
+   "title": "The Production of Inequality in High-Risk Pregnancy",
+   "authors": [
+    "Anna Claire Church"
+   ],
+   "date": "2026-10-01",
+   "doi": "10.1177/00031224261480143",
+   "url": "https://doi.org/10.1177/00031224261480143",
+   "abstract": "How do socioeconomically advantaged individuals maintain their health advantage? Prior work shows how high socioeconomic status (SES) individuals secure advantages in areas such as housing or the labor market and provides longstanding evidence of health inequalities across SES. However, we have a more limited understanding of the mechanisms behind how high-SES individuals leverage structural advantage to improve their own health. This article draws on in-depth interviews with people diagnosed with gestational diabetes mellitus (GDM), a high-risk pregnancy condition that requires an intensive treatment regimen over a short timeframe, to reveal how socioeconomic advantage translates into health advantage. Socioeconomic advantage creates inequalities in health through multiple pathways, including excess financial resources that can be used to acquire health-relevant resources and access to flexible time to dedicate toward strict GDM management. Socioeconomically advantaged participants can thus respond to a diagnosis with GDM more quickly and efficiently than can disadvantaged participants. The divergent approaches to managing GDM that I uncover support advantaged individuals’ hyper-compliance with treatment guidelines, what I call going “above and beyond,” that translate into qualitatively different interactions with healthcare professionals than those of low-SES individuals, compounding structural (dis)advantage. Explicating the mechanisms through which high-SES individuals maintain health advantage identifies new directions for studying the production of inequality.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261475572",
+   "journal": "asr",
+   "title": "Connective Resource Mobilization: A Relational Approach to Movement Continuity in Transnational Activism",
+   "authors": [
+    "Pamela P. Tsui"
+   ],
+   "date": "2026-09-24",
+   "doi": "10.1177/00031224261475572",
+   "url": "https://doi.org/10.1177/00031224261475572",
+   "abstract": "Social movement studies have long centered social movement organizations (SMOs) as the primary vehicles of mobilization. Yet contemporary movements are increasingly decentralized and digitally mediated, challenging SMO-centric frameworks such as resource mobilization theory (RMT). As contention becomes more individualized and non-conventional, organization- and event-centered approaches struggle to explain how movements persist, evolve, or dissolve under shifting conditions. Drawing on RMT and economic sociology, this article advances a relational resource mobilization framework through four propositions: resource mobilization (1) is historically contingent; (2) translates into tactics differently across organizational configurations; (3) is relational; and (4) provides an analytic for examining movement continuity across time and space. Within this framework, I introduce the model of connective resource mobilization to theorize how digitally mediated movements generate strategic capacity through personalized earmarking practices across borders and phases of contention. Based on 179 interviews and observation at 187 events in Hong Kong and Canada, I trace how the Hong Kong Pro-Democracy Movement evolved from its 2019 protest peak through its subsequent downturn across domestic and diasporic contexts. The analysis demonstrates how a relational approach to resource mobilization can illuminate divergent trajectories of movement continuity across historical, geographic, political, and socio-technological contexts.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261475238",
+   "journal": "asr",
+   "title": "Organizational Consolidation: How Organizations Reflect or Refract Societal Hierarchies",
+   "authors": [
+    "Brent Hoagland",
+    "Hana R. Shepherd"
+   ],
+   "date": "2026-09-17",
+   "doi": "10.1177/00031224261475238",
+   "url": "https://doi.org/10.1177/00031224261475238",
+   "abstract": "To understand how organizations distribute resources, we need to understand how they come to evaluate their members as worthy. This article introduces “organizational consolidation”: the degree to which ascriptive statuses—race, gender, class—align with the context-specific criteria that actors use when evaluating one another. Building on relational inequality theory and inhabited institutionalism, we argue that organizational consolidation shapes which attributes stand out, how actors categorize one another, and how combinations of attributes yield recognition or marginalization. When consolidation is high, local meaning-making is more likely to reproduce patterns of recognition that track ascriptive statuses; when it is low, alternative patterns become possible. We develop a concept-methods package that turns this framework into a roadmap for observing local patterns of recognition: association rule mining, latent class analysis, and partial order set modeling. We illustrate the value of these tools in a small, racially diverse U.S. high school where consolidation is low: teachers evaluate students through combinations of race, gender, and organizationally relevant characteristics, rather than any single attribute. By formalizing organizational consolidation as a measurable structural condition, we provide a diagnostic for comparing how organizations reflect or refract broader social hierarchies—shifting focus to how and under what organizational conditions inequality takes the specific forms it does.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261476317",
+   "journal": "asr",
+   "title": "Strategic Inversion: How Refugees Reconfigure Everyday Resistance under Benevolent Oppression",
+   "authors": [
+    "Rekha Krishnan",
+    "Aloysius Marcus Newenham-Kahindi",
+    "Rajiv Krishnan Kozhikode"
+   ],
+   "date": "2026-09-15",
+   "doi": "10.1177/00031224261476317",
+   "url": "https://doi.org/10.1177/00031224261476317",
+   "abstract": "What does everyday resistance look like among dominated populations experiencing paternalistic care rather than extraction? Research on everyday resistance emerged from contexts where power extracts surplus from the oppressed. In this scholarship, the backstage is a space where the dominated cultivate hidden transcripts to cope with oppression, while the frontstage, where performances are enacted to those in power, is primary. Inversions of this order, when they occur, are momentary. Using ethnographic fieldwork in two Tanzanian refugee camps, we show that under benevolent oppression-control justified by paternalistic care rather than extraction-dominated populations respond through \"strategic inversion\": a reordering of dramaturgical space where the backstage is primary and the frontstage remains tactical. Refugees moved the center of social life backstage, into a thriving underground economy, and kept up frontstage displays of helplessness to shield it. Within this alternative social order, competition and cooperation operated as two routes to heshima (dignity/deference). Competition resisted the uniformity of the refugee label, and cooperation rejected the helplessness it presumed. Refugees sustained this inversion through compliance flooding, rule-following performances so dense that officials could not tell forbidden from permitted activity; embedded enforcement, as guards became accomplices in maintaining the clandestine economy they policed; and collective coordination, where communities maintained alert systems and consistent performances to shield backstage activities. Our analysis extends research on everyday resistance by demonstrating that under benevolent oppression, subordinates actively build and experience empowerment, rather than merely imagining alternative moral orders or experiencing them briefly in bounded rituals.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261464586",
+   "journal": "asr",
+   "title": "How Norms Depend on the Presence and Status of Observers: The Relational Contingency of Everyday Behaviors in 90 Societies",
+   "authors": [
+    "Brent Simpson",
+    "Kimmo Eriksson",
+    "Irina Vartanova",
+    "Pontus Strimling",
+    "Jully Paola Merchán Tamayo",
+    "Khalid Ahmed Abdi",
+    "Neta Ad",
+    "Alisher Aldashev",
+    "Habib Mohammad Ali",
+    "Maurizio Alì",
+    "Khatai Aliyev",
+    "Yasser Mohammed Hamid Alrefaee",
+    "Alberth Alvarado",
+    "Per Andersson",
+    "Giulia Andrighetto",
+    "Gizem Arıkan",
+    "John Jamir Benzon R. Aruta",
+    "Lutete Christian Ayikwa",
+    "Jonatan Baños-Chaparro",
+    "Davide Barrera",
+    "Birzhan Batkeyev",
+    "Azma Batool",
+    "Elizaveta B. Berezina",
+    "Stéphanie Ngandu Bimina",
+    "Marie Björnstjerna",
+    "Sheyla Blumen",
+    "Paweł Boski",
+    "Eva Boštjančič",
+    "Yap Boum",
+    "Marie Briguglio",
+    "Huyen Thi Thu Bui",
+    "Tomás Caycho-Rodríguez",
+    "Yanyan Chen",
+    "Manase Kudzai Chiweshe",
+    "HoonSeok Choi",
+    "Carlos César Contreras‐Ibáñez",
+    "Dinka Čorkalo",
+    "Christian Enrique Cruz Torres",
+    "Andrea Czakó",
+    "Piyanjali de Zoysa",
+    "Zsolt Demetrovics",
+    "Bojana M. Dinić",
+    "Saša Drače",
+    "Rita W. El‐Haddad",
+    "Jan Benjamin Engelmann",
+    "Ignacio Escudero Pérez",
+    "Hyun Euh",
+    "Xia Fang",
+    "Celine Frank",
+    "Esteban Freidín",
+    "Márta Fülöp",
+    "Vladimer Lado Gamsakhurdia",
+    "M. Jimenez",
+    "Ragna B. Garðarsdóttir",
+    "Alin Gavreliuc",
+    "Colin Mathew Hugues D. Gill",
+    "Biljana Gjoneska",
+    "Andreas Glöckner",
+    "Sylvie Graf",
+    "Ani K. Grigoryan",
+    "Katarzyna Growiec",
+    "Brian W. Haas",
+    "Geoffrey Haddock",
+    "Stavros P. Hadjisolomou",
+    "Nina Hadžiahmetović",
+    "Mohammad Ali",
+    "Eemeli J. Hakoköngäs",
+    "Peter Haľama",
+    "Given Hapunda",
+    "Andree Hartanto",
+    "Mahsa Hazrati",
+    "Boris Christian Herbas Torrico",
+    "Szilárd Holka",
+    "Martina Hřebíčková",
+    "John A. Hunter",
+    "Moudachirou Ibikounlé",
+    "Dzintra Iliško",
+    "Harpa Lind Jónsdóttir",
+    "Zivile Kaminskiene",
+    "Hansika Kapoor",
+    "Iva Kapović",
+    "Gassemi Karim",
+    "Kerry Kawakami",
+    "Narine Khachatryan",
+    "Julian B. Kirschner",
+    "Jonah Kiruja",
+    "Toko Kiyonari",
+    "Michal Kohút",
+    "Shazia Kousar",
+    "Besnik A. Krasniqi",
+    "Miguel Landa–Blanco",
+    "Barbara Landon",
+    "Žan Lep",
+    "Lisa Michelle Leslie",
+    "Yang Li",
+    "Kadi Liik",
+    "Ming‐Jen Lin",
+    "Marlon Elías Lobos-Rivera",
+    "Wilson López‐López",
+    "Edona Maloku"
+   ],
+   "date": "2026-08-27",
+   "doi": "10.1177/00031224261464586",
+   "url": "https://doi.org/10.1177/00031224261464586",
+   "abstract": "Norms are fundamental to social life, but basic questions about how they are affected by social context remain. Specifically, how do normative constraints depend on the presence and status of observers, and how do such relational contingencies vary across cultures? Using data from more than 25,000 individuals across 90 societies, we test several hypotheses linking normative constraints on everyday behaviors (like arguing, laughing, cursing, kissing, and crying), to the presence and status of observers. We find that behaviors widely viewed as appropriate in private become more constrained in the presence of others (an observer effect), and even more so when those others are higher in status (a status effect). Both observer and status effects are culturally universal, but the observer effect shows more variation across cultures. In particular, we find that observer effects are larger in societies that emphasize individualizing moral foundations, that is, avoiding harm and unfairness to others, because these societies are more permissive of actions when others are not around. The relative stability of status effects across cultural contexts suggests a universal tendency to defer in social hierarchies. These findings shed light on the relational contingency of everyday norms and underscore the role of such norms in the maintenance of social order and reproduction of inequality.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261509311",
+   "journal": "jhsb",
+   "title": "Invisible Costs: Financial Inequalities and Premedical Student Approaches to Paid Employment",
+   "authors": [
+    "Philip Barrison",
+    "Alexandra H. Vinson"
+   ],
+   "date": "2026-12-14",
+   "doi": "10.1177/00221465261509311",
+   "url": "https://doi.org/10.1177/00221465261509311",
+   "abstract": "Although regarded colloquially as a route to upward social mobility, numerous sociological investigations reveal that educational institutions contribute to the reproduction of class status-and pathways to medical training are no exception. This article extends research on horizontal stratification processes by examining how college employment experiences shape students' preparation for medical school application and their ultimate admissions outcomes. Drawing on life history interviews with 43 premedical students from the United States, we characterize two approaches to paid employment, self-cultivation and financial sustainability, demonstrating the implications of family economic capital for job type, hours worked, and orientation to work. Focusing on students who were ultimately admitted to medical school, we also show that applicants with greater access to family economic capital are admitted to more highly ranked medical schools. Our findings contribute to recent efforts in medical sociology to understand medical career trajectories by characterizing how social inequalities shape pathways into medicine.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261509395",
+   "journal": "jhsb",
+   "title": "The Association between Educational Attainment and Adult Cognition: The Roles of Academic Experiences, Occupational Characteristics, and Midlife Health",
+   "authors": [
+    "John Robert Warren",
+    "Fabio Bolz",
+    "Eric Grodsky",
+    "Chandra L. Muller",
+    "Koit Hung",
+    "Adam M. Brickman",
+    "Jennifer Jaie Manly"
+   ],
+   "date": "2026-12-14",
+   "doi": "10.1177/00221465261509395",
+   "url": "https://doi.org/10.1177/00221465261509395",
+   "abstract": "Adults' cognitive test performance is associated with their highest level of schooling completed. Previous research has hypothesized that (a) the attributes of paid work and (b) various health conditions mediate effects of educational attainment on adults' cognitive test performance. A different hypothesis is that the association between degree attainment and adults' cognitive test performance is confounded by factors observable prior to degree attainment. We evaluate these hypotheses using data from 13,980 members of the High School and Beyond cohort study. Conditional associations between most dimensions of education and cognitive test performance at ≈60 are not accounted for by attributes of people's occupations or health. Among Americans in this cohort, the association between degree attainment and cognitive test performance at age ≈60 is primarily driven by early life socioeconomic resources, the social and academic attributes of schools, and adolescent school performance.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261499966",
+   "journal": "jhsb",
+   "title": "Gender Expression and Its Relationship to Health in Older Adulthood",
+   "authors": [
+    "Michelle Marie Johns",
+    "Christopher Hansen",
+    "Robert Dembo",
+    "Stuart Michaels",
+    "Casey D Xavier Hall"
+   ],
+   "date": "2026-11-20",
+   "doi": "10.1177/00221465261499966",
+   "url": "https://doi.org/10.1177/00221465261499966",
+   "abstract": "Gender expression's relationship to health in older adulthood remains underexplored despite strong evidence of its connection to health in adolescents and young adults. To address this gap, we measured gender expression (i.e., masculinity and femininity, self- and reflected appraisal) in a nationally representative survey of U.S. older adults (Foresight 50+ Omnibus Survey, N = 1,018) to (1) assess variation in gender expression among older adults and (2) evaluate relationships between gender nonconformity and common indicators of health (i.e., Self-Rated Physical Health, Patient Health Questionnaire-2). Over half of males and females reported some degree of nonconforming gender expression, and that nonconformity, specifically, lower masculinity in males and higher masculinity in females, was associated with fair/poor physical health status and depressive disorder. Results of this study point to the utility of assessing gender expression among older adults as an important and meaningful form of diversity with implications for health and well-being.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261497696",
+   "journal": "jhsb",
+   "title": "How Health Behaviors Combine to Produce Stigma: A Health Lifestyle Perspective on Social Judgments",
+   "authors": [
+    "Bing Han"
+   ],
+   "date": "2026-11-08",
+   "doi": "10.1177/00221465261497696",
+   "url": "https://doi.org/10.1177/00221465261497696",
+   "abstract": "Health behaviors often co-occur within individuals, yet research on health stigma typically evaluates behaviors in isolation. I reconceptualize stigma as a configurational process, asking whether social penalties accumulate additively or follow a patterned logic when behaviors co-occur. Using a large factorial experiment (N = 1,792; 10,744 vignette evaluations), I measure stigma through stereotypes (warmth and competence), devaluation, and social distance. Results indicate that stigma increases as stigmatized behaviors accumulate but not indefinitely. Once a profile includes strongly disapproved behaviors, additional negative behaviors add relatively little to judgments of competence, devaluation, and social distance. Analyses of health lifestyle ideal types reveal a clear moral hierarchy: Health-conscious lifestyles receive the most favorable evaluations, mixed profiles fall in between, and substance-oriented or consistently health-compromising lifestyles are most stigmatized. Together, these findings show that people evaluate behavioral constellations as coherent lifestyles, producing consequential stigma around recognizable patterns of \"healthy\" and \"unhealthy\" living.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261492703",
+   "journal": "jhsb",
+   "title": "Toward Caregiver Flourishing: A Framework for Sustainable Capacity in Dementia Care",
+   "authors": [
+    "Cameron Beckett"
+   ],
+   "date": "2026-10-25",
+   "doi": "10.1177/00221465261492703",
+   "url": "https://doi.org/10.1177/00221465261492703",
+   "abstract": "Burden frameworks document what dementia caregiving extracts but offer limited vocabulary for how care holds together over time. This article develops flourishing, sustainable capacity under conditions, as a complementary framework. Drawing on 20 in-depth interviews with family caregivers in Emilia-Romagna, Italy, and the rural Midwest United States alongside 12 months of fieldwork, I describe four domains where caregivers performed ongoing work: connection (mobilizing actionable support), mastery (building routines and lay expertise), identity (preserving selfhood beyond care), and meaning (locating difficulty within purpose). The comparative design examines whether these domains appear across differently organized contexts; they appeared in both, although each took form according to local logics of obligation and selfhood. Caregivers sometimes reported profound strain while demonstrating expertise that had sustained care over years-a pattern suggesting burden and capability may operate as distinct dimensions. The framework offers vocabulary for describing not only what caregiving costs but also what caregivers build.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261491302",
+   "journal": "jhsb",
+   "title": "Immigrants’ Increasing Depression Disadvantage in Older Ages: Patterns and Mechanisms",
+   "authors": [
+    "Hui Zheng",
+    "Wei‐hsin Yu"
+   ],
+   "date": "2026-10-08",
+   "doi": "10.1177/00221465261491302",
+   "url": "https://doi.org/10.1177/00221465261491302",
+   "abstract": "Despite evidence of immigrants' mental health advantage over natives, it remains unclear how this advantage evolves over the life course and what mechanisms underlie it. Using 28 years of longitudinal data from the Health and Retirement Study (1992-2020), this study shows that immigrants report lower levels of depression than natives in their 50s; however, this advantage declines with age and reverses around the mid-60s, when immigrants exhibit higher levels of depression. The pattern holds across ethnoracial and gender groups. Analyses of premigration and postmigration factors suggest that childhood environments-such as trauma, family structure, parental warmth, and financial conditions-play little role. Instead, vulnerability to joblessness and financial insecurity, discrimination, reduced social support, and neighborhood alienation account for about 80% of immigrants' steeper increase in depression. Notably, the erosion of immigrants' mental health advantage appears unrelated to their declining physical health advantage, indicating distinct mechanisms behind these trajectories.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261487099",
+   "journal": "jhsb",
+   "title": "Criminalizing Pregnancy Loss: The Porous Boundary between Health Care and Law Enforcement",
+   "authors": [
+    "Kendra J. Hutchens",
+    "Wendy A. Bach",
+    "Fikayo Walter-Johnson",
+    "Imaan Khasru",
+    "Michele Ko",
+    "Madalyn K. Wasilczuk"
+   ],
+   "date": "2026-09-25",
+   "doi": "10.1177/00221465261487099",
+   "url": "https://doi.org/10.1177/00221465261487099",
+   "abstract": "A rich literature explores connections between the criminal-legal and health care systems, yet little is known about how law enforcement gathers information in medical settings or how these practices shape criminal-legal outcomes for patients. We address these gaps through a thematic analysis of criminal court files from 31 cases involving pregnancy loss from 2022 to 2024. Our analysis identifies three overlapping, informal \"gates\" through which information moves from health care settings to investigators: (1) investigatory initiations by health care workers, (2) disclosures of protected health information, and (3) law enforcement's physical access to patients in clinical spaces. These data reveal a porous boundary between the health care and the criminal-legal systems that reflects the deep entwinement of state power, medical practice, and social control in reproductive health care. In identifying these gates, our findings indicate that formal criminalization in cases involving pregnancy loss frequently depends on informal information sharing across institutional boundaries.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261478082",
+   "journal": "jhsb",
+   "title": "The Longitudinal Association between Gendered Racism and Disease Activity among Black Women Living with Lupus",
+   "authors": [
+    "Christy L. Erving",
+    "Rachel Parker",
+    "Khadijah E. Abdallah",
+    "Francisco Rios Casas",
+    "Jordan E. Parker",
+    "Jerik Leung",
+    "Raphiel Murden",
+    "Shivika Udaipuria",
+    "Nicole D. Fields",
+    "Zachary T. Martin",
+    "Lori S. Hoggard",
+    "Jelaina R. Shipman-Lacewell",
+    "Bianca Booker",
+    "LaKeia Culler",
+    "Seegar Swanson",
+    "Gaobin Bao",
+    "Jordan S. Wilson",
+    "Charmayne Marie Dunlop-Thomas",
+    "Reneé H. Moore",
+    "Viola Vaccarino",
+    "SSam Lim",
+    "Tené T. Lewis"
+   ],
+   "date": "2026-09-06",
+   "doi": "10.1177/00221465261478082",
+   "url": "https://doi.org/10.1177/00221465261478082",
+   "abstract": "Gendered racism, rooted in the interlocking injustices of racism and sexism, is a contributor to poor mental health; its association with physical health outcomes, however, is not well understood. This study investigates whether gendered racism is associated with disease activity among Black women living with systemic lupus erythematosus (SLE). Data are from the Vascular Aging, Inflammation, and Stress in African American Women's Health Research Study (VISTA; 2017-2023). Analyses were restricted to Black women with SLE (N = 201). Results revealed more frequent gendered racism experiences were associated with greater disease activity; this association was attenuated yet remained significant after adjustment for depressive symptoms. Gendered racism experiences linked to Assumptions of Beauty and Sexual Objectification were most consistently associated with disease activity. Study results underscore the importance of examining intersectional injustice (e.g., gendered racism) as a social determinant of health.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261470771",
+   "journal": "jhsb",
+   "title": "Clinical Advocacy: How Physicians Fight Back against Bureaucratic and Financial Pressures",
+   "authors": [
+    "Alexandra E. Brewer",
+    "Stefan Timmermans"
+   ],
+   "date": "2026-08-27",
+   "doi": "10.1177/00221465261470771",
+   "url": "https://doi.org/10.1177/00221465261470771",
+   "abstract": "The commercialization and corporatization of U.S. health care have intensified bureaucratic and economic constraints on clinical decision-making. Drawing on data from a 21-month ethnography of hospital-based clinicians, we introduce clinical advocacy as the often invisible work clinicians undertake to secure care that they judge medically appropriate when third parties external to the patient-provider relationship restrict medical practice. We identify four recurrent strategies of clinical advocacy: directly appealing to decision makers, altering medical records, manipulating hospital stays, and changing medical treatment. While these tactics can unlock lifesaving medical resources, they also come with negative consequences for patients in terms of medical risks and widening inequalities; for providers in terms of administrative burden, burnout, stress, and interprofessional conflict; and for the health care system in terms of inefficiencies and waste. We argue that clinical advocacy reflects a shift in institutional arrangements in which physicians increasingly function as frontline safeguards against third-party profit maximization.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261467884",
+   "journal": "jhsb",
+   "title": "They Not Like Us: A Story about Racioethnicity and Psychological Well-Being",
+   "authors": [
+    "Pamela Braboy Jackson"
+   ],
+   "date": "2026-08-24",
+   "doi": "10.1177/00221465261467884",
+   "url": "https://doi.org/10.1177/00221465261467884",
+   "abstract": "There is a broader tendency to understand research on minority mental health using a \"they\" versus \"us\" historical backdrop. Across time, the \"minority paradox\" emerged as a contemporary example of the way othering has positioned research to better understand why minorities have the same or better mental health rather than why non-Latino whites have poor mental health. I examined the association between racioethnicity and the lifetime prevalence of mental disorder using data from the Collaborative Psychiatric Epidemiology Studies (N = 19,840). Most racioethnic minorities had lower prevalence of mood, anxiety, and substance use disorder than non-Latino whites, a pattern consistent with decades of past and contemporary research. I argue a more appropriate label of these research findings would be a \"white mental disorder paradox\" rather than a minority paradox and provide recommendations for future research that could help explain poor mental health reported by non-Latino whites and adults of Puerto Rican descent.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00221465261475141",
+   "journal": "jhsb",
+   "title": "Abortion Policy as Structural Sexism: An Analysis of Shame-Inducing Counseling Laws and Birth Outcomes",
+   "authors": [
+    "Zoë Bergman",
+    "Patricia Homan",
+    "Jessica N. Sanders",
+    "Bethany G. Everett"
+   ],
+   "date": "2026-08-24",
+   "doi": "10.1177/00221465261475141",
+   "url": "https://doi.org/10.1177/00221465261475141",
+   "abstract": "Both pre- and post-Dobbs research has found that policies restricting abortion access are associated with an increased risk of adverse maternal and fetal outcomes. Previous research demonstrates stigma within reproductive health as a fundamental cause of health inequalities. In this study, we differentiate between state-level policies that restrict access to care compared to policies that foster uncertainty, stigmatize, or induce shame among abortion seekers through mandated counseling. Using data from the Pregnancy Risk Assessment Monitoring System survey (2011-2019), we estimate general linear models (N = 307,692) showing that for each additional shame-inducing abortion policy in a state's mandated counseling laws, birthing people were 3% more likely to have a preterm birth (risk ratio [RR] = 1.03; p < 0.01) and to give birth to a low-birth-weight baby (RR = 1.03; p < 0.001). We argue that the association between shame-inducing policy measures and adverse birth outcomes reflects an understudied feature of structural sexism that shapes reproductive health outcomes.",
+   "ko_title": null,
+   "ko_abstract": null,
+   "first_seen": "2026-12-19"
+  }
+ ]
+}
