@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:41:38+00:00",
+ "updated": "2026-12-21T00:06:47+00:00",
  "journals": [
   {
    "key": "demography",
@@ -310,6 +310,27 @@
    "ko_title": "시민권 및 이민자 장수: 미국 인구조사와 연계된 사회보장국 사망 기록의 증거",
    "ko_abstract": "우리는 시민권과 장수를 연구하기 위해 1920~1940년 전체 미국 인구 조사를 사망 기록과 연결합니다. 1930년까지 시민이었던 이민자 남성은 첫 번째 서류가 없는 이민자보다 7.6개월 더 오래 살았습니다. 1920년에는 아버지가 시민권자인 아들이 비시민권자의 아들보다 4.1개월 더 오래 살았습니다. 조기 귀화는 두 세대 모두에서 더 큰 장수 이득과 ​​관련이 있습니다. 아버지의 SES와 아들의 초기 성인 SES를 조정하면 아버지의 시민권 효과가 감소합니다.",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70150",
+   "journal": "jmf",
+   "title": "The Role of Family Estrangement in Physical and Mental Healthcare Utilization for Sexual and Gender Minority Adults in the United States",
+   "authors": [
+    "Liv N. Calhoun",
+    "LeeAnn C. Swager",
+    "Ashley D. Boros",
+    "Aimee E. Miley",
+    "Allen B. Mallory",
+    "Autumn M. Bermea",
+    "Corinne Reczek"
+   ],
+   "date": "2026-12-19",
+   "doi": "10.1111/jomf.70150",
+   "url": "https://doi.org/10.1111/jomf.70150",
+   "abstract": "Objective To explore whether family estrangement is associated with physical and mental healthcare utilization among a national sample of sexual and gender minority (SGM) adults. Background SGM people experience healthcare disparities and are subjected to minority stress, which increases their vulnerability to unmet healthcare needs. Although SGM youth have lower healthcare utilization when they experience family estrangement, this relationship remains poorly understood among SGM adults. Methods This brief report utilized data from the Diversity of LGBTQ+ Experiences study, a national sample of SGM adults (N = 2740) across the United States. Multinomial regressions examine the relationship between family estrangement and mental and/or physical healthcare utilization. Results Approximately 35% (n = 999) of respondents were estranged from at least one family member, and 15% were estranged from at least two. Findings indicated that SGM adults with higher levels of family estrangement were more likely to engage in both mental and physical healthcare utilization. Conclusion In this sample of SGM adults, family estrangement was associated with more healthcare utilization. Future directions for this area of research should focus on generating new hypotheses, based on the presented results, that can be tested further among US SGM adults.",
+   "ko_title": "미국의 성 및 성 소수자 성인을 위한 신체 및 정신 건강 관리 활용에서 가족 소외의 역할",
+   "ko_abstract": "목표 성적 소수자(SGM) 성인의 국가 표본 중 가족 소원이 신체적, 정신적 건강 관리 활용과 연관되어 있는지 여부를 조사합니다. 배경 SGM 사람들은 의료 격차를 경험하고 소수 스트레스에 노출되어 충족되지 않은 의료 요구에 대한 취약성이 증가합니다. SGM 청소년은 가족 소외를 경험할 때 의료 이용률이 낮지 만 SGM 성인 사이에서는 이러한 관계가 잘 이해되지 않습니다. 방법 이 간략한 보고서는 미국 전역의 SGM 성인(N = 2740)을 대상으로 한 전국 표본인 LGBTQ+ 경험의 다양성 연구의 데이터를 활용했습니다. 다항 회귀 분석은 가족 소외와 정신적 및/또는 신체적 의료 이용 사이의 관계를 조사합니다. 결과 응답자의 약 35%(n = 999)는 적어도 한 명의 가족 구성원과 멀어졌고, 15%는 적어도 두 명의 가족 구성원과 멀어졌습니다. 연구 결과에 따르면 가족 소외 수준이 높은 SGM 성인은 정신적, 육체적 건강 관리에 모두 참여할 가능성이 더 높았습니다. 결론 이 SGM 성인 표본에서 가족 소원은 의료 이용률 증가와 관련이 있었습니다. 이 연구 분야의 향후 방향은 제시된 결과를 기반으로 미국 SGM 성인을 대상으로 추가 테스트할 수 있는 새로운 가설을 생성하는 데 초점을 맞춰야 합니다.",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "10.1111/jomf.70147",
