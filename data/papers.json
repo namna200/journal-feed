@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:31:25+00:00",
+ "updated": "2026-12-23T00:59:27+00:00",
  "journals": [
   {
    "key": "demography",
@@ -23,6 +23,93 @@
   }
  ],
  "papers": [
+  {
+   "id": "10.1215/00703370-12952984",
+   "journal": "demography",
+   "title": "A Competing Risks Analysis of Victims and Survivors: The Impact of Different Socioeconomic Factors on Cause-Specific Early Childhood Mortality Risks in Amsterdam, 1856–1865",
+   "authors": [
+    "Mayra Murkens",
+    "Tim Riswick",
+    "Jeanine J. Houwing‐Duistermaat"
+   ],
+   "date": "2026-12-21",
+   "doi": "10.1215/00703370-12952984",
+   "url": "https://doi.org/10.1215/00703370-12952984",
+   "abstract": "Socioeconomic inequalities in health among young children existed in mid-nineteenth-century Amsterdam. Different measures of socioeconomic status (occupations, rental values, and neighborhood differences) affect survival individually. Infant mortality and early childhood mortality should be studied separately; this study confirms that socioeconomic inequalities and underlying causes of death can differ substantially between the age groups. Deaths lacking a specific cause of death description were socially differentiated as well, suggesting that medical consumption was dependent on social status.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1215/00703370-12949604",
+   "journal": "demography",
+   "title": "Divorce, Remarriage, and Fertility in Japan: A Research Note",
+   "authors": [
+    "James M. Raymo",
+    "Shohei Yoda",
+    "Miho Iwasawa",
+    "Setsuya Fukuda"
+   ],
+   "date": "2026-12-21",
+   "doi": "10.1215/00703370-12949604",
+   "url": "https://doi.org/10.1215/00703370-12949604",
+   "abstract": "We quantify the contributions of divorce and remarriage to completed cohort fertility in Japan. Depending on assumptions, divorce contributes to slightly lower completed fertility. Remarriage contributes to 4‒7% higher completed fertility. Understanding fertility in Japan requires attention to divorce, remarriage, and childbearing within higher order marriages.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1215/00703370-12959853",
+   "journal": "demography",
+   "title": "Germany on the Move: Exploring Migration and Commuting Trends Using the German Microcensus, 1985–2019",
+   "authors": [
+    "Nico Stawarz",
+    "Andreas Genoni",
+    "Heiko Rüger",
+    "Andreas Ette",
+    "Thomas Skora",
+    "Matthias Rosenbaum‐Feldbrügge",
+    "Nikola Sander"
+   ],
+   "date": "2026-12-21",
+   "doi": "10.1215/00703370-12959853",
+   "url": "https://doi.org/10.1215/00703370-12959853",
+   "abstract": "The study compares migration and commuting trends over the period 1985-2019. It uses German Microcensus data, a representative 1% sample of households. The results show an increase in both international migration and commuting rates. Internal migration rates have remained relatively stable. The largest increases in mobility are among younger and higher educated groups.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1215/00703370-12957043",
+   "journal": "demography",
+   "title": "Patterns of Nonresident Father Involvement and Pathways Through Father–Child Relationship Quality to Adolescent Behavioral Outcomes: A Person-Centered Approach",
+   "authors": [
+    "Hyunjoon Um"
+   ],
+   "date": "2026-12-21",
+   "doi": "10.1215/00703370-12957043",
+   "url": "https://doi.org/10.1215/00703370-12957043",
+   "abstract": "Five distinct father involvement patterns are identified in early childhood. Early involvement is linked to adolescent behaviors through father‒child relationship quality. Growing and consistently high involvement are associated with fewer behavioral problems among adolescents. Minimal early involvement is associated with the weakest adolescent outcomes. No pattern showed social engagement without accompanying financial support.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1215/00703370-12949004",
+   "journal": "demography",
+   "title": "Subnational Birth Squeezes: Male–Female TFR Differences Across Eight High- and Middle-Income Countries Over Time",
+   "authors": [
+    "Henrik-Alexander Schubert",
+    "Christian Dudel"
+   ],
+   "date": "2026-12-21",
+   "doi": "10.1215/00703370-12949004",
+   "url": "https://doi.org/10.1215/00703370-12949004",
+   "abstract": "This study provides a detailed conceptual and methodological discussion of the birth squeeze concept and how it can be measured. It proposes four demographic approaches to obtain thresholds that mark extreme TFR ratios, that is, birth squeezes. We present a new high-quality data source for the study of male‒female fertility differentials at the subnational level that draws on vital statistics and register data from eight countries, some of which have received little attention in the literature. We provide comparative evidence of the relevance of the birth squeeze, and of fertility differentials more broadly, at the subnational level, covering not only high-income countries but also middle-income countries.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED INVALID EMAIL PROVIDED INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "10.1215/00703370-12879669",
    "journal": "demography",
