@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:59:27+00:00",
+ "updated": "2026-12-24T01:05:17+00:00",
  "journals": [
   {
    "key": "demography",
@@ -910,6 +910,37 @@
    "ko_title": "중국의 결혼 만족도: 양자 역학과 농촌-도시 차이에 대한 종단적 연구",
    "ko_abstract": "목적 이 연구는 중국 부부의 결혼 만족도에 있어 종단적 일대일 연관성을 조사하고 이러한 연관성이 농촌과 도시 커플 사이에 다른지 여부를 조사했습니다. 배경 결혼 만족도에서 부부 간 역학과 부부 간 안정적인 차이를 구별하기 위해 두 배우자의 데이터를 사용하는 종단적 연구는 특히 비서구적 맥락에서 여전히 제한적입니다. 방법 분석에서는 2014년부터 2022년 사이에 수집된 중국 가족 패널 연구의 네 가지 데이터 파동을 사용했습니다. 표본에는 6915쌍의 결혼한 커플이 포함되었습니다. 기준시점에서 남편의 평균 연령은 49.0세(SD = 13.14), 아내의 평균 연령은 50.4세(SD = 13.50)였습니다. 우리는 농촌-도시 거주에 의한 다중 그룹 모델을 포함한 교차 지연 패널 모델(CLPM)과 무작위 절편 교차 지연 패널 모델(RI‐CLPM)을 추정했습니다. 결과 RI‐CLPM 결과는 남편과 아내의 결혼 만족도 사이에 긍정적인 부부 간 일치를 나타냈습니다. 부부 내 파트너 협회는 첫 번째 간격에서 긍정적이었지만 이후 간격에서 더욱 비대칭이 되었습니다. CLPM 결과도 유사하게 시변 파트너 협회를 보여주었습니다. 다중 그룹 분석은 부부 결혼 만족도를 나타냅니다. 결론 중국 부부의 결혼 만족도는 안정적인 부부 수준 일치와 시간에 따라 변하는 부부 내 역학을 모두 반영하며, 결혼 만족도의 파트너 관계는 시간이 지남에 따라 변하고 농촌-도시 상황에 따라 결정됩니다.",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261515908",
+   "journal": "asr",
+   "title": "Energetic Affordances: The Politics of Climate Change and Industrial Transformation",
+   "authors": [
+    "Benjamin H. Bradlow"
+   ],
+   "date": "2026-12-22",
+   "doi": "10.1177/00031224261515908",
+   "url": "https://doi.org/10.1177/00031224261515908",
+   "abstract": "Climate change is reorganizing the material foundations of economic life. Why do some countries coordinate low-carbon industrial change while others stall? This article argues that the answer lies in “energetic affordances,” defined as what inherited energy infrastructures make politically possible. Drawing on interviews with 116 informants (including automotive executives, union officials, and policymakers), factory visits, and documentary analysis, I compare efforts to shift from manufacturing internal combustion to electric vehicles in Brazil and South Africa, both middle-income democracies with long histories of using industrial policy to support multinational automakers. Yet the cases diverged because their energy infrastructures made different responses politically viable. Brazil’s renewable grid and ethanol infrastructure afford multiple technological paths to meet its emissions goals. This flexibility enables coalitional alignment among automakers, labor, and agricultural producers; institutional coordination across administrations; and sovereign partnerships with Chinese manufacturers. South Africa’s coal dependency forecloses those options: zero-sum conflicts fragment coalitions, paralyze institutions, and channel the country toward restrictive climate finance. Energetic affordances thus specify a cross-sectoral form of path dependence, in which the energy base shapes downstream industrial change, working through markets, coalitions, institutions, and geopolitics. The concept reorients the sociology of climate change toward classic questions of industrial transformation.",
+   "ko_title": "에너지적 여유: 기후 변화와 산업 변혁의 정치",
+   "ko_abstract": "기후변화는 경제생활의 물질적 기반을 재편하고 있습니다. 왜 일부 국가에서는 저탄소 산업 변화를 조정하는 반면 다른 국가에서는 정체 상태에 있습니까? 이 기사에서는 물려받은 에너지 인프라가 정치적으로 가능하게 만드는 것으로 정의되는 \"에너지 여유\"에 답이 있다고 주장합니다. 116명의 정보원(자동차 임원, 노조 간부, 정책 입안자 포함)과의 인터뷰, 공장 방문, 기록 분석을 바탕으로 나는 다국적 자동차 제조업체를 지원하기 위해 산업 정책을 오랫동안 사용해 온 중산층 민주주의 국가인 브라질과 남아프리카의 내연기관 제조에서 전기 자동차로 전환하려는 노력을 비교합니다. 그러나 에너지 인프라가 정치적으로 다른 대응을 가능하게 만들었기 때문에 사례가 다양했습니다. 브라질의 재생 가능 전력망과 에탄올 인프라는 배출 목표를 달성하기 위한 다양한 기술 경로를 제공합니다. 이러한 유연성은 자동차 제조업체, 노동계, 농업 생산자 간의 연합 조정을 가능하게 합니다. 행정부 간 제도적 조정; 중국 제조업체와의 주권 파트너십. 남아프리카공화국의 석탄 의존도는 이러한 옵션을 배제합니다. 제로섬 갈등은 연합을 분열시키고, 제도를 마비시키며, 국가를 제한적인 기후 재정으로 전환시킵니다. 따라서 에너지 어포던스는 경로 의존성의 교차 부문 형태를 지정하며, 여기서 에너지 기반은 시장, 연합, 기관 및 지정학을 통해 작동하여 하류 산업 변화를 형성합니다. 이 개념은 산업 변혁에 대한 고전적인 질문을 향해 기후변화 사회학의 방향을 재설정합니다.",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "10.1177/00031224261503545",
+   "journal": "asr",
+   "title": "How Do Institutions Interpret Social Media? Evidence from the Criminal Legal System",
+   "authors": [
+    "Forrest Daniel Stuart",
+    "Sarah Brayne"
+   ],
+   "date": "2026-12-22",
+   "doi": "10.1177/00031224261503545",
+   "url": "https://doi.org/10.1177/00031224261503545",
+   "abstract": "Institutional actors—from school administrators, hiring managers, and insurance adjusters to immigration officers, police, attorneys, and judges—increasingly draw on social media content to make consequential decisions amid incomplete and ambiguous information. Despite this growing role, we know little about how social media content becomes institutional knowledge or how power shapes which interpretations prevail. Drawing on interviews, ethnographic observations, and legal case analyses, this article examines how social media content is interpreted in one of the most powerful institutions in the United States: the criminal legal system. We show that social media content does not simply enter institutional decision-making; it must be recontextualized—that is, transformed into institutionally meaningful claims. We conceptualize recontextualization as unfolding through three power-laden process. First, through structured transformation, institutional actors seek to resolve ambiguity by rendering expressive content legible within established interpretive schemas, as when prosecutors cast a photo as evidence of criminal intent. Second, through counter-translation, actors with fewer resources, such as defendants and their attorneys, attempt to challenge official readings with alternative interpretations, as when they recast that same photo as a benign depiction of everyday life. Third, stratified interpretive authority, meaning unequal access to data, institutional authorization, and favorable evidentiary rules, shapes whose interpretations prevail. We identify the institutional interpretation of expressive social media content as a generalizable mechanism through which institutions reproduce inequality in the digital age.",
+   "ko_title": "기관은 소셜 미디어를 어떻게 해석합니까? 형법체계의 증거",
+   "ko_abstract": "학교 행정관, 고용 관리자, 보험 조정자부터 이민국 직원, 경찰, 변호사, 판사에 이르기까지 기관 행위자들은 불완전하고 모호한 정보 속에서 중요한 결정을 내리기 위해 점점 더 소셜 미디어 콘텐츠를 활용하고 있습니다. 이렇게 커지는 역할에도 불구하고 우리는 소셜 미디어 콘텐츠가 어떻게 제도적 지식이 되는지, 권력이 어떤 해석을 지배하는지에 대해 거의 알지 못합니다. 인터뷰, 민족지학적 관찰, 법적 사건 분석을 바탕으로 이 기사에서는 소셜 미디어 콘텐츠가 미국에서 가장 강력한 기관 중 하나인 형사 법률 시스템에서 어떻게 해석되는지 살펴봅니다. 우리는 소셜 미디어 콘텐츠가 단순히 제도적 의사 결정에 참여하는 것이 아니라는 것을 보여줍니다. 즉, 제도적으로 의미 있는 주장으로 변환되어야 합니다. 우리는 재맥락화를 세 가지 권력이 담긴 과정을 통해 전개되는 것으로 개념화합니다. 첫째, 구조적 변형을 통해 기관 행위자들은 검사가 범죄 의도의 증거로 사진을 던질 때와 같이 확립된 해석 체계 내에서 표현 내용을 읽을 수 있게 만들어 모호성을 해결하려고 합니다. 둘째, 역번역을 통해 피고인, 변호사 등 자원이 적은 행위자들이 같은 사진을 일상생활의 온화한 묘사로 재구성하는 등 대안적인 해석으로 공식 해석에 도전하려고 시도합니다. 셋째, 데이터에 대한 불평등한 접근, 제도적 승인, 유리한 증거 규칙을 의미하는 계층화된 해석 권한은 해석이 우세한 형태입니다. 우리는 표현적인 소셜 미디어 콘텐츠의 제도적 해석을 기관이 디지털 시대에 불평등을 재생산하는 일반화 가능한 메커니즘으로 식별합니다.",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "10.1177/00031224261503543",
