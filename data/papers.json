@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:05:17+00:00",
+ "updated": "2026-12-25T01:01:58+00:00",
  "journals": [
   {
    "key": "demography",
@@ -23,6 +23,36 @@
   }
  ],
  "papers": [
+  {
+   "id": "10.1215/00703370-12963220",
+   "journal": "demography",
+   "title": "Estimates of Pregnancy Loss Among Women in the United States: A Research Note",
+   "authors": [
+    "Amanda Nagle"
+   ],
+   "date": "2026-12-23",
+   "doi": "10.1215/00703370-12963220",
+   "url": "https://doi.org/10.1215/00703370-12963220",
+   "abstract": "One in three women in the United States who recently aged out of fertility have experienced pregnancy loss. One in eight women have experienced two or more pregnancy losses. An average of 1.2 million women experienced pregnancy loss in the United States each year from 2012 to 2019.",
+   "ko_title": "미국 여성의 임신 손실 추정: 연구 노트",
+   "ko_abstract": "최근 가임 능력이 저하된 미국 여성 3명 중 1명은 유산을 경험했습니다. 여성 8명 중 1명은 2회 이상의 유산을 경험했습니다. 미국에서는 2012년부터 2019년까지 매년 평균 120만 명의 여성이 유산을 경험했습니다.",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "10.1215/00703370-12960264",
+   "journal": "demography",
+   "title": "Decomposing Change in Single-State and Multistate Life Table Measures",
+   "authors": [
+    "Robert Schoen"
+   ],
+   "date": "2026-12-23",
+   "doi": "10.1215/00703370-12960264",
+   "url": "https://doi.org/10.1215/00703370-12960264",
+   "abstract": "The Aggregate approach, a new, logical, and straightforward way to decompose life table summary measures, is derived and applied. The Aggregate approach is broadly applicable, straightforward to use, and yields clear, credible, and interpretable results. Three applications are provided, demonstrating the ability of the method to decompose the effects of multiple factors in a range of life table contexts.",
+   "ko_title": "단일주 및 다중주 생명표 측정값의 변화 분해",
+   "ko_abstract": "생명표 요약 측정값을 분해하는 새롭고 논리적이며 간단한 방법인 집계 접근법이 파생되고 적용됩니다. 집계 접근 방식은 광범위하게 적용 가능하고 사용이 간편하며 명확하고 신뢰할 수 있으며 해석 가능한 결과를 생성합니다. 세 가지 응용 프로그램이 제공되어 다양한 생명표 상황에서 여러 요인의 영향을 분해하는 방법의 능력을 보여줍니다.",
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "10.1215/00703370-12952984",
    "journal": "demography",
@@ -397,6 +427,23 @@
    "ko_title": "시민권 및 이민자 장수: 미국 인구조사와 연계된 사회보장국 사망 기록의 증거",
    "ko_abstract": "우리는 시민권과 장수를 연구하기 위해 1920~1940년 전체 미국 인구 조사를 사망 기록과 연결합니다. 1930년까지 시민이었던 이민자 남성은 첫 번째 서류가 없는 이민자보다 7.6개월 더 오래 살았습니다. 1920년에는 아버지가 시민권자인 아들이 비시민권자의 아들보다 4.1개월 더 오래 살았습니다. 조기 귀화는 두 세대 모두에서 더 큰 장수 이득과 ​​관련이 있습니다. 아버지의 SES와 아들의 초기 성인 SES를 조정하면 아버지의 시민권 효과가 감소합니다.",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70146",
+   "journal": "jmf",
+   "title": "Father Death and Adolescent Mental Health: Exploring the Role of Gender and Family Context",
+   "authors": [
+    "Emily Smith‐Greenaway",
+    "Kristin Turney",
+    "Sojeong Kim"
+   ],
+   "date": "2026-12-22",
+   "doi": "10.1111/jomf.70146",
+   "url": "https://doi.org/10.1111/jomf.70146",
+   "abstract": "Objective This study examines the association between father death and adolescent well‐being. Background Experiencing a father's death during childhood may affect adolescent well‐being, but the extent of its implications may also vary, including by the child's gender and the father's historical absence from the child's home and/or day‐to‐day life. Methods We used data from the Future of Families and Child Wellbeing Study, which follows a cohort of urban youth, among whom approximately one tenth experienced a father's death by age 15. We examined the associations between father death and adolescent boys' versus girls' mental health, and if a father's history of absence—measured by his nonresidence, incarceration, and/or extended periods without contact—conditions the relationships. Results The results offer two main findings. First, a father's death corresponded with poor mental health for adolescent boys, but not girls. Second, there was minimal evidence that the mental health risks for boys were conditional on their father's history of nonresidence and/or extended period without contact, whereas girls displayed uniform resilience in the wake of a father's death. Conclusion The loss of a father during childhood—either temporarily or permanently—can have lasting mental health consequences that are highly gendered though not necessarily contingent on the family contexts in which they occur.",
+   "ko_title": "아버지의 죽음과 청소년 정신 건강: 성별과 가족 맥락의 역할 탐구",
+   "ko_abstract": "목적 이 연구는 아버지의 죽음과 청소년 복지 사이의 연관성을 조사합니다. 배경 어린 시절 아버지의 죽음을 경험하는 것은 청소년의 안녕에 영향을 미칠 수 있지만, 그 영향의 정도는 자녀의 성별, 자녀의 가정 및/또는 일상 생활에서 아버지의 역사적 부재 등을 포함하여 다양할 수도 있습니다. 방법 우리는 도시 청소년 집단을 추적한 가족 미래 및 아동 복지 연구의 데이터를 사용했습니다. 그 중 약 10분의 1이 15세까지 아버지의 죽음을 경험했습니다. 우리는 아버지의 죽음과 청소년기 소년의 정신 건강과 소녀의 정신 건강 사이의 연관성을 조사하고, 아버지의 부재 이력(비거주, 감금 및/또는 장기간의 접촉 없는 기간으로 측정)이 관계를 결정하는지 여부를 조사했습니다. 결과 결과는 두 가지 주요 결과를 제공합니다. 첫째, 아버지의 죽음은 청소년기 남아의 정신건강 악화와 관련이 있었지만 여아는 그렇지 않았습니다. 둘째, 남아의 정신 건강 위험은 아버지의 비거주 이력 및/또는 장기간의 접촉 없는 기간에 따라 결정된다는 증거가 거의 없었지만, 여아는 아버지의 죽음 이후 균일한 회복력을 보였습니다. 결론 어린 시절 아버지의 상실은 일시적이든 영구적이든 성별에 따라 정신 건강에 지속적인 영향을 미칠 수 있지만, 그것이 발생하는 가족 상황에 반드시 좌우되는 것은 아닙니다.",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "10.1111/jomf.70150",
