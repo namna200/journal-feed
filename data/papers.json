@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:50:25+00:00",
+ "updated": "2026-12-27T00:19:06+00:00",
  "journals": [
   {
    "key": "demography",
@@ -1013,7 +1013,7 @@
     "Katrin Auspurg",
     "Josef Brüderl"
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-09",
    "doi": "10.1177/00031224261502253",
    "url": "https://doi.org/10.1177/00031224261502253",
    "abstract": "A lack of common support can threaten the validity of empirical results. This occurs when the joint distributions of the covariates in one’s data exhibit sparse regions. Regression models use parametric assumptions to extrapolate over sparse data spaces. If the data-generating process does not align with these assumptions, the results of the regression analysis will be invalid. Without common support, empirical claims rely more on untested modeling assumptions than on observed data. Awareness of this problem is underdeveloped in sociological research. In this comment, we demonstrate how sociological research could benefit from explicitly addressing potential violations of common support. To illustrate, we reanalyze a recently published article in this journal. Sendroiu, Álvarez-Benjumea, and Winter (2025) report that survey respondents are less likely to engage in climate mitigation efforts when they believe that others are concerned about climate change. However, our reanalysis shows that their data lack common support. Their core estimates depend on linear extrapolation. When alternative estimation strategies that do not rely on extrapolation are applied, other results are obtained.",
@@ -1029,7 +1029,7 @@
     "Amalia Álvarez-Benjumea",
     "Ioana Sendroiu"
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-09",
    "doi": "10.1177/00031224261501373",
    "url": "https://doi.org/10.1177/00031224261501373",
    "abstract": "We agree with Auspurg and Brüderl’s (2026) recommendation that sociologists should pay more attention to the positivity assumption even outside of causal inference. Reassessing our original article, our main arguments nonetheless hold. Their comment ultimately speaks to an interpretation of an interaction, specifically concerning a sparsely populated corner of the data, which comes up in four sentences in our original article. Our reply instead considers, more broadly, the promise and difficulties involved in conceptualizing and modeling climate futurity.",
