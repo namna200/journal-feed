@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:19:06+00:00",
+ "updated": "2026-12-28T00:31:57+00:00",
  "journals": [
   {
    "key": "demography",
@@ -957,6 +957,22 @@
    "ko_title": "중국의 결혼 만족도: 양자 역학과 농촌-도시 차이에 대한 종단적 연구",
    "ko_abstract": "목적 이 연구는 중국 부부의 결혼 만족도에 있어 종단적 일대일 연관성을 조사하고 이러한 연관성이 농촌과 도시 커플 사이에 다른지 여부를 조사했습니다. 배경 결혼 만족도에서 부부 간 역학과 부부 간 안정적인 차이를 구별하기 위해 두 배우자의 데이터를 사용하는 종단적 연구는 특히 비서구적 맥락에서 여전히 제한적입니다. 방법 분석에서는 2014년부터 2022년 사이에 수집된 중국 가족 패널 연구의 네 가지 데이터 파동을 사용했습니다. 표본에는 6915쌍의 결혼한 커플이 포함되었습니다. 기준시점에서 남편의 평균 연령은 49.0세(SD = 13.14), 아내의 평균 연령은 50.4세(SD = 13.50)였습니다. 우리는 농촌-도시 거주에 의한 다중 그룹 모델을 포함한 교차 지연 패널 모델(CLPM)과 무작위 절편 교차 지연 패널 모델(RI‐CLPM)을 추정했습니다. 결과 RI‐CLPM 결과는 남편과 아내의 결혼 만족도 사이에 긍정적인 부부 간 일치를 나타냈습니다. 부부 내 파트너 협회는 첫 번째 간격에서 긍정적이었지만 이후 간격에서 더욱 비대칭이 되었습니다. CLPM 결과도 유사하게 시변 파트너 협회를 보여주었습니다. 다중 그룹 분석은 부부 결혼 만족도를 나타냅니다. 결론 중국 부부의 결혼 만족도는 안정적인 부부 수준 일치와 시간에 따라 변하는 부부 내 역학을 모두 반영하며, 결혼 만족도의 파트너 관계는 시간이 지남에 따라 변하고 농촌-도시 상황에 따라 결정됩니다.",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1177/00031224261508487",
+   "journal": "asr",
+   "title": "Dual Loyalties in International Organizations: How Politics and Expertise Shape Global Norms",
+   "authors": [
+    "Alexander Kentikelenis",
+    "Leonard Seabrooke"
+   ],
+   "date": "2026-12-25",
+   "doi": "10.1177/00031224261508487",
+   "url": "https://doi.org/10.1177/00031224261508487",
+   "abstract": "How are global norms developed or modified? Explanations diverge on the relative importance of power politics and scientific expertise, and they are generally silent about the individuals who make norms. We propose an analytic framework and methodological approach that treat norm-making as a function of the attributes and interactions of individuals involved. We cast decision-makers in international organizations as dual loyalists: simultaneously political representatives of member states and professionally socialized experts. These dual backgrounds shape how they deliberate and interact in organizational settings. Norms emerge or change as the outcome of these interactions. We examine these dynamics by studying the Executive Board of the International Monetary Fund, an apex organization in global economic governance. First, the biographies of all 727 Board members between 1980 and 2009 reveal similar academic training but markedly different professional trajectories. Second, analyzing the declassified transcripts of 129 Board discussions, we show that professional background shapes how members frame sovereign debt issues. Finally, we trace how boardroom interactions among differently socialized professionals produced a new debt relief norm. Our findings offer an extended inhabited institutionalist account, showing that who sits in the boardroom matters. Professional diversity tempers power politics, whereas professional dominance can crowd out competing trajectories of institutional change.",
+   "ko_title": "INVALID EMAIL PROVIDED",
+   "ko_abstract": "INVALID EMAIL PROVIDED",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "10.1177/00031224261515908",
