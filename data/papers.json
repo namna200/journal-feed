@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:46:55+00:00",
+ "updated": "2027-01-02T01:48:22+00:00",
  "journals": [
   {
    "key": "demography",
@@ -427,6 +427,31 @@
    "ko_title": "시민권 및 이민자 장수: 미국 인구조사와 연계된 사회보장국 사망 기록의 증거",
    "ko_abstract": "우리는 시민권과 장수를 연구하기 위해 1920~1940년 전체 미국 인구 조사를 사망 기록과 연결합니다. 1930년까지 시민이었던 이민자 남성은 첫 번째 서류가 없는 이민자보다 7.6개월 더 오래 살았습니다. 1920년에는 아버지가 시민권자인 아들이 비시민권자의 아들보다 4.1개월 더 오래 살았습니다. 조기 귀화는 두 세대 모두에서 더 큰 장수 이득과 ​​관련이 있습니다. 아버지의 SES와 아들의 초기 성인 SES를 조정하면 아버지의 시민권 효과가 감소합니다.",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "10.1111/jomf.70149",
+   "journal": "jmf",
+   "title": "Prejudice Towards Childfree by Choice—Multicultural Perspective and Tool Adaptation",
+   "authors": [
+    "Paweł Ciesielski",
+    "Qingwei Chen",
+    "Petra Coufalová",
+    "Silvia Di Battista",
+    "Fiona Tasker",
+    "Suzanna Awang Bono",
+    "Kamil Janowicz",
+    "Su Rou Low",
+    "TONG WEN TING",
+    "Afifah Idris",
+    "Jorge Gato"
+   ],
+   "date": "2026-12-31",
+   "doi": "10.1111/jomf.70149",
+   "url": "https://doi.org/10.1111/jomf.70149",
+   "abstract": "Objective This study validated the multicultural adaptation of the Questionnaire of Prejudice towards Childfree People (QPCF) and examined cross‐cultural differences in prejudice. Background Prejudice towards childfree individuals (who comprise up to 22% of the population) is a critical issue. Because this group experiences stigmatization and negative attitudes that impact their well‐being, it is essential to develop cross‐culturally validated tools to explore these dynamics globally. Method A convenience sample of 2566 online participants (55% women) from seven countries (China, Czech Republic, Italy, Malaysia, Poland, Portugal, United Kingdom) completed the QPCF, Ambivalent Sexism Inventory, and Dehumanization Scale. We utilized weighted least square mean and variance (WLSMV) confirmatory factor analysis (CFA) to verify structural validity and measurement invariance, while correlations and group differences were used to assess convergent and construct validity. Results Analyses indicated that a revised, 8‐item QPCF is best suited for cross‐cultural use, demonstrating strong reliability, validity, and invariance across countries, genders, and parental status. Exploratory findings revealed that European participants reported lower prejudice than Asian participants. Furthermore, non‐parent individuals exhibited significantly lower prejudice than parents, whereas the difference between men and women, while significant, lacked meaning in practice. Conclusion The 8‐item QPCF was successfully adapted across seven cultures, providing a robust foundation for international research. Future studies should further explore these cross‐cultural disparities in prejudice. Implications This research bridges empirical study with social advocacy, challenging pronatalist norms and highlighting the stigmatization of alternative family structures.",
+   "ko_title": "선택에 의한 아동자유에 대한 편견 - 다문화적 관점과 도구 적응",
+   "ko_abstract": "목적 이 연구는 아동이 없는 사람들에 대한 편견 설문지(QPCF)의 다문화적 적용을 검증하고 편견의 문화 간 차이를 조사했습니다. 배경 자녀가 없는 개인(인구의 최대 22%를 구성)에 대한 편견은 중요한 문제입니다. 이 그룹은 자신의 행복에 영향을 미치는 낙인과 부정적인 태도를 경험하기 때문에 이러한 역학을 전 세계적으로 탐색하기 위해 문화 간 검증된 도구를 개발하는 것이 필수적입니다. 방법 7개국(중국, 체코, 이탈리아, 말레이시아, 폴란드, 포르투갈, 영국)의 온라인 참가자 2,566명(여성 55%)으로 구성된 편의 표본으로 QPCF, 양가적 성차별 목록 및 비인간화 척도를 작성했습니다. 구조적 타당성과 측정 불변성을 검증하기 위해 WLSMV(Weighted Least Square Mean and variance) 확인 요인 분석(CFA)을 활용했으며, 수렴성을 평가하고 타당성을 구성하기 위해 상관 관계와 그룹 차이를 사용했습니다. 결과 분석에 따르면 개정된 8개 항목 QPCF는 문화 간 사용에 가장 적합하며 국가, 성별 및 부모 상태에 따른 강력한 신뢰성, 타당성 및 불변성을 보여줍니다. 조사 결과에 따르면 유럽 참가자는 아시아 참가자보다 편견이 더 낮은 것으로 나타났습니다. 더욱이, 부모가 아닌 개인은 부모보다 편견이 현저히 낮은 반면, 남성과 여성의 차이는 유의미하기는 하지만 실제로는 의미가 부족했습니다. 결론 8개 항목 QPCF는 7개 문화에 걸쳐 성공적으로 적용되어 국제 연구를 위한 강력한 기반을 제공했습니다. 향후 연구에서는 이러한 편견의 문화적 차이를 더 자세히 조사해야 합니다. 시사점 이 연구는 실증적 연구와 사회적 옹호, 태아기 규범에 도전하고 대체 가족 구조의 낙인을 강조하는 가교 역할을 합니다.",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "10.1111/jomf.70146",
